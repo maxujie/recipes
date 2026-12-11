@@ -15,6 +15,7 @@ let activeTag = '';
 let loaded = false;
 let lastOpened = '';
 let failedCount = 0;
+let mermaidModule;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -167,7 +168,50 @@ function renderCatalog() {
   status.textContent = '没有符合条件的食谱。';
 }
 
+async function drawFlowchart(canvas, source) {
+  try {
+    mermaidModule ??= import('https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs')
+      .then(({ default: mermaid }) => {
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'base',
+          fontFamily: getComputedStyle(document.documentElement).fontFamily,
+          themeVariables: { lineColor: '#747d69', edgeLabelBackground: '#f8f7f3' },
+          securityLevel: 'strict',
+          suppressErrorRendering: true,
+          flowchart: { useMaxWidth: false },
+        });
+        return mermaid;
+      });
+    const mermaid = await mermaidModule;
+    if (!canvas.isConnected || !canvas.closest('details').open) return;
+    await mermaid.run({ nodes: [canvas] });
+  } catch {
+    canvas.textContent = source;
+  }
+}
+
+function flowchartSection(title, source) {
+  const panel = element('details', 'recipe-section recipe-flowchart');
+  panel.open = true;
+  const summary = element('summary', '', title);
+  const viewport = element('div', 'flowchart-viewport');
+  viewport.tabIndex = 0;
+  viewport.setAttribute('role', 'region');
+  viewport.setAttribute('aria-label', title);
+  const canvas = element('pre', 'flowchart-canvas', source);
+  viewport.append(canvas);
+  panel.append(summary, viewport);
+  panel.addEventListener('toggle', () => {
+    if (panel.open && !canvas.hasAttribute('data-processed')) void drawFlowchart(canvas, source);
+  });
+  return panel;
+}
+
 function sectionContent(section) {
+  const [block] = section.blocks;
+  if (block?.type === 'mermaid') return flowchartSection(section.title, block.text);
+
   const node = element('section', 'recipe-section');
   if (section.title) node.append(element('h2', '', section.title));
   node.append(...section.blocks.map(renderBlock));
@@ -211,10 +255,13 @@ function renderDetail(recipe) {
   const layout = element('div', 'detail-layout');
   const ingredients = element('div', 'detail-ingredients');
   const instructions = element('div', 'detail-instructions');
+  const afterSteps = [];
   for (const section of recipe.sections) {
     if (!section.blocks.length) continue;
-    const column = section.title === '食材' ? ingredients : instructions;
-    column.append(sectionContent(section));
+    const content = sectionContent(section);
+    if (section.title === '食材') ingredients.append(content);
+    else if (section.title === '流程图' || afterSteps.length) afterSteps.push(content);
+    else instructions.append(content);
   }
   if (recipe.nutrition.length) ingredients.append(renderNutrition(recipe.nutrition));
   layout.append(ingredients, instructions);
@@ -227,7 +274,10 @@ function renderDetail(recipe) {
   source.rel = 'noopener';
   footer.append(source);
 
-  detail.replaceChildren(back, header, layout, footer);
+  detail.replaceChildren(back, header, layout, ...afterSteps, footer);
+  for (const canvas of detail.querySelectorAll('.flowchart-canvas')) {
+    void drawFlowchart(canvas, canvas.textContent);
+  }
   document.title = recipe.title + ' · 周末食谱';
   return title;
 }

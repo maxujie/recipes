@@ -119,7 +119,10 @@ export function parseRecipe(markdown, file) {
     sections.at(-1).lines.push(line);
   }
 
-  const content = sections.map(section => ({ title: section.title, blocks: parseBlocks(section.lines) }));
+  const content = sections.map(({ title, lines }) => {
+    const diagram = title === '流程图' && lines.join('\n').trim().match(/^```mermaid[ \t]*\n([\s\S]+)\n```$/);
+    return { title, blocks: diagram ? [{ type: 'mermaid', text: diagram[1] }] : parseBlocks(lines) };
+  });
   const ingredients = content.find(section => section.title === '食材');
   const table = ingredients?.blocks.find(block => block.type === 'table');
   if (!table || !table.headers.includes('食材') || !table.headers.includes('用量')) {
