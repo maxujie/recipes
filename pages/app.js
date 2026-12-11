@@ -92,7 +92,7 @@ function renderBlock(block) {
 
 function metadata(recipe) {
   const line = element('ul', 'metadata');
-  for (const [label, value, symbol] of [['时间', recipe.time, '◷'], ['份量', recipe.servings, '👤']]) {
+  for (const [label, value, symbol] of [['时间', recipe.time, '⏱️'], ['份量', recipe.servings, '👤']]) {
     if (!value) continue;
     const item = element('li');
     item.append(icon(symbol, 'metadata-icon'), element('span', 'sr-only', label + ' '), value);
