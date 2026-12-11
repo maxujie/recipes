@@ -1,4 +1,5 @@
 import { parseRecipe } from './recipe.js';
+import { openFlowchart } from './flowchart-viewer.js';
 
 const catalog = document.querySelector('#catalog');
 const detail = document.querySelector('#detail');
@@ -186,6 +187,7 @@ async function drawFlowchart(canvas, source) {
     const mermaid = await mermaidModule;
     if (!canvas.isConnected || !canvas.closest('details').open) return;
     await mermaid.run({ nodes: [canvas] });
+    if (canvas.querySelector('svg')) canvas.closest('details').querySelector('.flowchart-open').hidden = false;
   } catch {
     canvas.textContent = source;
   }
@@ -200,8 +202,15 @@ function flowchartSection(title, source) {
   viewport.setAttribute('role', 'region');
   viewport.setAttribute('aria-label', title);
   const canvas = element('pre', 'flowchart-canvas', source);
+  const expand = element('button', 'flowchart-open', '全屏查看');
+  expand.type = 'button';
+  expand.hidden = true;
+  expand.addEventListener('click', () => {
+    const svg = canvas.querySelector('svg');
+    if (svg) openFlowchart(svg, expand);
+  });
   viewport.append(canvas);
-  panel.append(summary, viewport);
+  panel.append(summary, expand, viewport);
   panel.addEventListener('toggle', () => {
     if (panel.open && !canvas.hasAttribute('data-processed')) void drawFlowchart(canvas, source);
   });
@@ -292,6 +301,7 @@ function currentRecipe() {
 
 function route(focus = false) {
   if (!loaded) return;
+  document.querySelector('.flowchart-dialog[open]')?.close();
   const recipe = recipes.find(entry => entry.file === currentRecipe());
   catalog.hidden = Boolean(recipe);
   detail.hidden = !recipe;
