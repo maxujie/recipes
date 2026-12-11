@@ -104,7 +104,7 @@ h1, h2, p { margin: 0; }
 .recipe-flowchart summary::marker { color: var(--accent); }
 .flowchart-viewport { overflow-x: auto; margin-top: 12px; border-radius: 8px; background: var(--paper); padding: 8px; }
 .flowchart-canvas { margin: 0; font-size: .875em; }
-.flowchart-canvas svg { display: block; margin-inline: auto; }
+.flowchart-canvas svg { display: block; max-width: 100%; height: auto; margin-inline: auto; }
 .recipe-flowchart { position: relative; }
 .recipe-flowchart summary { padding-inline-end: 92px; }
 .flowchart-open {
