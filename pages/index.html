@@ -1,0 +1,52 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>周末食谱</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <template id="recipe-files">
+    {%- assign recipe_files = site.static_files | where: "extname", ".md" -%}
+    {%- for file in recipe_files -%}
+      {%- assign recipe_path = file.name | prepend: "/recipes/" -%}
+      {%- if file.path == recipe_path -%}
+        <span data-file="{{ file.name | escape }}"></span>
+      {%- endif -%}
+    {%- endfor -%}
+  </template>
+  <header class="site-header">
+    <div class="shell header-content">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">🍴</span> 周末食谱</a>
+      <a class="source-link" href="https://github.com/maxujie/recipes">GitHub ↗</a>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="catalog" aria-labelledby="catalog-title">
+      <div class="hero">
+        <h1 id="catalog-title" tabindex="-1">周末食谱</h1>
+        <p class="hero-count" id="hero-count" hidden></p>
+        <label class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">搜索食谱</span>
+          <input id="search" type="search" placeholder="搜索菜名、食材或标签" autocomplete="off">
+        </label>
+      </div>
+      <div class="toolbar" id="toolbar" hidden>
+        <div class="filters" id="filters" role="group" aria-label="按标签筛选"></div>
+        <p id="results-count" role="status"></p>
+      </div>
+      <p class="status" id="catalog-status" role="status">正在读取食谱…</p>
+      <ul class="grid" id="recipes" aria-label="食谱"></ul>
+    </section>
+    <article id="detail" hidden></article>
+    <noscript><p>请启用 JavaScript 以读取和显示食谱。</p></noscript>
+  </main>
+</body>
+</html>
