@@ -123,6 +123,7 @@ function card(recipe) {
   const heading = element('div', 'card-heading');
   heading.append(element('h2', '', recipe.title), icon('↗', 'card-arrow'));
   body.append(heading, metadata(recipe), tagList(recipe.tags));
+  if (recipe.nutrition.length) body.append(nutritionGroup(recipe.nutrition[0]));
   link.append(cover, body);
   item.append(link);
   return item;
@@ -173,17 +174,31 @@ function sectionContent(section) {
   return node;
 }
 
-function renderNutrition(nutrition) {
-  const section = element('section', 'recipe-section nutrition');
-  section.append(element('h2', '', '营养成分'));
-  const list = element('dl');
-  for (const { label, value, items } of nutrition) {
-    const basis = label.replace(/^营养成分[（(]?\s*|[）)]$/g, '') || '每人份';
-    list.append(element('dt', '', basis));
-    if (value) list.append(element('dd', '', value));
-    for (const item of items) list.append(element('dd', '', item));
+function nutritionGroup({ basis, name, metrics, description }) {
+  const block = element('div', 'nutrition-group');
+  const label = name && name !== '整份' ? basis + ' · ' + name : basis;
+  block.append(element('p', 'nutrition-basis', label));
+
+  if (metrics.some(metric => !metric.amount)) {
+    block.append(element('p', 'nutrition-description', description));
+    return block;
   }
-  section.append(list);
+
+  const list = element('dl', 'nutrition-metrics');
+  for (const { name, amount, unit } of metrics) {
+    const pair = element('div');
+    const value = element('dd');
+    value.append(element('strong', '', amount), ' ', element('span', '', unit));
+    pair.append(element('dt', '', name), value);
+    list.append(pair);
+  }
+  block.append(list);
+  return block;
+}
+
+function renderNutrition(groups) {
+  const section = element('section', 'recipe-section nutrition');
+  section.append(element('h2', '', '营养成分'), ...groups.map(nutritionGroup));
   return section;
 }
 

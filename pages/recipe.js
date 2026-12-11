@@ -62,6 +62,32 @@ function parseBlocks(lines) {
   return blocks;
 }
 
+const nutritionMetrics = [
+  ['热量', /^(?:热量\s*)?((?:约\s*)?\d+(?:\.\d+)?)\s*kcal$/],
+  ['蛋白质', /^蛋白质\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
+  ['碳水化合物', /^碳水化合物\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
+  ['脂肪', /^脂肪\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
+];
+
+function nutritionGroups(entries) {
+  return entries.flatMap(({ label, value, items }) => {
+    const [, scope = '每人份'] = label.match(/^[^（(]+[（(](.+)[）)]$/) || [];
+    const [basis, variant] = scope.split(/[，,]/).map(part => part.trim());
+    const rows = value ? [[variant, value]] : items.map(item => {
+      const [, name, description] = item.match(/^([^：:]+)[：:]\s*(.+)$/) || [];
+      return [name, description || item];
+    });
+    return rows.map(([name, description]) => {
+      const fields = description.split(/[，,]/).map(field => field.trim());
+      const metrics = nutritionMetrics.map(([name, pattern]) => {
+        const amount = fields.map(field => field.match(pattern)).find(Boolean)?.[1];
+        return { name, amount, unit: name === '热量' ? 'kcal' : 'g' };
+      });
+      return { basis, name, metrics, description };
+    });
+  });
+}
+
 export function parseRecipe(markdown, file) {
   const lines = markdown.replace(/^\uFEFF/, '').split(/\r?\n/);
   const titleIndex = lines.findIndex(line => /^#\s+\S/.test(line));
@@ -112,7 +138,7 @@ export function parseRecipe(markdown, file) {
     created: fields.get('创建日期') || '',
     updated: fields.get('最后修改时间') || '',
     ingredients: table.rows.map(row => row[table.headers.indexOf('食材')]).filter(Boolean),
-    nutrition,
+    nutrition: nutritionGroups(nutrition),
     sections: content,
   };
 }

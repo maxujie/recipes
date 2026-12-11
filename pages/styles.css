@@ -73,7 +73,7 @@ h1, h2, p { margin: 0; }
     radial-gradient(ellipse at 50% 110%, #ffffff59 0%, transparent 74%), var(--tone);
 }
 .recipe-icon { font-size: 3.7rem; line-height: 1.2; }
-.card-body { padding: 18px 19px 19px; }
+.card-body { display: flex; flex: 1; flex-direction: column; align-items: stretch; padding: 18px 19px 19px; }
 .card-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
 .card-heading h2 { font-size: 1.25rem; overflow-wrap: anywhere; }
 .card-arrow { color: var(--accent); }
@@ -111,9 +111,17 @@ h1, h2, p { margin: 0; }
 .steps li { padding-left: .25em; }
 .steps li + li { margin-top: .8em; }
 .steps li::marker { color: var(--accent); font-weight: 750; }
-.nutrition dl { margin: 0; font-size: .875rem; }
-.nutrition dt { color: var(--muted); margin-top: .65em; }
-.nutrition dd { margin: 0 0 .35em; }
+.nutrition-group { container-type: inline-size; border-top: 1px solid var(--line); padding-top: 10px; }
+.card-body .nutrition-group { margin-top: auto; }
+.card-body .tags { margin-bottom: 13px; }
+.nutrition-group + .nutrition-group { margin-top: 14px; }
+.nutrition-basis { color: var(--muted); font-size: .8125rem; }
+.nutrition-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 7px 0 0; }
+.nutrition-metrics dt { font-size: .75rem; color: var(--muted); }
+.nutrition-metrics dd { margin: 3px 0 0; font-size: .8125rem; font-variant-numeric: tabular-nums; line-height: 1.35; }
+.nutrition-metrics dd strong { font-size: 1rem; }
+.nutrition-metrics dd span { color: var(--muted); }
+.nutrition-description { font-size: .875rem; }
 .detail-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 23px; color: var(--muted); font-size: .875rem; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -129,6 +137,10 @@ h1, h2, p { margin: 0; }
 @media (max-width: 510px) {
   .grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .card-cover { min-height: 112px; }
+}
+
+@container (max-width: 235px) {
+  .nutrition-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
