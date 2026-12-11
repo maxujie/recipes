@@ -67,62 +67,75 @@ const nutritionGroup = /^ {2}-\s+([^：:]+)[：:]\s*$/;
 const nutritionField = /^ {4}-\s+([^：:]+)[：:]\s*((?:约\s*)?\d+(?:\.\d+)?)\s+(kcal|g)\s*$/;
 const nutritionMetrics = [['热量', 'kcal'], ['蛋白质', 'g'], ['碳水化合物', 'g'], ['脂肪', 'g']];
 
+function splitSections(lines) {
+  const sections = [{ title: '', lines: [] }];
+  let inFence = false;
+  for (const line of lines) {
+    if (inFence) {
+      if (line.trim() === '```') inFence = false;
+    } else {
+      const heading = line.match(/^##\s+(.+)$/);
+      if (heading) {
+        sections.push({ title: heading[1].trim(), lines: [] });
+        continue;
+      }
+      if (/^```(?!`)/.test(line.trim())) inFence = true;
+    }
+    sections.at(-1).lines.push(line);
+  }
+  return sections;
+}
+
 export function parseRecipe(markdown, file) {
   const lines = markdown.replace(/^\uFEFF/, '').split(/\r?\n/);
   const titleIndex = lines.findIndex(line => /^#\s+\S/.test(line));
   if (titleIndex < 0) throw new Error('缺少菜名');
 
   const title = lines[titleIndex].replace(/^#\s+/, '').trim();
+  const [preamble, ...sections] = splitSections(lines.slice(titleIndex + 1));
   const fields = new Map();
   const nutrition = [];
-  let nutritionBasis = '';
+  let nutritionBasis;
   let currentNutrition;
-  const sections = [{ title: '', lines: [] }];
-  for (const line of lines.slice(titleIndex + 1)) {
-    const heading = line.match(/^##\s+(.+)$/);
-    if (heading) {
-      sections.push({ title: heading[1].trim(), lines: [] });
+  const introduction = [];
+  for (const line of preamble.lines) {
+    const basis = line.match(nutritionHeading);
+    if (basis) {
+      nutritionBasis = basis[1].trim();
+      currentNutrition = undefined;
       continue;
     }
 
-    if (sections.length === 1) {
-      const basis = line.match(nutritionHeading);
-      if (basis) {
-        nutritionBasis = basis[1].trim();
-        currentNutrition = undefined;
+    if (nutritionBasis) {
+      const group = line.match(nutritionGroup);
+      if (group) {
+        currentNutrition = { basis: nutritionBasis, name: group[1].trim(), values: new Map() };
+        nutrition.push(currentNutrition);
         continue;
       }
 
-      if (nutritionBasis) {
-        const group = line.match(nutritionGroup);
-        if (group) {
-          currentNutrition = { basis: nutritionBasis, name: group[1].trim(), values: new Map() };
-          nutrition.push(currentNutrition);
-          continue;
-        }
-
-        const field = line.match(nutritionField);
-        if (field && currentNutrition) {
-          const [, name, amount, unit] = field;
-          currentNutrition.values.set(name.trim(), { amount, unit });
-          continue;
-        }
-      }
-
-      const metadata = !sections[0].lines.some(value => value.trim()) && line.match(metadataLine);
-      if (metadata) {
-        nutritionBasis = '';
-        fields.set(metadata[1], metadata[2]);
+      const field = line.match(nutritionField);
+      if (field && currentNutrition) {
+        const [, name, amount, unit] = field;
+        currentNutrition.values.set(name.trim(), { amount, unit });
         continue;
       }
     }
-    sections.at(-1).lines.push(line);
+
+    const metadata = !introduction.some(value => value.trim()) && line.match(metadataLine);
+    if (metadata) {
+      nutritionBasis = undefined;
+      fields.set(metadata[1], metadata[2]);
+    } else {
+      introduction.push(line);
+    }
   }
 
-  const content = sections.map(({ title, lines }) => {
+  const content = [{ title: '', blocks: parseBlocks(introduction) }];
+  for (const { title, lines } of sections) {
     const diagram = title === '流程图' && lines.join('\n').trim().match(/^```mermaid[ \t]*\n([\s\S]+)\n```$/);
-    return { title, blocks: diagram ? [{ type: 'mermaid', text: diagram[1] }] : parseBlocks(lines) };
-  });
+    content.push({ title, blocks: diagram ? [{ type: 'mermaid', text: diagram[1] }] : parseBlocks(lines) });
+  }
   const ingredients = content.find(section => section.title === '食材');
   const table = ingredients?.blocks.find(block => block.type === 'table');
   if (!table || !table.headers.includes('食材') || !table.headers.includes('用量')) {

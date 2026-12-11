@@ -21,6 +21,16 @@ layout: null
       {%- endif -%}
     {%- endfor -%}
   </template>
+  <template id="flowchart-template">
+    <details class="recipe-section recipe-flowchart">
+      <summary>流程图</summary>
+      <button class="flowchart-open" type="button" hidden>全屏查看</button>
+      <div class="flowchart-viewport" role="region" aria-label="流程图" tabindex="0">
+        <p class="flowchart-message" role="status">正在加载流程图…</p>
+        <div class="flowchart-canvas"></div>
+      </div>
+    </details>
+  </template>
   <header class="site-header">
     <div class="shell header-content">
       <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">🍴</span> 周末食谱</a>

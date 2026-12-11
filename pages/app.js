@@ -1,5 +1,6 @@
 import { parseRecipe } from './recipe.js';
-import { openFlowchart } from './flowchart-viewer.js';
+import { flowchartSection } from './flowchart.js';
+import { closeFlowchart } from './flowchart-viewer.js';
 
 const catalog = document.querySelector('#catalog');
 const detail = document.querySelector('#detail');
@@ -14,9 +15,8 @@ const isRecipe = name => /^[^/\\]+\.md$/.test(name);
 let recipes = [];
 let activeTag = '';
 let loaded = false;
-let lastOpened = '';
+let openRecipe;
 let failedCount = 0;
-let mermaidModule;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -118,7 +118,6 @@ function card(recipe) {
   const link = element('a', 'card tone-' + recipe.tone);
   link.href = recipeHash(recipe.file);
   link.dataset.recipe = recipe.file;
-  link.addEventListener('click', () => { lastOpened = recipe.file; });
   const cover = element('div', 'card-cover');
   cover.append(icon(recipe.icon, 'recipe-icon'));
   const body = element('div', 'card-body');
@@ -169,57 +168,9 @@ function renderCatalog() {
   status.textContent = '没有符合条件的食谱。';
 }
 
-async function drawFlowchart(canvas, source) {
-  try {
-    mermaidModule ??= import('https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs')
-      .then(({ default: mermaid }) => {
-        mermaid.initialize({
-          startOnLoad: false,
-          theme: 'base',
-          fontFamily: getComputedStyle(document.documentElement).fontFamily,
-          themeVariables: { lineColor: '#747d69', edgeLabelBackground: '#f8f7f3' },
-          securityLevel: 'strict',
-          suppressErrorRendering: true,
-          flowchart: { useMaxWidth: false },
-        });
-        return mermaid;
-      });
-    const mermaid = await mermaidModule;
-    if (!canvas.isConnected || !canvas.closest('details').open) return;
-    await mermaid.run({ nodes: [canvas] });
-    if (canvas.querySelector('svg')) canvas.closest('details').querySelector('.flowchart-open').hidden = false;
-  } catch {
-    canvas.textContent = source;
-  }
-}
-
-function flowchartSection(title, source) {
-  const panel = element('details', 'recipe-section recipe-flowchart');
-  panel.open = true;
-  const summary = element('summary', '', title);
-  const viewport = element('div', 'flowchart-viewport');
-  viewport.tabIndex = 0;
-  viewport.setAttribute('role', 'region');
-  viewport.setAttribute('aria-label', title);
-  const canvas = element('pre', 'flowchart-canvas', source);
-  const expand = element('button', 'flowchart-open', '全屏查看');
-  expand.type = 'button';
-  expand.hidden = true;
-  expand.addEventListener('click', () => {
-    const svg = canvas.querySelector('svg');
-    if (svg) openFlowchart(svg, expand);
-  });
-  viewport.append(canvas);
-  panel.append(summary, expand, viewport);
-  panel.addEventListener('toggle', () => {
-    if (panel.open && !canvas.hasAttribute('data-processed')) void drawFlowchart(canvas, source);
-  });
-  return panel;
-}
-
 function sectionContent(section) {
   const [block] = section.blocks;
-  if (block?.type === 'mermaid') return flowchartSection(section.title, block.text);
+  if (block?.type === 'mermaid') return flowchartSection(block.text);
 
   const node = element('section', 'recipe-section');
   if (section.title) node.append(element('h2', '', section.title));
@@ -284,9 +235,6 @@ function renderDetail(recipe) {
   footer.append(source);
 
   detail.replaceChildren(back, header, layout, ...afterSteps, footer);
-  for (const canvas of detail.querySelectorAll('.flowchart-canvas')) {
-    void drawFlowchart(canvas, canvas.textContent);
-  }
   document.title = recipe.title + ' · 周末食谱';
   return title;
 }
@@ -301,11 +249,12 @@ function currentRecipe() {
 
 function route(focus = false) {
   if (!loaded) return;
-  document.querySelector('.flowchart-dialog[open]')?.close();
+  closeFlowchart();
   const recipe = recipes.find(entry => entry.file === currentRecipe());
   catalog.hidden = Boolean(recipe);
   detail.hidden = !recipe;
   if (recipe) {
+    openRecipe = recipe.file;
     const title = renderDetail(recipe);
     if (focus) {
       title.focus({ preventScroll: true });
@@ -316,9 +265,10 @@ function route(focus = false) {
 
   document.title = '周末食谱';
   if (focus) {
-    const previous = [...grid.querySelectorAll('a')].find(link => link.dataset.recipe === lastOpened);
+    const previous = [...grid.querySelectorAll('a')].find(link => link.dataset.recipe === openRecipe);
     (previous || document.querySelector('#catalog-title')).focus();
   }
+  openRecipe = undefined;
 }
 
 async function initialize() {

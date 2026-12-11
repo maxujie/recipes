@@ -1,3 +1,7 @@
+export function closeFlowchart() {
+  document.querySelector('.flowchart-dialog[open]')?.close();
+}
+
 export function openFlowchart(svg, trigger) {
   const inline = svg.parentElement;
   const { width, height } = svg.viewBox.baseVal;
@@ -18,31 +22,17 @@ export function openFlowchart(svg, trigger) {
 
   let scale;
   let fittedScale;
-  let fitted = true;
   let pinchDistance = 0;
 
-  function setScale(next, anchor) {
-    const before = svg.getBoundingClientRect();
-    const point = anchor || (() => {
-      const bounds = viewport.getBoundingClientRect();
-      return { x: bounds.x + bounds.width / 2, y: bounds.y + bounds.height / 2 };
-    })();
-    const x = (point.x - before.x) / before.width;
-    const y = (point.y - before.y) / before.height;
-
+  function setScale(next) {
     scale = Math.max(fittedScale, Math.min(next, 3));
     graph.style.setProperty('--chart-width', width * scale + 'px');
     graph.style.setProperty('--chart-height', height * scale + 'px');
-
-    const after = svg.getBoundingClientRect();
-    viewport.scrollLeft += after.x + after.width * x - point.x;
-    viewport.scrollTop += after.y + after.height * y - point.y;
     smaller.disabled = scale <= fittedScale;
     larger.disabled = scale >= 3;
   }
 
   function fit() {
-    fitted = true;
     setScale(fittedScale);
     viewport.scrollTo(0, 0);
   }
@@ -51,14 +41,24 @@ export function openFlowchart(svg, trigger) {
     const style = getComputedStyle(graph);
     const availableWidth = viewport.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
     const availableHeight = viewport.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+    const wasFitted = scale === fittedScale;
     fittedScale = Math.min(availableWidth / width, availableHeight / height, 1);
-    if (fitted) fit();
+    if (wasFitted) fit();
     else setScale(scale);
   }
 
   function zoom(factor, anchor) {
-    fitted = false;
-    setScale(scale * factor, anchor);
+    const bounds = viewport.getBoundingClientRect();
+    const point = anchor ?? { x: bounds.x + bounds.width / 2, y: bounds.y + bounds.height / 2 };
+    const before = svg.getBoundingClientRect();
+    const x = (point.x - before.x) / before.width;
+    const y = (point.y - before.y) / before.height;
+
+    setScale(scale * factor);
+
+    const after = svg.getBoundingClientRect();
+    viewport.scrollLeft += after.x + after.width * x - point.x;
+    viewport.scrollTop += after.y + after.height * y - point.y;
   }
 
   function button(text, label, action) {
