@@ -174,21 +174,17 @@ function sectionContent(section) {
   return node;
 }
 
-function nutritionGroup({ basis, name, metrics, description }) {
+function nutritionGroup({ basis, name, metrics }) {
   const block = element('div', 'nutrition-group');
   const label = name && name !== '整份' ? basis + ' · ' + name : basis;
   block.append(element('p', 'nutrition-basis', label));
-
-  if (metrics.some(metric => !metric.amount)) {
-    block.append(element('p', 'nutrition-description', description));
-    return block;
-  }
 
   const list = element('dl', 'nutrition-metrics');
   for (const { name, amount, unit } of metrics) {
     const pair = element('div');
     const value = element('dd');
-    value.append(element('strong', '', amount), ' ', element('span', '', unit));
+    value.append(element('strong', '', amount || '—'));
+    if (amount) value.append(' ', element('span', '', unit));
     pair.append(element('dt', '', name), value);
     list.append(pair);
   }

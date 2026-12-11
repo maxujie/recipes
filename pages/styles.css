@@ -121,7 +121,6 @@ h1, h2, p { margin: 0; }
 .nutrition-metrics dd { margin: 3px 0 0; font-size: .8125rem; font-variant-numeric: tabular-nums; line-height: 1.35; }
 .nutrition-metrics dd strong { font-size: 1rem; }
 .nutrition-metrics dd span { color: var(--muted); }
-.nutrition-description { font-size: .875rem; }
 .detail-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 23px; color: var(--muted); font-size: .875rem; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

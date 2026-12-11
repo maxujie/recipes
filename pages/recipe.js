@@ -62,31 +62,10 @@ function parseBlocks(lines) {
   return blocks;
 }
 
-const nutritionMetrics = [
-  ['热量', /^(?:热量\s*)?((?:约\s*)?\d+(?:\.\d+)?)\s*kcal$/],
-  ['蛋白质', /^蛋白质\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
-  ['碳水化合物', /^碳水化合物\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
-  ['脂肪', /^脂肪\s*((?:约\s*)?\d+(?:\.\d+)?)\s*g$/],
-];
-
-function nutritionGroups(entries) {
-  return entries.flatMap(({ label, value, items }) => {
-    const [, scope = '每人份'] = label.match(/^[^（(]+[（(](.+)[）)]$/) || [];
-    const [basis, variant] = scope.split(/[，,]/).map(part => part.trim());
-    const rows = value ? [[variant, value]] : items.map(item => {
-      const [, name, description] = item.match(/^([^：:]+)[：:]\s*(.+)$/) || [];
-      return [name, description || item];
-    });
-    return rows.map(([name, description]) => {
-      const fields = description.split(/[，,]/).map(field => field.trim());
-      const metrics = nutritionMetrics.map(([name, pattern]) => {
-        const amount = fields.map(field => field.match(pattern)).find(Boolean)?.[1];
-        return { name, amount, unit: name === '热量' ? 'kcal' : 'g' };
-      });
-      return { basis, name, metrics, description };
-    });
-  });
-}
+const nutritionHeading = /^-\s+营养成分[（(]([^）)]+)[）)][：:]\s*$/;
+const nutritionGroup = /^ {2}-\s+([^：:]+)[：:]\s*$/;
+const nutritionField = /^ {4}-\s+([^：:]+)[：:]\s*((?:约\s*)?\d+(?:\.\d+)?)\s+(kcal|g)\s*$/;
+const nutritionMetrics = [['热量', 'kcal'], ['蛋白质', 'g'], ['碳水化合物', 'g'], ['脂肪', 'g']];
 
 export function parseRecipe(markdown, file) {
   const lines = markdown.replace(/^\uFEFF/, '').split(/\r?\n/);
@@ -96,6 +75,8 @@ export function parseRecipe(markdown, file) {
   const title = lines[titleIndex].replace(/^#\s+/, '').trim();
   const fields = new Map();
   const nutrition = [];
+  let nutritionBasis = '';
+  let currentNutrition;
   const sections = [{ title: '', lines: [] }];
   for (const line of lines.slice(titleIndex + 1)) {
     const heading = line.match(/^##\s+(.+)$/);
@@ -104,19 +85,36 @@ export function parseRecipe(markdown, file) {
       continue;
     }
 
-    const metadata = sections.length === 1 && !sections[0].lines.some(value => value.trim())
-      && line.match(metadataLine);
-    if (metadata) {
-      const [, label, value] = metadata;
-      if (label.startsWith('营养成分')) nutrition.push({ label, value, items: [] });
-      else fields.set(label, value);
-      continue;
-    }
+    if (sections.length === 1) {
+      const basis = line.match(nutritionHeading);
+      if (basis) {
+        nutritionBasis = basis[1].trim();
+        currentNutrition = undefined;
+        continue;
+      }
 
-    const nutritionItem = sections.length === 1 && line.match(/^\s{2,}-\s+(.+)$/);
-    if (nutritionItem && nutrition.length && !nutrition.at(-1).value) {
-      nutrition.at(-1).items.push(nutritionItem[1]);
-      continue;
+      if (nutritionBasis) {
+        const group = line.match(nutritionGroup);
+        if (group) {
+          currentNutrition = { basis: nutritionBasis, name: group[1].trim(), values: new Map() };
+          nutrition.push(currentNutrition);
+          continue;
+        }
+
+        const field = line.match(nutritionField);
+        if (field && currentNutrition) {
+          const [, name, amount, unit] = field;
+          currentNutrition.values.set(name.trim(), { amount, unit });
+          continue;
+        }
+      }
+
+      const metadata = !sections[0].lines.some(value => value.trim()) && line.match(metadataLine);
+      if (metadata) {
+        nutritionBasis = '';
+        fields.set(metadata[1], metadata[2]);
+        continue;
+      }
     }
     sections.at(-1).lines.push(line);
   }
@@ -138,7 +136,14 @@ export function parseRecipe(markdown, file) {
     created: fields.get('创建日期') || '',
     updated: fields.get('最后修改时间') || '',
     ingredients: table.rows.map(row => row[table.headers.indexOf('食材')]).filter(Boolean),
-    nutrition: nutritionGroups(nutrition),
+    nutrition: nutrition.map(({ basis, name, values }) => ({
+      basis,
+      name,
+      metrics: nutritionMetrics.map(([name, unit]) => {
+        const value = values.get(name);
+        return { name, unit, amount: value?.unit === unit ? value.amount : '' };
+      }),
+    })),
     sections: content,
   };
 }
