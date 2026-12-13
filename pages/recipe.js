@@ -142,10 +142,13 @@ export function parseRecipe(markdown, file) {
     throw new Error('缺少食材表');
   }
 
+  const artwork = fields.get('成品插画')?.match(/^\[([^\]]+)\]\((\.\.\/images\/[a-z0-9-]+\.svg)\)$/);
+
   return {
     file,
     title,
     icon: fields.get('展示图标') || '🍽️',
+    artwork: artwork ? { alt: artwork[1], path: artwork[2] } : undefined,
     servings: fields.get('份量'),
     time: fields.get('时间'),
     tags: (fields.get('标签') || '').split(/[,，]/).map(tag => tag.trim()).filter(Boolean),
