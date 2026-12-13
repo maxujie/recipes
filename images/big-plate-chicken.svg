@@ -1,134 +1,128 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
-<title id="title">大盘鸡</title>
-<desc id="desc">盘里的豆瓣炖鸡和土豆块裹着红亮酱汁，青椒留着鲜绿色，宽面拌过汤汁摆在前侧。</desc>
-<defs>
-  <radialGradient id="paper" cx=".32" cy=".25" r=".88"><stop stop-color="#f8efe0"/><stop offset="1" stop-color="#dbc7ad"/></radialGradient>
-  <radialGradient id="shadow"><stop stop-color="#45312d" stop-opacity=".34"/><stop offset="1" stop-color="#45312d" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="640" height="424" fill="url(#paper)"/>
-<ellipse cx="322" cy="290" rx="246" ry="111" fill="url(#shadow)"/>
-<ellipse cx="320" cy="230" rx="228" ry="134" fill="#bba282"/>
-<ellipse cx="320" cy="220" rx="228" ry="132" fill="#e3d7bd" stroke="#bba282" stroke-width="1.5"/>
-<ellipse cx="320" cy="220" rx="201" ry="111" fill="#f5ead2" stroke="#bba282" stroke-width="1.2" opacity=".94"/>
-<path d="M110 213c4-46 81-97 191-108m-163 187c64 49 196 63 292 28" fill="none" stroke="#fff9e9" stroke-width="2.5" opacity=".63" stroke-linecap="round"/>
-<defs>
-<linearGradient id="stew" x2="0" y2="1"><stop stop-color="#c86f42"/><stop offset="1" stop-color="#824731"/></linearGradient>
-<g id="potato"><path d="M1 12 13 2 30 5 41 17 38 33 20 40 3 30Z" fill="#bf7e43" stroke="#98613b" stroke-width="1.4"/><path d="M1 12 13 2 30 5 41 17 22 24 3 18Z" fill="#e8b565"/><path d="m5 13 9-8 14 2m-5 20 13-7" fill="none" stroke="#f4cf83" stroke-width="2" opacity=".72"/></g>
-<g id="chicken"><path d="M0 17 11 4Q16 0 32 6l11 7 5 14-8 12-16 6L9 37 1 30Z" fill="#a65b3a" stroke="#7f4933" stroke-width="1.4"/><path d="M4 17 14 7q11-1 20 4l9 7-10 10-13-5-12 3Z" fill="#cb8b54"/><path d="m7 19 10-6 12 3m9 4 4 5m-20 10 11 1" fill="none" stroke="#e4a666" stroke-width="2.1"/><path d="m12 27 8 2m15 3 5-5" stroke="#8b4a34" stroke-width="2"/></g>
-<path id="green" d="M0 12 15 2 36 8 29 25 13 20 4 21Z" fill="#6e8b47" stroke="#496136" stroke-width="1.7"/>
-<g id="ribbon" fill="none" stroke-linecap="round"><path d="M0 2c25 23 56-22 86-8s47 9 54 0" stroke="#76412c" stroke-width="13"/><path d="M0 2c25 23 56-22 86-8s47 9 54 0" stroke="#dd9e5d" stroke-width="10"/><path d="M0 1c25 23 56-22 86-8s47 9 54 0" stroke="#f6cc8a" stroke-width="3"/></g>
-</defs>
-<path d="M153 225q5-42 45-51 22-30 76-23 60-26 105-5 62 4 73 43 27 15 19 54 1 40-48 48-27 22-76 17-61 16-121-2-56-5-69-38-15-19-4-43Z" fill="url(#stew)"/>
-<use href="#ribbon" transform="translate(251 285) rotate(3) scale(1.09)"/>
-<use href="#ribbon" transform="translate(232 296) rotate(-5) scale(1.29)"/>
-<use href="#ribbon" transform="translate(277 313) rotate(-11) scale(1.0)"/>
-<use href="#ribbon" transform="translate(318 277) rotate(8) scale(1.09)"/>
-<use href="#ribbon" transform="translate(190 278) rotate(10) scale(0.76)"/>
-<use href="#chicken" transform="translate(170 212) rotate(-19) scale(1.34)"/>
-<use href="#chicken" transform="translate(220 161) rotate(5) scale(1.08)"/>
-<use href="#chicken" transform="translate(293 172) rotate(21) scale(1.25)"/>
-<use href="#chicken" transform="translate(349 149) rotate(-10) scale(1.13)"/>
-<use href="#chicken" transform="translate(388 206) rotate(14) scale(1.23)"/>
-<use href="#chicken" transform="translate(278 225) rotate(-10) scale(1.43)"/>
-<use href="#chicken" transform="translate(212 243) rotate(-13) scale(1.13)"/>
-<use href="#chicken" transform="translate(345 254) rotate(-18) scale(1.18)"/>
-<use href="#potato" transform="translate(204 193) rotate(6) scale(1.26)"/>
-<use href="#potato" transform="translate(262 156) rotate(-10) scale(1.18)"/>
-<use href="#potato" transform="translate(369 170) rotate(11) scale(1.4)"/>
-<use href="#potato" transform="translate(335 211) rotate(-14) scale(1.36)"/>
-<use href="#potato" transform="translate(236 223) rotate(19) scale(1.4)"/>
-<use href="#potato" transform="translate(303 269) rotate(-7) scale(1.0)"/>
-<use href="#green" transform="translate(199 172) rotate(12) scale(0.91)"/>
-<use href="#green" transform="translate(269 203) rotate(23) scale(1.0)"/>
-<use href="#green" transform="translate(326 150) rotate(6) scale(0.88)"/>
-<use href="#green" transform="translate(377 242) rotate(16) scale(1.04)"/>
-<use href="#green" transform="translate(250 264) rotate(-24) scale(1.1)"/>
-<use href="#green" transform="translate(423 199) rotate(35) scale(0.95)"/>
-<g opacity=".73">
-<ellipse cx="342" cy="221" rx="1.6" ry="1.2" fill="#653b2d"/>
-<ellipse cx="314" cy="202" rx="1.6" ry="2" fill="#653b2d"/>
-<ellipse cx="222" cy="191" rx="2.5" ry="0.7" fill="#f0b777"/>
-<ellipse cx="362" cy="241" rx="3.1" ry="2" fill="#a54f32"/>
-<ellipse cx="374" cy="213" rx="2.5" ry="1.5" fill="#a54f32"/>
-<ellipse cx="340" cy="221" rx="1.2" ry="1.5" fill="#653b2d"/>
-<ellipse cx="332" cy="243" rx="3.1" ry="1.2" fill="#f0b777"/>
-<ellipse cx="201" cy="210" rx="0.8" ry="0.7" fill="#653b2d"/>
-<ellipse cx="219" cy="218" rx="1.6" ry="0.7" fill="#f0b777"/>
-<ellipse cx="220" cy="243" rx="2.5" ry="1.2" fill="#a54f32"/>
-<ellipse cx="264" cy="233" rx="0.8" ry="1.5" fill="#c77746"/>
-<ellipse cx="288" cy="264" rx="1.6" ry="0.7" fill="#c77746"/>
-<ellipse cx="268" cy="180" rx="1.2" ry="2" fill="#653b2d"/>
-<ellipse cx="267" cy="226" rx="3.1" ry="1.2" fill="#a54f32"/>
-<ellipse cx="219" cy="186" rx="3.1" ry="0.7" fill="#c77746"/>
-<ellipse cx="261" cy="203" rx="2.5" ry="1.5" fill="#a54f32"/>
-<ellipse cx="338" cy="174" rx="1.6" ry="0.7" fill="#653b2d"/>
-<ellipse cx="252" cy="218" rx="1.6" ry="0.7" fill="#c77746"/>
-<ellipse cx="325" cy="162" rx="1.2" ry="2" fill="#653b2d"/>
-<ellipse cx="317" cy="229" rx="0.8" ry="0.7" fill="#a54f32"/>
-<ellipse cx="271" cy="262" rx="1.6" ry="0.7" fill="#f0b777"/>
-<ellipse cx="184" cy="231" rx="2.5" ry="2" fill="#c77746"/>
-<ellipse cx="266" cy="254" rx="3.1" ry="1.2" fill="#a54f32"/>
-<ellipse cx="234" cy="208" rx="1.6" ry="2" fill="#f0b777"/>
-<ellipse cx="264" cy="165" rx="0.8" ry="0.7" fill="#f0b777"/>
-<ellipse cx="251" cy="189" rx="2.5" ry="2" fill="#f0b777"/>
-<ellipse cx="202" cy="189" rx="1.6" ry="0.7" fill="#653b2d"/>
-<ellipse cx="344" cy="222" rx="1.6" ry="2" fill="#f0b777"/>
-<ellipse cx="427" cy="215" rx="1.2" ry="1.2" fill="#653b2d"/>
-<ellipse cx="359" cy="251" rx="3.1" ry="0.7" fill="#653b2d"/>
-<ellipse cx="406" cy="189" rx="2.5" ry="0.7" fill="#a54f32"/>
-<ellipse cx="238" cy="215" rx="1.6" ry="0.7" fill="#653b2d"/>
-<ellipse cx="278" cy="171" rx="1.2" ry="1.2" fill="#653b2d"/>
-<ellipse cx="368" cy="229" rx="1.2" ry="2" fill="#a54f32"/>
-<ellipse cx="324" cy="236" rx="3.1" ry="0.7" fill="#c77746"/>
-<ellipse cx="232" cy="195" rx="0.8" ry="2" fill="#f0b777"/>
-<ellipse cx="269" cy="202" rx="2.5" ry="1.2" fill="#f0b777"/>
-<ellipse cx="265" cy="190" rx="1.6" ry="2" fill="#f0b777"/>
-<ellipse cx="296" cy="203" rx="1.2" ry="0.7" fill="#a54f32"/>
-<ellipse cx="325" cy="257" rx="1.2" ry="0.7" fill="#a54f32"/>
-<ellipse cx="388" cy="237" rx="3.1" ry="0.7" fill="#c77746"/>
-<ellipse cx="290" cy="173" rx="1.6" ry="2" fill="#f0b777"/>
-<ellipse cx="260" cy="251" rx="1.6" ry="0.7" fill="#c77746"/>
-<ellipse cx="303" cy="204" rx="2.5" ry="1.5" fill="#653b2d"/>
-<ellipse cx="380" cy="222" rx="3.1" ry="1.2" fill="#f0b777"/>
-<ellipse cx="363" cy="238" rx="1.2" ry="1.5" fill="#f0b777"/>
-<ellipse cx="203" cy="199" rx="1.2" ry="2" fill="#653b2d"/>
-<ellipse cx="301" cy="194" rx="1.6" ry="0.7" fill="#c77746"/>
-<ellipse cx="389" cy="183" rx="3.1" ry="2" fill="#a54f32"/>
-<ellipse cx="312" cy="165" rx="2.5" ry="1.2" fill="#a54f32"/>
-<ellipse cx="376" cy="193" rx="0.8" ry="1.2" fill="#a54f32"/>
-<ellipse cx="374" cy="191" rx="3.1" ry="2" fill="#653b2d"/>
-<ellipse cx="414" cy="193" rx="3.1" ry="0.7" fill="#653b2d"/>
-<ellipse cx="391" cy="182" rx="2.5" ry="0.7" fill="#a54f32"/>
-<ellipse cx="314" cy="203" rx="0.8" ry="0.7" fill="#f0b777"/>
-<ellipse cx="366" cy="189" rx="3.1" ry="1.5" fill="#a54f32"/>
-<ellipse cx="302" cy="203" rx="2.5" ry="0.7" fill="#a54f32"/>
-<ellipse cx="312" cy="162" rx="1.6" ry="0.7" fill="#653b2d"/>
-<ellipse cx="207" cy="182" rx="1.2" ry="0.7" fill="#f0b777"/>
-<ellipse cx="319" cy="196" rx="0.8" ry="1.5" fill="#c77746"/>
-<ellipse cx="354" cy="235" rx="2.5" ry="1.2" fill="#a54f32"/>
-<ellipse cx="260" cy="219" rx="1.6" ry="1.2" fill="#653b2d"/>
-<ellipse cx="327" cy="202" rx="1.2" ry="2" fill="#653b2d"/>
-<ellipse cx="304" cy="218" rx="0.8" ry="2" fill="#f0b777"/>
-<ellipse cx="342" cy="215" rx="3.1" ry="2" fill="#c77746"/>
-<ellipse cx="287" cy="215" rx="0.8" ry="0.7" fill="#f0b777"/>
-<ellipse cx="211" cy="247" rx="1.2" ry="1.2" fill="#c77746"/>
-<ellipse cx="405" cy="196" rx="3.1" ry="2" fill="#c77746"/>
-<ellipse cx="260" cy="255" rx="1.6" ry="1.5" fill="#f0b777"/>
-<ellipse cx="302" cy="181" rx="0.8" ry="0.7" fill="#c77746"/>
-<ellipse cx="341" cy="242" rx="1.6" ry="2" fill="#f0b777"/>
-<ellipse cx="254" cy="245" rx="0.8" ry="2" fill="#c77746"/>
-<ellipse cx="316" cy="248" rx="3.1" ry="2" fill="#c77746"/>
-<ellipse cx="320" cy="209" rx="1.6" ry="1.2" fill="#653b2d"/>
-<ellipse cx="351" cy="236" rx="0.8" ry="2" fill="#c77746"/>
-<ellipse cx="349" cy="224" rx="0.8" ry="1.2" fill="#c77746"/>
-<ellipse cx="360" cy="245" rx="3.1" ry="0.7" fill="#c77746"/>
-<ellipse cx="304" cy="231" rx="1.2" ry="1.2" fill="#653b2d"/>
-<ellipse cx="209" cy="224" rx="1.2" ry="0.7" fill="#c77746"/>
-<ellipse cx="369" cy="223" rx="2.5" ry="1.2" fill="#c77746"/>
-<ellipse cx="196" cy="239" rx="1.2" ry="1.2" fill="#c77746"/>
-<ellipse cx="367" cy="221" rx="1.2" ry="1.5" fill="#653b2d"/>
-<ellipse cx="413" cy="219" rx="0.8" ry="2" fill="#c77746"/>
-<ellipse cx="273" cy="216" rx="0.8" ry="1.5" fill="#f0b777"/>
-<ellipse cx="247" cy="254" rx="0.8" ry="0.7" fill="#f0b777"/>
-</g>
+  <title id="title">大盘鸡</title>
+  <desc id="desc">浅瓷盘盛着豆瓣酱炖鸡腿肉、金黄土豆和青椒。盘前露出浸着红亮酱汁的宽面。</desc>
+  <defs>
+    <radialGradient id="paper" cx=".43" cy=".28" r=".8">
+      <stop stop-color="#fff4df"/>
+      <stop offset="1" stop-color="#efd9b9"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#633b23" stop-opacity=".36"/>
+      <stop offset=".68" stop-color="#633b23" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#633b23" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="porcelain" x2=".12" y2="1">
+      <stop stop-color="#fffdf4"/>
+      <stop offset=".56" stop-color="#f6e7cb"/>
+      <stop offset="1" stop-color="#fff8e7"/>
+    </linearGradient>
+    <linearGradient id="sauce" x2=".1" y2="1">
+      <stop stop-color="#a74823"/>
+      <stop offset=".55" stop-color="#ae3f1a"/>
+      <stop offset="1" stop-color="#cb6027"/>
+    </linearGradient>
+    <linearGradient id="seared" x2=".25" y2="1">
+      <stop stop-color="#e6984e"/>
+      <stop offset=".47" stop-color="#bb602c"/>
+      <stop offset="1" stop-color="#9b4926"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".25" y2="1">
+      <stop stop-color="#ffe28c"/>
+      <stop offset="1" stop-color="#dda148"/>
+    </linearGradient>
+    <linearGradient id="noodle" x2="0" y2="1">
+      <stop stop-color="#ffe0a0"/>
+      <stop offset="1" stop-color="#efb265"/>
+    </linearGradient>
+
+    <g id="thigh-a" stroke-linejoin="round">
+      <path d="M4 41Q1 31 9 21L19 9Q27 3 39 5l16 2q13 0 21 11l11 14q7 9 0 19L73 67q-5 6-20 7L25 69Q7 64 4 51Z" fill="#91441f" stroke="#73391f" stroke-width="2"/>
+      <path d="M7 38q1-10 12-21L28 9q9-4 23 0l13 2q10 4 19 19l3 6q-6 10-17 13l-19 2-15 8-17-7Q9 48 7 38Z" fill="url(#seared)"/>
+      <path d="M16 57q14 9 31 9l18-6 14-14-8 17-12 6q-21 2-38-5Z" fill="#b96435"/>
+      <path d="M17 29q7-10 18-12 6-1 13 2l-11 2-7 8q-9-2-13 0Zm26 20 14-10 14 1-5 6q-13 0-23 3Z" fill="#efab65" opacity=".86"/>
+      <path d="M42 11q6 8 16 10l7 8-15-4-13-7ZM18 39q7-3 15 2l-4 4-9-2Zm46-5 8 1 5 4-5 2Z" fill="#98411e"/>
+      <path d="M23 23q7-7 15-7m14 30 9-5m-36 19 11 3" fill="none" stroke="#ffcb82" stroke-opacity=".72" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <g id="thigh-b" stroke-linejoin="round">
+      <path d="M7 28 20 12Q26 7 39 8l13-5q12-1 21 11l13 16q5 10-2 20L70 65q-7 8-21 6l-19-2-17-8Q2 56 3 45Z" fill="#8b3c22" stroke="#773820" stroke-width="2"/>
+      <path d="M8 30 22 14q8-4 18-2l13-5q9-1 16 7l13 15q6 8-2 15l-13 6-14-3-16 9-15-3Q7 48 8 30Z" fill="url(#seared)"/>
+      <path d="M11 48q9 12 25 12l18-8 14 3 13-7-10 14-12 5-23-2-18-7Z" fill="#b45f35"/>
+      <path d="M20 28q5-9 16-10l12-3-5 6-11 5Zm31 16 10-8 12 4q-9 1-13 7Z" fill="#e8a05f"/>
+      <path d="m48 13 11 1 9 10-8-3-11-1Zm-30 23 15-5 10 3-9 4-8-3Zm22 13 7-3-2 5-7 3Z" fill="#9c4624"/>
+      <path d="M23 26q7-6 15-7m20 24 8-3m-43 19 9 3" fill="none" stroke="#ffcb82" stroke-opacity=".68" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <g id="potato" stroke-linejoin="round">
+      <path d="M2 29 10 12Q13 7 20 6l32-3q8 0 12 7l13 19-7 25-19 13-31-4L5 47Z" fill="#bd742e" stroke="#a3632b" stroke-width="2"/>
+      <path d="M4 28 13 12q4-4 10-4l28-3q7 0 11 6l12 17-22 16-32-3Z" fill="url(#gold)"/>
+      <path d="m4 30 16 11 32 4-3 19-28-3L7 46Z" fill="#e3a24a"/>
+      <path d="m53 46 21-16-7 23-17 11Z" fill="#c78235"/>
+      <path d="M12 26 20 15l28-5 9 6-28 3Zm13 18 21 3-5 4-15-2Z" fill="#ffe6a0" opacity=".82"/>
+    </g>
+
+    <g id="pepper" stroke-linejoin="round">
+      <path d="M3 20 16 6q3-4 10-2l36 9q7 2 6 9l-6 20-25 2L10 34Q4 31 3 20Z" fill="#496022" stroke="#405323" stroke-width="2"/>
+      <path d="M6 20 18 8q3-3 9-2l32 9q6 2 6 5l-6 16-19 1L13 28Z" fill="#74933c"/>
+      <path d="M12 19 21 10l31 7-8 6-23-7Zm45 6 4-3-4 11-10 2Z" fill="#a5b957"/>
+      <path d="m16 31 25 8 15-1" fill="none" stroke="#596f2d" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="640" height="424" fill="url(#paper)"/>
+  <ellipse cx="322" cy="310" rx="273" ry="80" fill="url(#shadow)"/>
+  <path d="M65 231c9-74 125-128 254-131 138-2 247 56 256 130l-5 17c-19 69-125 124-252 125C196 372 89 320 68 253Z" fill="#b7a287" stroke="#8c7560" stroke-width="2.4"/>
+  <path d="M67 235c16 71 128 129 252 128 133-1 242-61 254-132" fill="none" stroke="#d6c1a4" stroke-width="6"/>
+  <ellipse cx="320" cy="225" rx="255" ry="128" fill="url(#porcelain)" stroke="#a89073" stroke-width="2.4"/>
+  <ellipse cx="320" cy="225" rx="243" ry="117" fill="none" stroke="#738581" stroke-width="4"/>
+  <ellipse cx="320" cy="224" rx="223" ry="103" fill="#e4cbaa" stroke="#c9ad89" stroke-width="2"/>
+  <path d="M90 246c20 51 114 104 231 105 101 0 193-43 224-82" fill="none" stroke="#fff8e7" stroke-linecap="round" stroke-width="3.5"/>
+
+  <path d="M121 224q3-32 45-50 34-28 101-36 65-16 123-1 70 3 104 35 42 19 39 56 3 41-42 61-41 35-156 39-90 3-158-24-67-24-56-80Z" fill="url(#sauce)" stroke="#9f4721" stroke-width="2"/>
+  <path d="M134 244q3 31 74 56m168 18q77-5 111-32m8-95q17 12 22 30" fill="none" stroke="#ec9243" stroke-linecap="round" stroke-width="5"/>
+  <path d="M150 247q8 20 30 26m284 22 16-8m26-50 5 7m-347-47 15-9" fill="none" stroke="#ffbb60" stroke-linecap="round" stroke-width="2.6"/>
+
+  <!-- Wide noodles sit under the stew and show at the front of the plate. -->
+  <g fill="url(#noodle)" stroke="#a35b32" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M448 209c-31 22-39 45 5 48 21 2 31 14 24 25-10 14-49 19-93 12l-7-17c42 5 70 6 77-1-37-7-58-8-63-25-5-15 21-38 44-53Z"/>
+    <path d="M192 199c-33 16-55 36-44 49 10 11 40 10 70 5l8 16c-42 12-83 11-96-9-15-23 13-49 48-70Z"/>
+    <path d="M276 232c-37 15-40 29-13 37 29 9 68-5 98 2 25 5 43 21 69 23l-4 17c-34 0-49-16-71-21-28-5-70 7-101-1-42-11-41-44 8-65Z"/>
+    <path d="M229 250c-31 16-38 36-6 43 29 6 49-4 75-2 29 2 51 17 79 12l1 16c-32 8-57-6-83-9-27-2-56 10-88 0-38-13-31-44 11-67Z"/>
+    <path d="M306 269c-12 13-8 24 17 23 26-1 54-21 88-18l4 17c-29-3-60 19-90 19-37 0-53-19-42-39Z"/>
+  </g>
+  <path d="M143 241q-5 13 31 17m38 18q-13 15 23 22m34-24q30 9 62 2m19 24q21-7 38-15m61-17 11 6" fill="none" stroke="#fff0be" stroke-opacity=".81" stroke-width="3.1" stroke-linecap="round"/>
+
+  <!-- The food follows the plate perspective, with larger pieces toward the front. -->
+  <use href="#potato" transform="translate(181 141) rotate(-17) scale(.79)"/>
+  <use href="#thigh-a" transform="translate(216 104) rotate(-11) scale(.91)"/>
+  <use href="#pepper" transform="translate(274 125) rotate(-25) scale(.84)"/>
+  <use href="#thigh-b" transform="translate(312 101) rotate(11) scale(.93)"/>
+  <use href="#potato" transform="translate(378 121) rotate(15) scale(.83)"/>
+  <use href="#thigh-a" transform="translate(410 152) rotate(17) scale(.86)"/>
+  <use href="#pepper" transform="translate(458 181) rotate(33) scale(.93)"/>
+  <use href="#thigh-b" transform="translate(147 181) rotate(-9) scale(.98)"/>
+  <use href="#potato" transform="translate(238 152) rotate(8) scale(.94)"/>
+  <use href="#thigh-b" transform="translate(284 150) rotate(-6) scale(1.13)"/>
+  <use href="#pepper" transform="translate(361 166) rotate(13) scale(.94)"/>
+  <use href="#potato" transform="translate(402 186) rotate(-10) scale(1.03)"/>
+  <use href="#pepper" transform="translate(169 221) rotate(-26) scale(.97)"/>
+  <use href="#potato" transform="translate(197 211) rotate(11) scale(1.01)"/>
+  <use href="#pepper" transform="translate(257 209) rotate(28) scale(.81)"/>
+  <use href="#thigh-a" transform="translate(276 215) rotate(4) scale(1.07)"/>
+  <use href="#potato" transform="translate(347 220) rotate(-13) scale(.91)"/>
+  <use href="#thigh-b" transform="translate(432 226) rotate(13) scale(.86)"/>
+  <use href="#pepper" transform="translate(400 245) rotate(23) scale(.74)"/>
+
+  <path d="M181 256q8 4 17 2m72 18 14 4m79-7 10-5m69 12 11-1m24-26 10-3" fill="none" stroke="#f6a357" stroke-width="2.7" stroke-linecap="round"/>
+  <g fill="none" stroke="#7e381f" stroke-width="1.7" stroke-linecap="round" opacity=".67">
+    <path d="M243 114q6 1 10 5m-17-2 4 1m105 2q7 1 12 6m-12-2 5 3m-49 41q6-3 13-3m-7 5 6-1m13 69q8 0 13 4m-9 2 6 2m120 18 5 3"/>
+  </g>
+  <g fill="#8d3a20" opacity=".72">
+    <ellipse cx="177" cy="205" rx="2.9" ry="1.5"/>
+    <ellipse cx="223" cy="239" rx="3" ry="1.6"/>
+    <ellipse cx="269" cy="179" rx="2.7" ry="1.4"/>
+    <ellipse cx="307" cy="239" rx="3.8" ry="1.4"/>
+    <ellipse cx="400" cy="211" rx="2.8" ry="1.5"/>
+    <ellipse cx="441" cy="221" rx="2.6" ry="1.3"/>
+  </g>
 </svg>
