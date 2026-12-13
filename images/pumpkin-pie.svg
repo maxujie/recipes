@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<title id="title">南瓜派</title>
+<desc id="desc">熟饼干派皮包着平整的南瓜馅，一块切片露出馅和派皮。派面有可选的巧克力小猫、巫师帽、小幽灵、月亮和星星。</desc>
+<defs>
+  <radialGradient id="paper" cx=".32" cy=".25" r=".88"><stop stop-color="#f8efe0"/><stop offset="1" stop-color="#dbc7ad"/></radialGradient>
+  <radialGradient id="shadow"><stop stop-color="#45312d" stop-opacity=".34"/><stop offset="1" stop-color="#45312d" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="322" cy="290" rx="246" ry="111" fill="url(#shadow)"/>
+<ellipse cx="320" cy="230" rx="228" ry="134" fill="#84988b"/>
+<ellipse cx="320" cy="220" rx="228" ry="132" fill="#becfc2" stroke="#84988b" stroke-width="1.5"/>
+<ellipse cx="320" cy="220" rx="201" ry="111" fill="#e3e6d1" stroke="#84988b" stroke-width="1.2" opacity=".94"/>
+<path d="M110 213c4-46 81-97 191-108m-163 187c64 49 196 63 292 28" fill="none" stroke="#fff9e9" stroke-width="2.5" opacity=".63" stroke-linecap="round"/>
+<defs>
+<linearGradient id="pumpkin" x2=".3" y2="1"><stop stop-color="#e9a960"/><stop offset="1" stop-color="#c97843"/></linearGradient>
+<linearGradient id="crumb" x2=".2" y2="1"><stop stop-color="#cb9562"/><stop offset="1" stop-color="#8d5639"/></linearGradient>
+</defs>
+<path d="M171 199c0-43 64-77 143-77s146 34 146 77v24c0 47-65 77-146 77s-143-34-143-77Z" fill="url(#crumb)" stroke="#925e41" stroke-width="2"/>
+<ellipse cx="314" cy="198" rx="145" ry="79" fill="#d5a36e" stroke="#a4744e" stroke-width="2"/>
+<ellipse cx="314" cy="198" rx="132" ry="68" fill="url(#pumpkin)" stroke="#ac683f" stroke-width="1.4"/>
+<path d="M186 198c6-36 62-67 119-68m-129 88c15 36 74 63 145 62" fill="none" stroke="#f4c98d" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+<path d="m313 190 133 24c-2 15-20 34-43 40Z" fill="#b7aa89"/>
+<path d="m313 190 90 64v22l-94-73Z" fill="#a96d48"/>
+<path d="m313 190 133 24-1 24-136-35Z" fill="#d18a4e"/>
+<path d="M357 274l118-10c5 13-2 26-13 42l-105-12Z" fill="url(#crumb)" stroke="#925e41" stroke-width="1.7"/>
+<path d="M357 274l118-10c5 13-2 26-13 42Z" fill="url(#pumpkin)" stroke="#a76e43" stroke-width="1.6"/>
+<path d="m363 284 96 31m-88-30 46 4" fill="none" stroke="#f4b66f" stroke-width="1.7" opacity=".75"/>
+<g fill="none" stroke="#58342b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M212 213q-11-10-2-23l3-13 11 9 17-2 12-10 4 15q12 15-2 25-19 12-43-1Z"/>
+ <path d="m225 203 5 2 4-3m-24 0-8-2m50-2 8-4m-49 12-7 2m51-7 8 1M220 195l1 1m22-3 1 1"/>
+ <path d="M222 182q19 3 46-8l-15-2-9-18-18 8 9 5-5 9Z"/>
+</g>
+<path d="M345 156q-3-12 12-14 17-2 20 11l9 13-8-3-7 4-9-3-9 5 2-6Z" fill="#fff0d5" stroke="#e7b777" stroke-width="1.4"/>
+<path d="m358 152 1 1m9-1 1 1" stroke="#684335" stroke-width="3" stroke-linecap="round"/>
+<path d="M294 155q11 7 3 16-10 5-17-2 13 0 14-14Zm85 22 2 5 5 1-5 2-2 5-2-5-5-2 5-1Zm-48-12 2 5 5 1-5 2-2 5-2-5-5-2 5-1Z" fill="#fff0d5"/>
+<g opacity=".73">
+<ellipse cx="255" cy="238" rx="2.5" ry="1.5" fill="#e7b06d"/>
+<ellipse cx="279" cy="240" rx="0.8" ry="2" fill="#c1814b"/>
+<ellipse cx="245" cy="233" rx="3.1" ry="1.2" fill="#c1814b"/>
+<ellipse cx="262" cy="232" rx="3.1" ry="0.7" fill="#e7b06d"/>
+<ellipse cx="325" cy="232" rx="0.8" ry="2" fill="#e7b06d"/>
+<ellipse cx="266" cy="261" rx="1.6" ry="0.7" fill="#e7b06d"/>
+<ellipse cx="276" cy="261" rx="0.8" ry="0.7" fill="#e7b06d"/>
+<ellipse cx="273" cy="255" rx="2.5" ry="2" fill="#ac7145"/>
+<ellipse cx="241" cy="249" rx="1.2" ry="0.7" fill="#c1814b"/>
+<ellipse cx="262" cy="256" rx="3.1" ry="1.2" fill="#ac7145"/>
+<ellipse cx="382" cy="248" rx="1.6" ry="0.7" fill="#e7b06d"/>
+<ellipse cx="260" cy="231" rx="2.5" ry="0.7" fill="#c1814b"/>
+</g>
+</svg>

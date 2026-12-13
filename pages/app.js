@@ -113,13 +113,34 @@ function recipeHash(file) {
   return '#' + encodeURIComponent(file.slice(0, -3));
 }
 
+function recipeArtwork(recipe, detailView = false) {
+  const fallback = icon(recipe.icon, 'recipe-icon');
+  if (!recipe.artwork) return fallback;
+
+  const artwork = element('span', 'recipe-artwork');
+  const image = element('img');
+  image.alt = detailView ? recipe.artwork.alt : '';
+  image.loading = detailView ? 'eager' : 'lazy';
+  image.decoding = 'async';
+  image.width = 640;
+  image.height = 424;
+  image.addEventListener('load', () => {
+    fallback.hidden = true;
+    image.classList.add('is-loaded');
+  }, { once: true });
+  image.addEventListener('error', () => image.remove(), { once: true });
+  artwork.append(fallback, image);
+  image.src = new URL(recipe.artwork.path, recipesFolder).href;
+  return artwork;
+}
+
 function card(recipe) {
   const item = element('li');
   const link = element('a', 'card tone-' + recipe.tone);
   link.href = recipeHash(recipe.file);
   link.dataset.recipe = recipe.file;
   const cover = element('div', 'card-cover');
-  cover.append(icon(recipe.icon, 'recipe-icon'));
+  cover.append(recipeArtwork(recipe));
   const body = element('div', 'card-body');
   const heading = element('div', 'card-heading');
   heading.append(element('h2', '', recipe.title), icon('↗', 'card-arrow'));
@@ -210,7 +231,7 @@ function renderDetail(recipe) {
   title.tabIndex = -1;
   const intro = element('div');
   intro.append(title, metadata(recipe), tagList(recipe.tags));
-  header.append(intro, icon(recipe.icon, 'recipe-icon'));
+  header.append(intro, recipeArtwork(recipe, true));
 
   const layout = element('div', 'detail-layout');
   const ingredients = element('div', 'detail-ingredients');

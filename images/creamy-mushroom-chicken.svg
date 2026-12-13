@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<title id="title">奶油蘑菇鸡肉</title>
+<desc id="desc">浅色奶油汁包裹着煎得金黄的鸡腿肉，切面露出嫩肉，蘑菇片能看到弯曲的菌盖和深色菌褶。</desc>
+<defs>
+  <radialGradient id="paper" cx=".32" cy=".25" r=".88"><stop stop-color="#f8efe0"/><stop offset="1" stop-color="#deceb7"/></radialGradient>
+  <radialGradient id="shadow"><stop stop-color="#45312d" stop-opacity=".34"/><stop offset="1" stop-color="#45312d" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="322" cy="290" rx="246" ry="111" fill="url(#shadow)"/>
+<ellipse cx="320" cy="230" rx="228" ry="134" fill="#86978b"/>
+<ellipse cx="320" cy="220" rx="228" ry="132" fill="#c9d0c3" stroke="#86978b" stroke-width="1.5"/>
+<ellipse cx="320" cy="220" rx="201" ry="111" fill="#e9e9d7" stroke="#86978b" stroke-width="1.2" opacity=".94"/>
+<path d="M110 213c4-46 81-97 191-108m-163 187c64 49 196 63 292 28" fill="none" stroke="#fff9e9" stroke-width="2.5" opacity=".63" stroke-linecap="round"/>
+<defs>
+<radialGradient id="cream" cx=".35" cy=".3" r=".85"><stop stop-color="#fff0c5"/><stop offset="1" stop-color="#d7bc87"/></radialGradient>
+<linearGradient id="sear" x2=".25" y2="1"><stop stop-color="#daa365"/><stop offset="1" stop-color="#a85d37"/></linearGradient>
+<g id="mushroom"><path d="M2 19C-4 8 6 0 20 0s26 8 26 16q-1 10-19 10l4 11-10 5-7-16Q3 26 2 19Z" fill="#c59d71" stroke="#94725a" stroke-width="1.4"/><path d="M1 17Q24 5 45 16q-1 10-18 10 2 6 4 11l-10 5-7-16Q4 25 1 17Z" fill="#f0d6a8" stroke="#94725a" stroke-width="1.1"/><path d="M8 19l7 4m-2-6 7 7m0-9 5 9m3-9 1 8m7-7-2 5" fill="none" stroke="#a88162" stroke-width="1.4" stroke-linecap="round"/></g>
+<g id="thigh"><path d="M0 25 13 7 38 0 61 4 75 22 67 42 47 51 18 48 3 39Z" fill="#995941" stroke="#754735" stroke-width="1.4"/><path d="M0 24 13 7 38 0 61 4 75 22 62 31 40 36 18 31Z" fill="url(#sear)" stroke="#a26546" stroke-width="1.5"/><path d="m13 19 12-9 21-4m-17 20 16-5 19-2M11 24l7 2" stroke="#f0ba76" stroke-width="3" stroke-linecap="round" fill="none"/><path d="m23 13 5-1m12 19 11-3m6-16 5 2" stroke="#89523d" stroke-width="2.4" stroke-linecap="round"/></g>
+</defs>
+<path d="M156 233c-12-41 35-52 74-55 15-21 45-32 83-24 58-14 107 13 132 36 19 12 47 22 47 48-7 41-74 65-119 69-72 20-207-4-214-40Z" fill="url(#cream)" stroke="#c3a677" stroke-width="2"/>
+<path d="M168 231q23-28 70-23m131 69q48 4 82-18m-246 12q35 11 55 10" fill="none" stroke="#fff1cc" stroke-width="3.5" opacity=".78" stroke-linecap="round"/>
+<use href="#mushroom" transform="translate(182 211) rotate(-35) scale(0.95)"/>
+<use href="#mushroom" transform="translate(206 261) rotate(9) scale(1.06)"/>
+<use href="#mushroom" transform="translate(287 158) rotate(18) scale(0.94)"/>
+<use href="#mushroom" transform="translate(363 160) rotate(15) scale(1.05)"/>
+<use href="#mushroom" transform="translate(424 185) rotate(42) scale(1.15)"/>
+<use href="#mushroom" transform="translate(442 246) rotate(120) scale(1.06)"/>
+<use href="#mushroom" transform="translate(349 270) rotate(-14) scale(0.98)"/>
+<use href="#mushroom" transform="translate(172 257) rotate(-50) scale(0.85)"/>
+<use href="#mushroom" transform="translate(387 269) rotate(10) scale(0.91)"/>
+<use href="#mushroom" transform="translate(309 270) rotate(6) scale(0.82)"/>
+<use href="#thigh" transform="translate(225 174) rotate(-12) scale(1.33)"/>
+<use href="#thigh" transform="translate(326 178) rotate(11) scale(1.4)"/>
+<use href="#thigh" transform="translate(258 219) rotate(4) scale(1.4)"/>
+<path d="M271 254q41 24 79 3l-8 20-24 13-33-9-16-13Z" fill="#deb68c" stroke="#ac785d" stroke-width="1.4"/>
+<path d="M277 261c11 8 22 12 34 14l28-12m-45 16 10 3m11-4 13-5" fill="none" stroke="#f7d6a7" stroke-width="2.5" stroke-linecap="round"/>
+<g opacity=".73">
+<ellipse cx="366" cy="225" rx="0.8" ry="2" fill="#efc783"/>
+<ellipse cx="321" cy="287" rx="2.5" ry="2" fill="#9e6951"/>
+<ellipse cx="388" cy="178" rx="1.6" ry="1.5" fill="#efc783"/>
+<ellipse cx="398" cy="274" rx="3.1" ry="1.5" fill="#efc783"/>
+<ellipse cx="446" cy="248" rx="3.1" ry="2" fill="#6f5241"/>
+<ellipse cx="361" cy="177" rx="3.1" ry="1.2" fill="#efc783"/>
+<ellipse cx="189" cy="210" rx="3.1" ry="1.2" fill="#9e6951"/>
+<ellipse cx="288" cy="263" rx="1.6" ry="1.2" fill="#efc783"/>
+<ellipse cx="438" cy="252" rx="3.1" ry="0.7" fill="#9e6951"/>
+<ellipse cx="321" cy="203" rx="1.2" ry="2" fill="#efc783"/>
+<ellipse cx="250" cy="196" rx="3.1" ry="0.7" fill="#9e6951"/>
+<ellipse cx="401" cy="226" rx="3.1" ry="0.7" fill="#6f5241"/>
+<ellipse cx="313" cy="252" rx="0.8" ry="2" fill="#6f5241"/>
+<ellipse cx="243" cy="212" rx="0.8" ry="0.7" fill="#9e6951"/>
+<ellipse cx="257" cy="249" rx="1.2" ry="1.5" fill="#efc783"/>
+<ellipse cx="269" cy="238" rx="1.2" ry="1.2" fill="#9e6951"/>
+<ellipse cx="234" cy="257" rx="2.5" ry="0.7" fill="#6f5241"/>
+<ellipse cx="359" cy="204" rx="3.1" ry="0.7" fill="#6f5241"/>
+<ellipse cx="291" cy="265" rx="2.5" ry="2" fill="#6f5241"/>
+<ellipse cx="338" cy="177" rx="0.8" ry="1.5" fill="#6f5241"/>
+<ellipse cx="297" cy="259" rx="3.1" ry="2" fill="#9e6951"/>
+<ellipse cx="354" cy="265" rx="1.6" ry="0.7" fill="#efc783"/>
+<ellipse cx="455" cy="255" rx="1.6" ry="0.7" fill="#6f5241"/>
+<ellipse cx="313" cy="243" rx="0.8" ry="1.5" fill="#efc783"/>
+<ellipse cx="404" cy="197" rx="3.1" ry="1.5" fill="#9e6951"/>
+<ellipse cx="281" cy="280" rx="1.6" ry="0.7" fill="#efc783"/>
+<ellipse cx="367" cy="231" rx="2.5" ry="1.2" fill="#6f5241"/>
+<ellipse cx="221" cy="205" rx="1.6" ry="0.7" fill="#efc783"/>
+<ellipse cx="199" cy="262" rx="1.6" ry="2" fill="#efc783"/>
+<ellipse cx="221" cy="231" rx="1.2" ry="1.2" fill="#efc783"/>
+<ellipse cx="366" cy="255" rx="1.2" ry="1.2" fill="#6f5241"/>
+<ellipse cx="296" cy="290" rx="0.8" ry="1.2" fill="#9e6951"/>
+<ellipse cx="231" cy="204" rx="1.2" ry="0.7" fill="#9e6951"/>
+<ellipse cx="234" cy="215" rx="0.8" ry="1.2" fill="#efc783"/>
+<ellipse cx="346" cy="281" rx="2.5" ry="0.7" fill="#efc783"/>
+</g>
+</svg>
