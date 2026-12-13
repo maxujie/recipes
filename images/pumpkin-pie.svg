@@ -1,115 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <!--
-绘制过程日志
-补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
-证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
-原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
-食谱：recipes/20261211-南瓜派.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：cd0f8f707ed3464c95907c7a390befea43a73bb9。
-注释前 SVG SHA-256：799a1e9af2e73d6434a563e2a0a5fd1b32cfbfbc9ae13e38b8c0e6f3706408ad。
+绘制过程日志（时间均为 JST）
+输入：recipes/20261211-南瓜派.md；仓库版本 677d7a8013d78da46edbe9a671082b04576f3dd6；食谱 Git blob cd0f8f707ed3464c95907c7a390befea43a73bb9。
+起点：在隔离工作树删除上一轮九个 SVG，本轮路径从空白重新绘制。旧图与日志可回溯到 677d7a8013d78da46edbe9a671082b04576f3dd6。
 
-1. 构思
-用切下的一块展示厚南瓜馅和较薄的饼干屑派皮，派面的可选巧克力装饰与盘旁南瓜提示保留。
+1. 调查与构思  2026-12-14T00:08:32+09:00
+逐张检查三张网络成品照。页面链接供追溯，图片链接定位到实际查看的照片。
+1) 侧面照片提供了较厚南瓜馅与薄饼干屑底的比例。
+  来源页面：https://thegirlinspired.com/pumpkin-pie-with-graham-cracker-crust/
+  照片：https://thegirlinspired.com/wp-content/uploads/2024/08/pumpkin-pie-with-graham-cracker-crust-recipe-card.jpg
+2) 俯视缺口提供切片与剩余圆派的相邻摆法。
+  来源页面：https://www.foodtalkdaily.com/recipes/cobblers-pies/pumpkin-pie/graham-cracker-crust-pumpkin-pie-44321210
+  照片：https://cdn-fastly.foodtalkdaily.com/media/2023/11/24/17011/graham-cracker-crust-pumpkin-pie.jpg?nocrop=1&size=720x845
+3) 整派表面连续平整，烤边深于馅色；借鉴轻微光泽。
+  来源页面：https://midwesternhomelife.com/pumpkin-pie-with-graham-cracker-crust/
+  照片：https://midwesternhomelife.com/wp-content/uploads/2022/11/pumpkin-pie-recipe-with-graham-cracker-crust-17-640x853.jpg
+游戏素材：项目文件 hungry_hearts_diner.png，SHA-256 6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。
+定位：原图左上角为原点，x=115、y=306、宽=107、高=48 像素。金黄色盘装料理：借鉴圆弧顶部的渐层和一圈细盘沿，改成可见厚馅的派切面。
+构思：切下一块南瓜派放在盘前，用橙金馅和压实的粗粒饼干派皮区分层次；不放照片里的打发奶油。用南瓜切块提示主料，选择食谱的无装饰版本。
 
-2. 调查
-在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
-1) girl. Inspired.：侧面切片显示厚馅与薄饼干屑皮的边界，取其层厚关系。
-   https://thegirlinspired.com/pumpkin-pie-with-graham-cracker-crust/
-2) Foodtalk：俯看缺了一块的圆派，可见切口和切片的对应关系。
-   https://www.foodtalkdaily.com/recipes/cobblers-pies/pumpkin-pie/graham-cracker-crust-pumpkin-pie-44321210
-3) In Search of Yummy-ness：侧光照片可区分细腻南瓜馅和较粗的派皮，借鉴切面的明暗。
-   https://insearchofyummyness.com/pumpkin-pie-in-graham-cracker-crust/
-项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=114、y=307、宽=109、高=46 像素（原图左上角为原点）。
-观察与转译：橙黄色盘装料理图标。借鉴干净的表面高光和浅色盘沿，用切面展示本食谱的两层。
-
-3. 初稿与修改
-相对旧版重画切口与前景切片，强调厚馅与薄派皮的界面。照片中的奶油顶饰按本食谱改为可选巧克力图案，盘旁保留南瓜提示。并排复核后沿用此构图。
-
-4. 验证
-原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下能辨认派皮、南瓜馅、切片、巧克力装饰与盘旁南瓜。
-原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
-本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
-验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+2. 初稿渲染  2026-12-14T00:12:54+09:00
+以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
 -->
-<title id="title">南瓜派</title>
-<desc id="desc">熟饼干派皮包着平整的南瓜馅，切片露出南瓜泥和派皮的层次。派面是可选的巧克力装饰，盘旁有南瓜切块作为原料提示。</desc>
-<defs>
-<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
-<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
-<linearGradient id="custard" x2=".24" y2="1"><stop stop-color="#fbd181"/><stop offset=".53" stop-color="#e7a44c"/><stop offset="1" stop-color="#bc6d31"/></linearGradient><linearGradient id="crumb" x2=".24" y2="1"><stop stop-color="#d9a76a"/><stop offset=".53" stop-color="#b27c48"/><stop offset="1" stop-color="#8f5733"/></linearGradient></defs>
-<rect width="640" height="424" fill="url(#paper)"/>
-<ellipse cx="322" cy="344" rx="253" ry="57" fill="url(#shadow)" stroke="none" stroke-width="2"/>
-<ellipse cx="320" cy="247" rx="234" ry="111" fill="#b79a78" stroke="#957759" stroke-width="2.6"/>
-<ellipse cx="320" cy="237" rx="234" ry="111" fill="url(#porcelain)" stroke="#957759" stroke-width="2.4"/>
-<ellipse cx="320" cy="236" rx="224" ry="102" fill="none" stroke="#748a83" stroke-width="4.8"/>
-<ellipse cx="320" cy="236" rx="210" ry="92" fill="#ebdbbb" stroke="#cdb28b" stroke-width="1.6"/>
-<path d="M156 181q1 50 58 77 61 31 141 17l-1 23q-85 10-150-21-52-26-52-64Z" fill="url(#crumb)" stroke="#9c6237" stroke-width="2.6" stroke-linejoin="round"/>
-<path d="M307 166 354 274v24l-47-111Z" fill="#d48840" stroke="#b47945" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M307 166 477 192l-4 21-166-26Z" fill="#b6743a" stroke="#a0653d" stroke-width="2.1" stroke-linejoin="round"/>
-<path d="M152 181q-2-46 70-73 49-18 119-13 112 6 135 55 10 17 1 42l-170-26 47 109q-75 15-142-16-59-28-60-78Z" fill="#d8a464" stroke="#a56b40" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M167 181q-2-39 59-63 47-18 114-12 100 7 123 49 8 14 2 34l-164-26 44 102q-67 10-126-19-51-24-52-65Z" fill="url(#custard)" stroke="#b77742" stroke-width="2" stroke-linejoin="round"/>
-<path d="M164 173q18-32 64-52m62-15q54-6 105 11m-225 80q17 41 69 58m58 10 24 2" fill="none" stroke="#fadb9a" stroke-width="3.3" opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M335 222 512 268q-26 40-108 56l-69-81Z" fill="#bd7842" stroke="#945d3b" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M335 222 404 324q75-9 108-56l-3 19q-34 42-105 57l-67-96Z" fill="url(#crumb)" stroke="#956139" stroke-width="2.4" stroke-linejoin="round"/>
-<path d="M335 222 512 268q-28 40-108 56Z" fill="#d7a06a" stroke="#9f6a3e" stroke-width="2.4" stroke-linejoin="round"/>
-<path d="M344 229 500 272q-30 34-95 47Z" fill="url(#custard)" stroke="#b57943" stroke-width="1.9" stroke-linejoin="round"/>
-<path d="M342 235 405 324l-1 12-62-87Z" fill="#e1a44f" stroke="#ba8346" stroke-width="1.3" stroke-linejoin="round"/>
-<path d="M351 245 399 313m17 9q52-11 78-39" fill="none" stroke="#fadb98" stroke-width="3" opacity="0.82" stroke-linecap="round" stroke-linejoin="round"/>
-
-<g fill="none" stroke="#684030" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M209 212q-11-10-1-21l4-13 12 8 18 1 13-10 4 13q10 11 0 23-22 16-50-1Z"/>
-  <path d="M211 180q25-1 48-11l-12-1-10-19-12 8 5 4-5 11-10 4Z"/>
-  <path d="m220 199 1 0m26 0 1 0m-13 5 3 3 4-3m-24 2-11-2m45 3 12-3"/>
-</g>
-<path d="M361 139q3-15 19-15 15 0 18 14l7 13-8-2-7 5-10-4-9 4-9-5-8 2Z" fill="#fff2d4" stroke="#e8b479" stroke-width="1.7"/>
-<path d="M370 138h1m14-1h1" stroke="#75432a" stroke-width="3.8" stroke-linecap="round"/>
-<path d="M302 128q15 6 12 16-4 13-20 11 12-8 8-27Zm-8 84 4 6 7 1-5 5 1 8-7-4-7 3 1-8-5-4 7-1Zm123-56 2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1Z" fill="#fff1cf"/>
-
-<ellipse cx="212.3" cy="273.5" rx="1.9" ry="1.3" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="236.6" cy="281.0" rx="1.1" ry="1.2" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="316.9" cy="292.6" rx="1.2" ry="1.1" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="206.2" cy="265.5" rx="1.1" ry="1.0" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="190.4" cy="256.7" rx="2.5" ry="1.4" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="296.9" cy="290.5" rx="1.9" ry="0.9" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="187.8" cy="256.8" rx="1.0" ry="1.0" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="270.2" cy="287.3" rx="2.2" ry="1.1" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="262.8" cy="290.2" rx="2.2" ry="1.2" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="183.8" cy="253.9" rx="2.5" ry="1.4" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="275.3" cy="284.2" rx="2.3" ry="1.1" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="183.6" cy="258.0" rx="1.5" ry="1.3" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="170.4" cy="239.1" rx="1.3" ry="0.9" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="224.9" cy="274.0" rx="2.1" ry="0.9" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="226.1" cy="274.6" rx="2.1" ry="1.3" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="291.1" cy="289.4" rx="1.9" ry="1.5" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="265.8" cy="287.0" rx="1.5" ry="1.0" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="230.6" cy="274.1" rx="1.9" ry="1.3" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="174.2" cy="248.9" rx="1.9" ry="1.1" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="268.9" cy="282.6" rx="2.4" ry="1.5" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="255.0" cy="285.7" rx="1.8" ry="1.4" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="193.9" cy="261.3" rx="1.3" ry="1.3" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="320.6" cy="286.3" rx="2.4" ry="1.0" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="316.8" cy="286.7" rx="1.5" ry="1.0" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="322.2" cy="292.6" rx="2.4" ry="1.6" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="238.2" cy="278.4" rx="2.1" ry="1.1" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="314.8" cy="290.6" rx="1.2" ry="1.6" fill="#98603b" stroke="none" stroke-width="2"/>
-<ellipse cx="277.0" cy="284.6" rx="1.2" ry="1.0" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="186.1" cy="255.3" rx="1.7" ry="1.7" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="251.9" cy="285.7" rx="2.2" ry="1.1" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="226.1" cy="273.4" rx="1.0" ry="0.9" fill="#c98f60" stroke="none" stroke-width="2"/>
-<ellipse cx="280.2" cy="287.1" rx="1.8" ry="1.3" fill="#eac18a" stroke="none" stroke-width="2"/>
-<ellipse cx="412" cy="334" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="423" cy="333" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="430" cy="330" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="445" cy="327" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="453" cy="322" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="473" cy="313" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="481" cy="309" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-<ellipse cx="490" cy="301" rx="2.3" ry="1.3" fill="#e0b67c" stroke="none" stroke-width="2"/>
-
-<ellipse cx="145" cy="326" rx="67" ry="23" fill="url(#shadow)"/>
-<path d="M93 285q31 20 95 7l-13 19q-11 17-34 20-35 4-48-20-4-14 0-26Z" fill="#617748" stroke="#485d35" stroke-width="2.5"/>
-<path d="M93 285q28 5 46-11 18 13 49 18-15 27-47 33-31 4-48-40Z" fill="#e9a653" stroke="#9a763e" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M99 286q28 11 41-6 22 13 39 14-14 21-38 25-25 3-42-33Z" fill="#f7c16e"/>
-<path d="M113 297q12 9 24 10" fill="none" stroke="#ffd68d" stroke-width="3" stroke-linecap="round"/>
-
+  <title id="title">南瓜派</title>
+  <desc id="desc">整派旁切出一片，橙金色南瓜馅和熟饼干屑派皮的厚薄清楚，盘旁用南瓜切块提示原料。</desc>
+  <defs>
+<radialGradient id="paper" cx=".44" cy=".31" r=".83">
+  <stop stop-color="#fff9ed"/><stop offset=".67" stop-color="#f8ebd6"/><stop offset="1" stop-color="#ecdbc3"/>
+</radialGradient>
+<radialGradient id="shadow">
+  <stop stop-color="#513427" stop-opacity=".4"/><stop offset=".52" stop-color="#604331" stop-opacity=".19"/>
+  <stop offset="1" stop-color="#604331" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glaze" x2=".14" y2="1">
+  <stop stop-color="#fffcef"/><stop offset=".61" stop-color="#e7d6ba"/><stop offset="1" stop-color="#fff6de"/>
+</linearGradient>
+<linearGradient id="crumb" x2=".22" y2="1"><stop stop-color="#d9a265"/><stop offset=".57" stop-color="#ba7c46"/><stop offset="1" stop-color="#8f552f"/></linearGradient><linearGradient id="set" x2=".22" y2="1"><stop stop-color="#f9c775"/><stop offset=".57" stop-color="#e4a250"/><stop offset="1" stop-color="#c67a33"/></linearGradient><linearGradient id="cut" x2=".22" y2="1"><stop stop-color="#f7b85e"/><stop offset="1" stop-color="#d78a3b"/></linearGradient></defs>
+  <rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="322" cy="350" rx="246" ry="51" fill="url(#shadow)" stroke="none" stroke-width="2"/>
+<ellipse cx="320" cy="244" rx="225" ry="109" fill="#b29c80" stroke="#6e6257" stroke-width="3"/>
+<ellipse cx="320" cy="233" rx="225" ry="109" fill="url(#glaze)" stroke="#6e6257" stroke-width="3"/>
+<ellipse cx="320" cy="233" rx="214" ry="100" fill="none" stroke="#7d8d80" stroke-width="4.8"/>
+<ellipse cx="320" cy="233" rx="198" ry="89" fill="#ecd8b6" stroke="#c9b18e" stroke-width="2"/>
+<path d="M134 185q3 50 62 80 69 33 152 19l-2 27q-90 8-152-24-55-29-58-71Z" fill="url(#crumb)" stroke="#996039" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M293 170 348 284l-2 27-53-116Z" fill="#cd8541" stroke="#9f683d" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="m293 170 167 14-5 27-162-16Z" fill="#ca8744" stroke="#a3693e" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M134 185q-1-44 54-72 50-24 116-23 87-1 133 40 26 22 23 54l-167-14 55 114q-79 17-146-15-67-26-68-84Z" fill="#d6a061" stroke="#9d683d" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M149 186q0-39 44-62 44-23 111-23 78 2 120 38 26 21 21 43l-154-16 48 106q-69 14-133-15-58-25-57-71Z" fill="url(#set)" stroke="#b77c47" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M145 174q14-28 56-49m69-24q35-4 78 4m30 8q31 10 51 29m-276 65q18 35 62 52" fill="none" stroke="#f9cf93" stroke-width="4.6" opacity="0.88" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M353 228 501 265q-25 41-90 58l-59-75Z" fill="#b87945" stroke="#925e3c" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M353 228 411 323q54-12 90-58l-1 23q-33 45-89 56l-60-94Z" fill="url(#crumb)" stroke="#916039" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M356 231 410 323q58-12 91-58Z" fill="#dba56a" stroke="#a37247" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="m365 236 129 31q-29 39-84 52Z" fill="url(#set)" stroke="#be8545" stroke-width="2" stroke-linejoin="round"/>
+<path d="m355 236 55 89 1 12-54-87Z" fill="url(#cut)" stroke="#b77b42" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M366 251 400 310m19 16q47-15 69-43" fill="none" stroke="#f7c486" stroke-width="3.4" opacity="0.87" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="299.9" cy="295.4" rx="1.3" ry="1.0" fill="#946038" stroke="none" stroke-width="2"/>
+<ellipse cx="211.6" cy="285.0" rx="2.8" ry="1.2" fill="#ad754d" stroke="none" stroke-width="2"/>
+<ellipse cx="201.5" cy="281.5" rx="2.5" ry="1.6" fill="#ad754d" stroke="none" stroke-width="2"/>
+<ellipse cx="170.7" cy="257.9" rx="1.9" ry="0.9" fill="#f0c48a" stroke="none" stroke-width="2"/>
+<ellipse cx="213.5" cy="280.3" rx="1.6" ry="0.7" fill="#946038" stroke="none" stroke-width="2"/>
+<ellipse cx="292.8" cy="297.3" rx="2.8" ry="0.8" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="234.5" cy="297.4" rx="1.7" ry="0.9" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="195.1" cy="276.7" rx="2.8" ry="0.9" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="276.6" cy="302.1" rx="1.2" ry="1.2" fill="#946038" stroke="none" stroke-width="2"/>
+<ellipse cx="307.5" cy="294.4" rx="1.8" ry="1.7" fill="#946038" stroke="none" stroke-width="2"/>
+<ellipse cx="224.1" cy="288.1" rx="2.0" ry="1.6" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="316.5" cy="300.6" rx="2.8" ry="0.8" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="233.7" cy="290.4" rx="1.2" ry="0.9" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="152.9" cy="238.7" rx="2.8" ry="1.7" fill="#f0c48a" stroke="none" stroke-width="2"/>
+<ellipse cx="189.6" cy="278.0" rx="2.6" ry="0.8" fill="#f0c48a" stroke="none" stroke-width="2"/>
+<ellipse cx="338.1" cy="296.7" rx="1.1" ry="0.9" fill="#ad754d" stroke="none" stroke-width="2"/>
+<ellipse cx="322.2" cy="301.5" rx="1.7" ry="1.6" fill="#946038" stroke="none" stroke-width="2"/>
+<ellipse cx="310.2" cy="302.9" rx="2.5" ry="1.0" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="220.3" cy="285.4" rx="2.7" ry="1.5" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="191.2" cy="277.8" rx="2.4" ry="1.1" fill="#ad754d" stroke="none" stroke-width="2"/>
+<ellipse cx="194.2" cy="271.8" rx="1.8" ry="1.8" fill="#f0c48a" stroke="none" stroke-width="2"/>
+<ellipse cx="211.5" cy="282.4" rx="1.9" ry="0.8" fill="#f0c48a" stroke="none" stroke-width="2"/>
+<ellipse cx="290.9" cy="296.4" rx="2.8" ry="1.6" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="339.8" cy="297.5" rx="2.1" ry="1.8" fill="#ad754d" stroke="none" stroke-width="2"/>
+<ellipse cx="316.0" cy="295.8" rx="2.6" ry="1.7" fill="#e2b784" stroke="none" stroke-width="2"/>
+<ellipse cx="419" cy="333" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="431" cy="329" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="442" cy="326" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="451" cy="321" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="467" cy="313" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="480" cy="303" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="486" cy="298" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="411" cy="341" rx="2.2" ry="1.4" fill="#eccc99" stroke="none" stroke-width="2"/>
+<ellipse cx="139" cy="320" rx="67" ry="20" fill="url(#shadow)" stroke="none" stroke-width="2"/>
+<path d="M84 277q35 22 104 11l-13 22q-13 18-41 20-34 0-45-24-8-15-5-29Z" fill="#627748" stroke="#425a37" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M84 277q30 6 53-13 14 14 51 24-12 26-44 35-37 8-60-46Z" fill="#eead56" stroke="#9c753e" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M92 280q25 4 46-10 23 17 40 19-14 21-44 26-26 3-42-35Z" fill="#f8c775" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M105 292q12 12 30 14m-16 13q11 3 24 1" fill="none" stroke="#d4924c" stroke-width="2.2" opacity="0.88" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

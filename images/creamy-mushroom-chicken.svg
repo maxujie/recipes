@@ -1,102 +1,93 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <!--
-绘制过程日志
-补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
-证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
-原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
-食谱：recipes/20261209-奶油蘑菇鸡肉.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：0f74e7906d7a72f70c3a28947b7e45ab16a077db。
-注释前 SVG SHA-256：e8542df8a75f2971459981a6d553298f7149ac96cbb6c7e4b059019d43de5233。
+绘制过程日志（时间均为 JST）
+输入：recipes/20261209-奶油蘑菇鸡肉.md；仓库版本 677d7a8013d78da46edbe9a671082b04576f3dd6；食谱 Git blob 0f74e7906d7a72f70c3a28947b7e45ab16a077db。
+起点：在隔离工作树删除上一轮九个 SVG，本轮路径从空白重新绘制。旧图与日志可回溯到 677d7a8013d78da46edbe9a671082b04576f3dd6。
 
-1. 构思
-以深色有柄浅锅衬托淡色奶汁，鸡皮朝上，蘑菇片从酱汁中露出伞盖与柄的轮廓。
+1. 调查与构思  2026-12-14T00:08:32+09:00
+逐张检查三张网络成品照。页面链接供追溯，图片链接定位到实际查看的照片。
+1) 金黄皮面上仍看得到煎痕，借鉴皮面明暗。
+  来源页面：https://oceans-nadia.com/user/13062/recipe/480697
+  照片：https://asset.oceans-nadia.com/upload/save_image/be/be8f580cfd3f7810d213557af8bbb3a0.jpg?h=2560&impolicy=cropwm&w=2560
+2) 切片蘑菇从奶汁中露出边缘，取伞盖和柄。
+  来源页面：https://www.kondatekun.com/coop-kinki/recipe.php?ID=13141
+  照片：https://www.kondatekun.com/DBlarge/13141.jpg
+3) 椭圆盘沿与浅味汁之间有明显轮廓，借鉴器皿层次。
+  来源页面：https://shinrindori.jp/recipe/3685/
+  照片：https://storage.googleapis.com/studio-cms-assets/projects/VGOKzZnjWn/s-2560x1920_v-frms_webp_912ebcca-3bd6-4982-9964-556e8d5c9066.jpg
+游戏素材：项目文件 hungry_hearts_diner.png，SHA-256 6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。
+定位：原图左上角为原点，x=3、y=413、宽=112、高=48 像素。白盘里的褐色主菜：借鉴暖棕色煎面与清楚的盘缘，去掉与本食谱无关的配菜。
+构思：采用带淡青边的深盘，鸡腿肉切块皮朝上，浅色奶汁和切片蘑菇围绕肉块；黑胡椒保持小面积。
 
-2. 调查
-在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
-1) Nadia：焦黄鸡皮露在浅汁上，采用上下层的色差以展示煎皮。
-   https://oceans-nadia.com/user/230316/recipe/511083
-2) Cookpad：锅中鸡肉切块与蘑菇同处较浅的奶汁里，取块间留出的酱汁区域。
-   https://cookpad.com/jp/recipes/19899167
-3) 楽天レシピ：白盘照片中奶汁颜色浅，蘑菇片沿肉块边缘可见，取其切片轮廓。
-   https://recipe.rakuten.co.jp/recipe/1810038196/
-项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=237、y=510、宽=116、高=45 像素（原图左上角为原点）。
-观察与转译：白盘煎肉配菜图标。借鉴煎面的暖色高光和侧面轮廓，再以深锅和浅奶汁拉开层次。
-
-3. 初稿与修改
-由旧版浅盘换成深色浅锅，鸡皮朝上。首稿对照发现前排两块鸡肉压住锅前沿；将前排鸡块和一片蘑菇上移，使鸡肉在锅内、前沿露出。
-
-4. 验证
-原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下能看到焦黄鸡皮、蘑菇切片和浅色牛奶酱汁，锅沿与鸡肉在前景可区分。
-原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
-本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
-验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+2. 初稿渲染  2026-12-14T00:12:54+09:00
+以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
 -->
-<title id="title">奶油蘑菇鸡肉</title>
-<desc id="desc">煎得金黄的鸡腿肉皮朝上，切片蘑菇半浸在浅色牛奶酱汁里，表面有少量黑胡椒。</desc>
-<defs>
-<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
-<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
-<g xmlns="http://www.w3.org/2000/svg" id="mushroom">
-<path d="M4 23q4-20 22-21 23 0 27 19-5 8-19 8l-1 11-15 2-4-13Q7 30 4 23Z" fill="#cba17b" stroke="#91674f" stroke-width="2.2" />
-<path d="M6 21Q12 6 26 5q16 0 23 13-9 7-22 5-11-4-21-2Z" fill="#e9c8a0" />
-<path d="M8 25q9-5 21 1 11 1 21-5l-3 5-14 4-7-2-8 4Z" fill="#9f7358" />
-<path d="m20 30 7 2 1 7-7 1Z" fill="#e7c49d" />
-<path d="M16 12q7-6 16-4m2 18 9-3" fill="none" stroke="#fff1ce" stroke-width="2" stroke-linecap="round" />
-</g>
-
-<g xmlns="http://www.w3.org/2000/svg" id="seared-chicken">
-<path d="M5 34q2-17 19-21l23-7 26 3 13 12 21 8q12 7 12 23l-9 19-19 12-32 6-24-8-18-5L2 62Z" fill="#9e603c" stroke="#885335" stroke-width="2.5" />
-<path d="M6 35q3-12 17-19l26-6 23 4 12 12 21 8q13 7 10 19l-9 14-25 1-20 13-20-9-20-1L7 59Z" fill="url(#skin)" />
-<path d="M7 48q11-11 23-10l16-10 12 4-6 5-15 5-17 12-10-1Zm51-26 14-3 16 16-12-5-9 1Zm18 38 11-14 17 1 5 9-16 2-14 8Z" fill="#edb76c" />
-<path d="m23 26 12-8 18 1 10 7-13-3-13 1-7 8Zm24 29 12-12 12 2 6 10-12-4-13 8Zm49-18 12 5 3 8-6-4-12-4Z" fill="#a2572b" />
-<path d="M23 30q7-9 17-10m24 12 11 3m11 21 9-5" fill="none" stroke="#ffd48c" stroke-width="2.7" stroke-linecap="round" />
-</g>
-<linearGradient id="skin" x2=".24" y2="1"><stop stop-color="#f9c77a"/><stop offset=".53" stop-color="#d38b46"/><stop offset="1" stop-color="#a65a30"/></linearGradient><linearGradient id="pan" x2=".24" y2="1"><stop stop-color="#8e846d"/><stop offset=".53" stop-color="#756653"/><stop offset="1" stop-color="#54493d"/></linearGradient><linearGradient id="cream" x2=".24" y2="1"><stop stop-color="#fff2d1"/><stop offset=".53" stop-color="#eed3a7"/><stop offset="1" stop-color="#d7af81"/></linearGradient></defs>
-<rect width="640" height="424" fill="url(#paper)"/>
-<ellipse cx="322" cy="332" rx="265" ry="59" fill="url(#shadow)" stroke="none" stroke-width="2"/>
-<path d="M119 183 59 190q-23 3-20 24 6 17 30 13l58-7Zm402-1 62 10q23 4 18 24-5 17-27 14l-58-9Z" fill="#7c6d55" stroke="#534732" stroke-width="3" stroke-linejoin="round"/>
-<path d="M49 202q21-7 62-10m422 2 51 10" fill="none" stroke="#bfac8b" stroke-width="4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M87 207q13-75 234-78 213 4 233 77l-9 48q-30 81-224 92-194-7-224-91Z" fill="url(#pan)" stroke="#51483b" stroke-width="3" stroke-linejoin="round"/>
-<ellipse cx="320" cy="208" rx="234" ry="106" fill="#92826b" stroke="#554936" stroke-width="3"/>
-<ellipse cx="320" cy="212" rx="220" ry="92" fill="#563d32" stroke="#b39b76" stroke-width="4"/>
-<path d="M107 223q16-69 182-92 110-4 204 35 56 26 39 65-25 58-188 75-122 11-208-36-28-16-29-47Z" fill="url(#cream)" stroke="#c1a479" stroke-width="2.2" stroke-linejoin="round"/>
-<path d="M117 236q18 34 70 51m85 11q51 5 111-2m89-22q31-13 45-35" fill="none" stroke="#fff4dc" stroke-width="4" opacity="0.82" stroke-linecap="round" stroke-linejoin="round"/>
-<use href="#mushroom" transform="translate(130 192) rotate(1) scale(0.9)"/>
-<use href="#mushroom" transform="translate(177 145) rotate(-26) scale(0.89)"/>
-<use href="#mushroom" transform="translate(282 130) rotate(-3) scale(0.91)"/>
-<use href="#mushroom" transform="translate(386 144) rotate(23) scale(1.06)"/>
-<use href="#mushroom" transform="translate(458 162) rotate(30) scale(0.92)"/>
-<use href="#mushroom" transform="translate(481 203) rotate(7) scale(0.87)"/>
-<use href="#mushroom" transform="translate(148 239) rotate(-20) scale(1.17)"/>
-<use href="#mushroom" transform="translate(238 236) rotate(-7) scale(0.95)"/>
-<use href="#mushroom" transform="translate(318 207) rotate(28) scale(0.9)"/>
-<use href="#mushroom" transform="translate(382 219) rotate(-8) scale(0.89)"/>
-<use href="#mushroom" transform="translate(439 263) rotate(12) scale(0.91)"/>
-<use href="#seared-chicken" transform="translate(192 141) rotate(-13) scale(1.11)"/>
-<use href="#seared-chicken" transform="translate(314 131) rotate(17) scale(1.11)"/>
-<use href="#seared-chicken" transform="translate(170 191) rotate(1) scale(1.22)"/>
-<use href="#seared-chicken" transform="translate(332 191) rotate(-2) scale(1.3)"/>
-<use href="#mushroom" transform="translate(111 222) rotate(-13) scale(0.9)"/>
-<use href="#mushroom" transform="translate(258 232) rotate(27) scale(1.07)"/>
-<use href="#mushroom" transform="translate(298 248) rotate(-16) scale(0.95)"/>
-<use href="#mushroom" transform="translate(387 255) rotate(25) scale(0.78)"/>
-<use href="#mushroom" transform="translate(452 221) rotate(10) scale(1.05)"/>
-<use href="#mushroom" transform="translate(206 268) rotate(-6) scale(0.78)"/>
-<path d="M203 271q21 11 52 12m105-6q34 13 58 3m-160-69q18 9 31 6" fill="none" stroke="#fff0cf" stroke-width="3.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="174" cy="232" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="212" cy="231" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="233" cy="244" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="271" cy="195" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="324" cy="249" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="341" cy="249" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="372" cy="227" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="411" cy="244" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="468" cy="244" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="176" cy="262" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="483" cy="216" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="403" cy="186" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="445" cy="199" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="354" cy="285" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="270" cy="285" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
-<ellipse cx="236" cy="279" rx="2" ry="1.2" fill="#795435" stroke="none" stroke-width="2"/>
+  <title id="title">奶油蘑菇鸡肉</title>
+  <desc id="desc">金黄鸡腿肉皮朝上，蘑菇切片半浸在浅色牛奶酱汁中，上面有少量黑胡椒。</desc>
+  <defs>
+<radialGradient id="paper" cx=".44" cy=".31" r=".83">
+  <stop stop-color="#fff9ed"/><stop offset=".67" stop-color="#f8ebd6"/><stop offset="1" stop-color="#ecdbc3"/>
+</radialGradient>
+<radialGradient id="shadow">
+  <stop stop-color="#513427" stop-opacity=".4"/><stop offset=".52" stop-color="#604331" stop-opacity=".19"/>
+  <stop offset="1" stop-color="#604331" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glaze" x2=".14" y2="1">
+  <stop stop-color="#fffcef"/><stop offset=".61" stop-color="#e7d6ba"/><stop offset="1" stop-color="#fff6de"/>
+</linearGradient>
+<linearGradient id="milk" x2=".22" y2="1"><stop stop-color="#fff7dc"/><stop offset=".57" stop-color="#f1d8b0"/><stop offset="1" stop-color="#d5b190"/></linearGradient><linearGradient id="crisp" x2=".22" y2="1"><stop stop-color="#f5bd75"/><stop offset=".57" stop-color="#c87d46"/><stop offset="1" stop-color="#94522e"/></linearGradient><g id="golden">
+<path d="M4 34Q9 17 27 14L52 5q11-4 23 5l13 9 19 3q10 1 16 15l4 21-14 20-27 12-36-5-21-4Q8 75 2 56Z" fill="#9b5a3d" stroke="#744529" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M7 35q9-17 26-18l22-8 17 6 13 8 23 5q12 5 14 19l-5 18-21 12-21-4-21 6-20-8-19-3-8-13Z" fill="url(#crisp)" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M13 38q11-13 26-12l17-12 14 7-11 5-12 1-17 14-12 7Zm47 29 16-15 16-3 19 6-6 9-18-6-14 8Z" fill="#f4b96f" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="m51 14 17 1 9 11 16 5 7 7-15-3-16-7-11-6Zm-26 38 14-5 8 4-6 6-14 3Zm42-6 8-5 8 3-7 6Z" fill="#a45e35" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M35 26q13-5 23-6m30 20 11 4m-43 24 13-8" fill="none" stroke="#ffdb9a" stroke-width="2.9" opacity="0.88" stroke-linecap="round" stroke-linejoin="round"/></g><g id="slice">
+<path d="M2 25Q4 8 23 3q17-4 28 7 5 6 6 14-8 6-18 4l-1 14-15 5-7-13Q7 34 2 25Z" fill="#c0987c" stroke="#8e6655" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M6 22Q10 9 25 7q15-3 25 8l3 7-15 4-18-6-13 6Z" fill="#edd1ad" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M8 27q8-4 14-4 8 6 17 5l9-2-10 5-6 2-15-5Z" fill="#986c52" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="m23 34 9 1 1 7-7 2Z" fill="#ebc6a0" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M15 14q8-6 17-5m2 27 1 4" fill="none" stroke="#fff1d4" stroke-width="2.1" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/></g></defs>
+  <rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="322" cy="352" rx="272" ry="51" fill="url(#shadow)" stroke="none" stroke-width="2"/>
+<ellipse cx="320" cy="236" rx="251" ry="119" fill="#91a493" stroke="#59665b" stroke-width="3"/>
+<ellipse cx="320" cy="225" rx="251" ry="119" fill="url(#glaze)" stroke="#59665b" stroke-width="3"/>
+<ellipse cx="320" cy="225" rx="240" ry="110" fill="none" stroke="#6d8980" stroke-width="4.8"/>
+<ellipse cx="320" cy="225" rx="224" ry="99" fill="#d9cfad" stroke="#c9b18e" stroke-width="2"/>
+<path d="M98 220q17-47 84-72 69-26 151-27 110 5 163 43 47 19 41 61-4 47-75 76-47 22-143 24-85-2-159-34-56-20-62-71Z" fill="url(#milk)" stroke="#b59772" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M116 226q7 17 33 31m29 28q80 27 155 25m37-3q66-9 108-33m34-33 10-16" fill="none" stroke="#fffae3" stroke-width="4.2" opacity="0.92" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#slice" transform="translate(136 188) rotate(-15) scale(1.06)"/>
+<use href="#slice" transform="translate(171 144) rotate(17) scale(0.92)"/>
+<use href="#slice" transform="translate(224 126) rotate(-16) scale(0.97)"/>
+<use href="#slice" transform="translate(312 128) rotate(22) scale(0.86)"/>
+<use href="#slice" transform="translate(375 130) rotate(4) scale(1.06)"/>
+<use href="#slice" transform="translate(450 165) rotate(24) scale(0.94)"/>
+<use href="#slice" transform="translate(478 205) rotate(13) scale(0.94)"/>
+<use href="#slice" transform="translate(137 236) rotate(-16) scale(1)"/>
+<use href="#slice" transform="translate(187 267) rotate(-7) scale(0.88)"/>
+<use href="#slice" transform="translate(256 245) rotate(23) scale(0.9)"/>
+<use href="#slice" transform="translate(408 257) rotate(14) scale(0.88)"/>
+<use href="#slice" transform="translate(461 242) rotate(7) scale(0.94)"/>
+<use href="#golden" transform="translate(194 144) rotate(-12) scale(1.2)"/>
+<use href="#golden" transform="translate(338 142) rotate(10) scale(1.14)"/>
+<use href="#golden" transform="translate(232 207) rotate(-9) scale(1.18)"/>
+<use href="#golden" transform="translate(367 215) rotate(-11) scale(0.99)"/>
+<use href="#slice" transform="translate(155 228) rotate(-24) scale(0.89)"/>
+<use href="#slice" transform="translate(302 244) rotate(27) scale(0.86)"/>
+<use href="#slice" transform="translate(428 255) rotate(8) scale(0.81)"/>
+<ellipse cx="165" cy="221" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="190" cy="233" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="200" cy="206" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="228" cy="172" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="256" cy="215" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="280" cy="248" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="315" cy="227" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="350" cy="171" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="402" cy="216" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="426" cy="239" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="447" cy="259" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="481" cy="212" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="458" cy="192" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="340" cy="276" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="241" cy="281" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<ellipse cx="306" cy="290" rx="2.1" ry="1.3" fill="#604433" stroke="none" stroke-width="2"/>
+<path d="M155 242q16 10 27 8m95 38q22 7 48 6m93-17 24-10" fill="none" stroke="#fff2d5" stroke-width="3.4" opacity="0.84" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

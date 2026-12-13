@@ -1,71 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <!--
-绘制过程日志
-补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
-证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
-原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
-食谱：recipes/20261209-白菜牛肉水饺.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：6a150f1ecae10ec904c6855b487640cee5ba9b88。
-注释前 SVG SHA-256：d8974499ae086e8cee37873273eb8e575c125eaadd8b8d69f24b8a3146721009。
+绘制过程日志（时间均为 JST）
+输入：recipes/20261209-白菜牛肉水饺.md；仓库版本 677d7a8013d78da46edbe9a671082b04576f3dd6；食谱 Git blob 6a150f1ecae10ec904c6855b487640cee5ba9b88。
+起点：在隔离工作树删除上一轮九个 SVG，本轮路径从空白重新绘制。旧图与日志可回溯到 677d7a8013d78da46edbe9a671082b04576f3dd6。
 
-1. 构思
-让水煮饺子用轻微错位自然堆叠，将一只切开的饺子放在前景，显出牛肉和白菜。
+1. 调查与构思  2026-12-14T00:08:32+09:00
+逐张检查三张网络成品照。页面链接供追溯，图片链接定位到实际查看的照片。
+1) 水饺自然错放，皮色浅，边缘略透明，有褶而不鼓成包子。
+  来源页面：https://www.sohu.com/a/482714178_120651642
+  照片：https://p1.itc.cn/images01/20210811/aeb9b8f0c8b84f64bcbba96fc82297d7.png
+2) 切口可看到湿润熟馅与皮的厚度，借鉴切面构图。
+  来源页面：https://cookpad.com/tw/%E9%A3%9F%E8%AD%9C/14709183
+  照片：https://img-global.cpcdn.com/recipes/a7920d348312c0aa/680x781f0.5_0.55425_1.0q80/%E8%87%AA%E8%A3%BD%E7%89%9B%E8%82%89%E6%B0%B4%E9%A4%83-%E9%A3%9F%E8%AD%9C%E6%88%90%E5%93%81%E7%85%A7%E7%89%87.jpg
+3) 夹起的切口能分辨菜叶与肉色，借鉴菜肉色差。
+  来源页面：https://cj.sina.cn/articles/view/7151637074/1aa45525200100sasm?cre=wappage&loc=2&mod=r&r=0&rfunc=90&tj=wap_news_relate
+  照片：https://k.sinaimg.cn/n/sinakd10115/215/w2000h1415/20200704/739e-ivwfwmp3183664.jpg/w700d1q75cms.jpg
+游戏素材：项目文件 hungry_hearts_diner.png，SHA-256 6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。
+定位：原图左上角为原点，x=368、y=747、宽=111、高=53 像素。一排饺子图标：借鉴月牙剪影、折边和厚薄，水煮版本用浅色湿润面皮。
+构思：在偏长的浅瓷托盘上错排月牙形水饺，一只切面朝前，用褐色熟牛肉和浅绿白菜提示馅料。
 
-2. 调查
-在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
-1) 搜狐：煮熟的饺子面皮偏白且带光泽，使用低对比高光刻画湿润表面。
-   https://www.sohu.com/a/482714178_120651642
-2) 爱料理：多个饺子在盘中斜放，弧形折边可见，借鉴摆放角度。
-   https://icook.tw/recipes/254216
-3) Cookpad：成品中有开口，能见熟馅颜色及面皮厚度，借鉴切面与完整饺子的并置。
-   https://cookpad.com/tw/%E9%A3%9F%E8%AD%9C/14709183
-项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=362、y=747、宽=118、高=51 像素（原图左上角为原点）。
-观察与转译：盘中成排饺子图标。借鉴弧形轮廓和有方向的褶纹，水煮版本使用浅面皮色。
-
-3. 初稿与修改
-相对旧图压低并拉宽饺子轮廓，增加湿润面皮的高光，把切面移到前景。照片中不同配方的馅料按目标食谱表现为熟牛肉与白菜。并排复核后保留造型。
-
-4. 验证
-原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下可以区分面皮高光、褶边、褐色牛肉馅和浅绿白菜碎。
-原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
-本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
-验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+2. 初稿渲染  2026-12-14T00:12:54+09:00
+以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
 -->
-<title id="title">白菜牛肉水饺</title>
-<desc id="desc">水煮饺子面皮软亮，切开的一只可见熟牛肉和浅绿白菜碎。</desc>
-<defs>
-<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
-<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
-<linearGradient id="dough" x2=".24" y2="1"><stop stop-color="#fffbed"/><stop offset=".53" stop-color="#f2e3c4"/><stop offset="1" stop-color="#e2c69e"/></linearGradient>
-<g id="dumpling">
-<path d="M4 47q0-17 19-25 8-6 18-15 5-5 10-4l8 4 10-1 8 6 11 3 6 7q16 1 27 12 12 14 2 27-15 20-62 23-38 4-53-13Q0 62 4 47Z" fill="url(#dough)" stroke="#a38965" stroke-width="2.45"/>
-<path d="M9 59q23 13 54 9 43-5 61-24 5 10-4 20-23 20-79 19-23-3-32-14Z" fill="#ceb58f" opacity=".64"/>
-<path d="M8 48q7-13 18-17 12-3 21-17l5-7q7 4 8 8-9 14-21 19-10 5-31 14Z" fill="#fffae7"/>
-<path d="M34 26 49 10m-6 22q11-8 17-17m-8 22q14-8 20-17m-7 18q14-5 22-13m-10 15q14-3 21-10" fill="none" stroke="#bea078" stroke-width="2.6" stroke-linecap="round"/>
-<path d="M16 51q8-9 23-11m11 25q23 1 42-8m14-13 8-6" fill="none" stroke="#fff9e8" stroke-width="2.7" stroke-linecap="round" opacity=".86"/>
-</g>
-<g id="opened">
-<path d="M4 54q2-20 27-38 34-22 74-7 24 8 26 26 3 16-15 31-32 30-84 27-33-3-28-39Z" fill="url(#dough)" stroke="#987a59" stroke-width="2.5"/>
-<path d="M15 48q7-16 30-28 28-14 57-3 19 9 18 20-3 18-22 30-33 19-65 18-23-1-18-37Z" fill="#9a6241" stroke="#e7cb9d" stroke-width="3"/>
-<path d="M22 48q10-14 26-18l8 3 12-8 11 3 9-1 16 10-4 11-6 7-8-3-18 16-11-2-12 5-10-5-10 0Z" fill="#b17a53"/>
-<path d="m31 47 8-7 10 4-5 8-10 3Zm24-15 11-5 8 4-1 6-8 4-11-2Zm24 14 11-7 10 5-4 7-8 5-9-3Zm-24 10 11 0 4 5-5 7-11 0-4-6Zm-26 7 9-3 6 4-2 5-12 1Z" fill="#c9c78d" stroke="#8b8156" stroke-width="1.3"/>
-<path d="m42 59 8-3m36-18 8-3m-56 2 7-4m20 38 11-4m26-16 7-7" stroke="#dca774" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-<path d="M10 44q10-18 26-25m-17 62q11 7 26 5" fill="none" stroke="#fff9e5" stroke-width="2.8" stroke-linecap="round"/>
-</g></defs>
-<rect width="640" height="424" fill="url(#paper)"/>
-<ellipse cx="322" cy="338" rx="261" ry="57" fill="url(#shadow)" stroke="none" stroke-width="2"/>
-<ellipse cx="320" cy="239" rx="242" ry="113" fill="#b79a78" stroke="#957759" stroke-width="2.6"/>
-<ellipse cx="320" cy="229" rx="242" ry="113" fill="url(#porcelain)" stroke="#957759" stroke-width="2.4"/>
-<ellipse cx="320" cy="228" rx="232" ry="104" fill="none" stroke="#667e9a" stroke-width="4.8"/>
-<ellipse cx="320" cy="228" rx="218" ry="94" fill="#ead4b2" stroke="#cdb28b" stroke-width="1.6"/>
-<use href="#dumpling" transform="translate(155 135) rotate(-18) scale(0.94)"/>
-<use href="#dumpling" transform="translate(246 111) rotate(-2) scale(0.98)"/>
-<use href="#dumpling" transform="translate(341 116) rotate(10) scale(1.02)"/>
-<use href="#dumpling" transform="translate(413 149) rotate(25) scale(0.88)"/>
-<use href="#dumpling" transform="translate(121 204) rotate(-23) scale(1.06)"/>
-<use href="#dumpling" transform="translate(215 176) rotate(-14) scale(1.2)"/>
-<use href="#dumpling" transform="translate(309 171) rotate(-2) scale(1.06)"/>
-<use href="#dumpling" transform="translate(401 211) rotate(18) scale(1.05)"/>
-<use href="#dumpling" transform="translate(133 252) rotate(-17) scale(0.88)"/>
-<use href="#opened" transform="translate(243 246) rotate(-10) scale(1.14)"/>
+  <title id="title">白菜牛肉水饺</title>
+  <desc id="desc">月牙形水饺自然堆放在瓷托盘上，前面的切口能看到牛肉与浅绿色白菜。</desc>
+  <defs>
+<radialGradient id="paper" cx=".44" cy=".31" r=".83">
+  <stop stop-color="#fff9ed"/><stop offset=".67" stop-color="#f8ebd6"/><stop offset="1" stop-color="#ecdbc3"/>
+</radialGradient>
+<radialGradient id="shadow">
+  <stop stop-color="#513427" stop-opacity=".4"/><stop offset=".52" stop-color="#604331" stop-opacity=".19"/>
+  <stop offset="1" stop-color="#604331" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glaze" x2=".14" y2="1">
+  <stop stop-color="#fffcef"/><stop offset=".61" stop-color="#e7d6ba"/><stop offset="1" stop-color="#fff6de"/>
+</linearGradient>
+<linearGradient id="dough" x2=".22" y2="1"><stop stop-color="#fffdf0"/><stop offset=".57" stop-color="#f1e5cd"/><stop offset="1" stop-color="#d1b490"/></linearGradient><linearGradient id="tray" x2=".22" y2="1"><stop stop-color="#e5e9d6"/><stop offset=".57" stop-color="#cdd8c4"/><stop offset="1" stop-color="#b3c1ab"/></linearGradient><g id="parcel">
+<path d="M3 43q1-22 28-27 15-3 32-11l12 2 9-2 8 6 11 4 6 9q22 5 26 21 8 24-29 36-40 14-76 3Q3 75 3 53Z" fill="url(#dough)" stroke="#9d8564" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M8 57q19 20 62 15 38-4 63-24 5 13-13 25-23 14-66 16-31-2-42-15Z" fill="#c4a982" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M9 43q9-13 26-15 18-7 30-16l10 5-14 13-22 7-14 13Z" fill="#fff8e6" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46 27q15-9 20-16m-10 24q14-10 21-18m-9 22q17-9 24-17m-8 19q13-3 23-12m-9 13q11-1 17-7" fill="none" stroke="#b39673" stroke-width="2.8" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13 48q8-10 23-11m4 30q25 6 47-1m19-10 9-5" fill="none" stroke="#fff9ec" stroke-width="3.1" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/></g><g id="open">
+<path d="M5 51Q13 31 34 18 61 0 95 6q25 5 28 18 9 16-7 37-16 27-63 34-31 6-46-13Q-2 70 5 51Z" fill="url(#dough)" stroke="#9c805f" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M17 46q12-16 29-23 24-13 48-8 21 4 22 15 5 16-13 35-21 18-57 23-24 2-31-11-8-13 2-31Z" fill="#996146" stroke="#e7d0a9" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M23 51 35 33l20-9 15 5 20-6 16 9 1 12-13 18-12 3-10 8-20 6-11-6-11 1-7-12Z" fill="#b07655" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="m31 47 12-9 10 4-1 8-7 7-11-3Zm27-12 13-5 9 4-3 9-11 5-8-4Zm20 24 9-9 12 4-4 8-11 8-7-3Zm-22 4 10-1 5 5-4 9-16-1-1-7Z" fill="#c4c38b" stroke="#837952" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="m29 63 6-1m19-15 5-3m24-3 8-4m-28 32 8-2m31-27 4 3" fill="none" stroke="#deab81" stroke-width="2.6" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 51q6-17 22-26m-21 53q10 14 30 11" fill="none" stroke="#fff6e1" stroke-width="3.2" opacity="0.94" stroke-linecap="round" stroke-linejoin="round"/></g></defs>
+  <rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="320" cy="326" rx="252" ry="58" fill="url(#shadow)" stroke="none" stroke-width="2"/>
+<path d="M134 134 472 123q24-1 38 19l58 101q13 27-7 48-14 14-39 19l-351 49q-23 3-35-14L67 237q-15-34 10-58Z" fill="#839d8d" stroke="#55685c" stroke-width="3.1" stroke-linejoin="round"/>
+<path d="M137 124 471 114q24-1 39 19l56 102q16 27-5 48-14 16-42 18l-352 45q-23 1-35-16L65 228q-15-32 11-57Z" fill="url(#tray)" stroke="#536b62" stroke-width="3" stroke-linejoin="round"/>
+<path d="M141 139 476 129q13 1 25 16l52 95q9 19-4 32-11 13-34 14l-346 45q-17 2-26-12L81 221q-10-19 8-37Z" fill="#ebe8d1" stroke="#96a991" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M149 133 473 123m-340 207q14 12 39 10l305-40" fill="none" stroke="#faffea" stroke-width="4.4" opacity="0.78" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#parcel" transform="translate(106 165) rotate(-13) scale(0.94)"/>
+<use href="#parcel" transform="translate(206 143) rotate(-6) scale(1.1)"/>
+<use href="#parcel" transform="translate(333 142) rotate(4) scale(1.03)"/>
+<use href="#parcel" transform="translate(439 155) rotate(21) scale(0.81)"/>
+<use href="#parcel" transform="translate(136 231) rotate(-13) scale(1.01)"/>
+<use href="#parcel" transform="translate(248 207) rotate(-3) scale(1.14)"/>
+<use href="#parcel" transform="translate(378 210) rotate(12) scale(0.94)"/>
+<use href="#open" transform="translate(304 246) rotate(-10) scale(1.04)"/>
 </svg>

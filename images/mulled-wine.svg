@@ -1,69 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <!--
-绘制过程日志
-补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
-证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
-原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
-食谱：recipes/20261209-热红酒.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：ed8e6cfce6f840a341e09595c2859eed55a3b4ac。
-注释前 SVG SHA-256：4c70bec50b03b7df009a23169cd3f2a0477fe67652cace1c1e31867e9d7ca824。
+绘制过程日志（时间均为 JST）
+输入：recipes/20261209-热红酒.md；仓库版本 677d7a8013d78da46edbe9a671082b04576f3dd6；食谱 Git blob ed8e6cfce6f840a341e09595c2859eed55a3b4ac。
+起点：在隔离工作树删除上一轮九个 SVG，本轮路径从空白重新绘制。旧图与日志可回溯到 677d7a8013d78da46edbe9a671082b04576f3dd6。
 
-1. 构思
-用透明耐热杯和可见的厚杯底表现深红热酒，橙皮、肉桂棒和八角在杯旁提示香料。
+1. 调查与构思  2026-12-14T00:08:32+09:00
+逐张检查三张网络成品照。页面链接供追溯，图片链接定位到实际查看的照片。
+1) 从略俯视能同时看到液面、玻璃杯沿和深浅红层次。
+  来源页面：https://www.delish.com/cooking/recipe-ideas/a23364385/mulled-wine-recipe/
+  照片：https://hips.hearstapps.com/hmg-prod/images/delish-mulled-wine-horizontal-1613745317.jpg?crop=0.669xw%3A1.00xh%3B0.148xw%2C0&resize=640%3A%2A
+2) 深红酒杯旁散有香料，借鉴杯外提示。
+  来源页面：https://www.closertotheworld.com/blog/vin-chaud-maison-la-recette-authentique-pour-rechauffer-vos-soirees-dhiver-n57
+  照片：https://www.closertotheworld.com/img/cms/BLOG/recettes%202025/vin-chaud-maison-la-recette-authentique-pour-rechauffer-vos-soirees-dhiver-recette-cttw.jpg
+3) 透过玻璃可见深红酒体与竖向亮边，借鉴材质。
+  来源页面：https://tenki.jp/leisure/camp/column/kurumi01/2023/01/21/31678.html
+  照片：https://storage.tenki.jp/storage/static-images/suppl/article/image/3/31/316/31678/2/large.jpg
+游戏素材：项目文件 hungry_hearts_diner.png，SHA-256 6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。
+定位：原图左上角为原点，x=115、y=39、宽=62、高=72 像素。玻璃有把饮品图标：借鉴玻璃轮廓与窄竖高光，保留热酒的深红色和轻蒸汽。
+构思：设计有棱面的耐热玻璃杯，酒面保持过滤后平净；取橙皮、肉桂、八角在杯旁，杯内不画橙片或香料。
 
-2. 调查
-在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
-1) Delish：俯看杯口可看见红色酒面椭圆及玻璃反光，取酒面与杯沿的两层轮廓。
-   https://www.delish.com/cooking/recipe-ideas/a23364385/mulled-wine-recipe/
-2) Once Upon a Chef：厚玻璃杯沿、杯把和深酒色构成主要形体，借鉴杯把在侧面的姿态。
-   https://www.onceuponachef.com/recipes/mulled-wine.html
-3) Bon Viveur：单杯与杯旁散放的原料提供了构图依据，取其杯外的原料提示。
-   https://bonviveur.com/es/recetas/vino-caliente
-项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=117、y=39、宽=61、高=73 像素（原图左上角为原点）。
-观察与转译：有柄玻璃饮品图标。借鉴杯沿、把手与透明高光，用深红酒色和淡蒸汽表现本食谱。
-
-3. 初稿与修改
-相对旧图将杯把移到左侧，增加透明厚杯底与酒面反光，重新排布杯旁香料。照片中的杯内橙片或香料按本食谱过滤步骤改为杯外提示。对照后保留此安排。
-
-4. 验证
-原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下可辨清澈酒面、厚玻璃杯底、橙皮、肉桂棒和八角；杯内保持过滤后的状态。
-原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
-本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
-验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+2. 初稿渲染  2026-12-14T00:12:54+09:00
+以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
 -->
-<title id="title">热红酒</title>
-<desc id="desc">有厚玻璃杯底的热红酒已经滤去香料，杯旁提示橙皮、肉桂棒和八角。</desc>
-<defs>
-<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
-<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
-<linearGradient id="glass" x2=".24" y2="1"><stop stop-color="#fff9e5"/><stop offset=".53" stop-color="#edc49a"/><stop offset="1" stop-color="#c48d6c"/></linearGradient><linearGradient id="wine" x2=".24" y2="1"><stop stop-color="#a14245"/><stop offset=".53" stop-color="#721e39"/><stop offset="1" stop-color="#3e1e34"/></linearGradient><linearGradient id="meniscus" x2=".24" y2="1"><stop stop-color="#bd605d"/><stop offset=".53" stop-color="#932f44"/><stop offset="1" stop-color="#70283a"/></linearGradient></defs>
-<rect width="640" height="424" fill="url(#paper)"/>
+  <title id="title">热红酒</title>
+  <desc id="desc">热红酒过滤后盛进透明耐热杯，杯旁摆着橙皮、肉桂棒和一颗八角。</desc>
+  <defs>
+<radialGradient id="paper" cx=".44" cy=".31" r=".83">
+  <stop stop-color="#fff9ed"/><stop offset=".67" stop-color="#f8ebd6"/><stop offset="1" stop-color="#ecdbc3"/>
+</radialGradient>
+<radialGradient id="shadow">
+  <stop stop-color="#513427" stop-opacity=".4"/><stop offset=".52" stop-color="#604331" stop-opacity=".19"/>
+  <stop offset="1" stop-color="#604331" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glaze" x2=".14" y2="1">
+  <stop stop-color="#fffcef"/><stop offset=".61" stop-color="#e7d6ba"/><stop offset="1" stop-color="#fff6de"/>
+</linearGradient>
+<linearGradient id="clear" x2=".22" y2="1"><stop stop-color="#fff4da"/><stop offset=".57" stop-color="#e8c5a0"/><stop offset="1" stop-color="#bb9470"/></linearGradient><linearGradient id="redwine" x2=".22" y2="1"><stop stop-color="#a64550"/><stop offset=".57" stop-color="#732137"/><stop offset="1" stop-color="#411626"/></linearGradient><linearGradient id="liquid" x2=".22" y2="1"><stop stop-color="#bc5b64"/><stop offset=".57" stop-color="#903247"/><stop offset="1" stop-color="#722838"/></linearGradient></defs>
+  <rect width="640" height="424" fill="url(#paper)"/>
 
-<ellipse cx="322" cy="340" rx="209" ry="58" fill="url(#shadow)"/>
-<path d="M227 152q-64-25-95 2-41 39-5 85 32 39 108 42l-2-24q-60-5-84-33-21-27 1-48 25-19 80-1Z" fill="#f2d5aa" fill-opacity=".7" stroke="#91694f" stroke-width="3"/>
-<path d="M216 156q-52-15-76 7-27 25-9 59m16 13q32 27 71 29" fill="none" stroke="#fff6db" stroke-width="5" stroke-linecap="round"/>
-<path d="M217 131q-3-32 118-41 129 3 131 39l-8 162q-1 50-114 52-108 1-118-43Z" fill="url(#glass)" stroke="#986f57" stroke-width="3" fill-opacity=".75"/>
-<path d="M226 168q1-35 114-35 113 0 117 31l-7 119q-9 33-107 36-96 3-109-33Z" fill="url(#wine)" stroke="#713149" stroke-width="2.2"/>
-<ellipse cx="341" cy="165" rx="115" ry="35" fill="url(#meniscus)" stroke="#743346" stroke-width="2.2"/>
-<path d="M234 163q23-19 79-22 63-6 112 10m-194 22q26 27 111 27 66-1 108-20" fill="none" stroke="#e89989" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
-<path d="M246 191q12 8 18 10l5 93q-12-5-18-16Zm183-2 13-7-5 98-13 13Z" fill="#edb6a1" opacity=".54"/>
-<path d="M231 162 237 269m16-62 4 52m191-62-4 73m-194 32q28 19 84 19m31-3q37-3 67-21" fill="none" stroke="#ffe9c8" stroke-width="4.2" stroke-linecap="round" opacity=".82"/>
-<path d="M229 294q20 34 116 34 86-1 109-30-2 39-112 44-95-1-113-34Z" fill="#e9c9a4" fill-opacity=".8"/>
-<path d="M239 312q26 20 103 20 64-2 93-19m-172 15 24 6m98 0 24-4" fill="none" stroke="#fff2d0" stroke-width="3.5" stroke-linecap="round"/>
-<ellipse cx="341" cy="130" rx="123" ry="39" fill="none" stroke="#a27b5d" stroke-width="3"/>
-<path d="M222 125q10-25 81-32m24-2q71-1 117 19m-222 24q14 25 75 33m70 1q49-3 84-23" fill="none" stroke="#fff7df" stroke-width="4.5" stroke-linecap="round"/>
-<g fill="none" stroke="#fff9e8" stroke-linecap="round">
-<path d="M288 123q-21-18 0-42 20-23 7-45" stroke-width="8" opacity=".7"/>
-<path d="M342 118q-18-17 0-37 16-20 11-49" stroke-width="9" opacity=".66"/>
-<path d="M390 123q-14-20 3-36 13-17 4-35" stroke-width="6" opacity=".49"/>
+<ellipse cx="328" cy="335" rx="196" ry="58" fill="url(#shadow)"/>
+<path d="M419 148Q507 128 516 186q7 39-30 70-22 18-67 23l2-25q31-5 52-20 22-19 20-45-4-27-70-14Z"
+      fill="#f1d5af" fill-opacity=".67" stroke="#876a58" stroke-width="3.2"/>
+<path d="M435 155q56-7 66 24 9 35-22 61m-37 27q22-6 33-13" fill="none" stroke="#ffeed0" stroke-width="5" stroke-linecap="round"/>
+<path d="M187 139q-1-37 128-43 129 4 136 39l-20 172q-8 39-115 41-102-1-111-41Z"
+      fill="url(#clear)" fill-opacity=".74" stroke="#927059" stroke-width="3.2"/>
+<path d="M197 174q0-32 119-33 118-1 124 31l-16 123q-7 37-107 38-97-3-105-36Z"
+      fill="url(#redwine)" stroke="#783446" stroke-width="2.4"/>
+<ellipse cx="318" cy="172" rx="119" ry="35" fill="url(#liquid)" stroke="#792e44" stroke-width="2.1"/>
+<path d="M203 168q28-21 100-23 67-3 111 13m-216 20q28 25 118 26 69 0 109-20" fill="none" stroke="#f0a091" stroke-width="3.5" stroke-linecap="round" opacity=".81"/>
+<path d="M214 192l20 11 9 108-14-9Zm41 18 12 1 3 113-10-5Zm142-12 17-8-10 113-12 9Z"
+      fill="#ffc5a9" opacity=".38"/>
+<path d="M205 163l12 94m8-55 10 73m178-66-8 72m-174 28q29 19 85 21m18-3q45-2 77-21"
+      fill="none" stroke="#fff1d5" stroke-width="4.2" stroke-linecap="round" opacity=".85"/>
+<path d="M208 306q18 23 103 28 81-1 118-32l-5 17q-30 27-108 28-80-1-104-26Z"
+      fill="#eacaa2" fill-opacity=".85"/>
+<path d="M224 324q25 15 92 17 53 0 89-14" fill="none" stroke="#ffefd0" stroke-width="3.8" stroke-linecap="round"/>
+<ellipse cx="319" cy="137" rx="130" ry="39" fill="none" stroke="#94785e" stroke-width="3.1"/>
+<path d="M191 132q9-25 83-31m38-3q69-1 122 23m-229 31q24 14 62 21m76 0q67-3 98-26"
+      fill="none" stroke="#fff9e6" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#fffdf1" stroke-linecap="round">
+  <path d="M265 123q-18-22 3-40 17-15 8-43" stroke-width="8" opacity=".66"/>
+  <path d="M319 121q-13-21 4-41 21-23 7-53" stroke-width="10" opacity=".70"/>
+  <path d="M371 128q-13-20 1-38 14-14 10-33" stroke-width="7" opacity=".59"/>
 </g>
-<path d="M404 336q68-10 115-28l9 13q-40 23-114 32-10 1-11-7Z" fill="#9c5935" stroke="#6f3f2e" stroke-width="2.4"/>
-<path d="M415 342q52-9 102-27m-96 32q61-11 98-27" fill="none" stroke="#cb8550" stroke-width="2.5" stroke-linecap="round"/>
-<path d="M414 337q-9-2-12 3-5 9 7 13 10 2 13-6 2-6-7-7-6 0-5 5" fill="#bd8053" stroke="#74422c" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M475 285q12 0 16 14 10-8 23-5-1 9-12 17 11 5 11 17-14 2-23-8-5 13-16 17-6-9-1-21-13 3-22-3 3-10 18-13-11-9-9-20 10 0 15 5Z" fill="#92513a" stroke="#683a29" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="m476 287 6 16m25-5-13 8m13 16-14-8m-14 17 5-15m-26-5 15-5" fill="none" stroke="#c58b5c" stroke-width="2.8" stroke-linecap="round"/>
-<ellipse cx="485" cy="307" rx="5" ry="4.4" fill="#c58a61"/>
-<path d="M111 324q-5-27 34-35 22-4 31 8 10 14-13 27-14 9-6 16 10 7 35-12l8 9q-24 24-45 18-20-5-17-19 2-10 15-20 13-8 8-14-4-6-21 0-15 5-15 17Z" fill="#e7872b" stroke="#a95a25" stroke-width="2.3" stroke-linejoin="round"/>
-<path d="M116 320q4-15 23-22 15-5 25 0m-9 46q12 6 37-10" fill="none" stroke="#ffbd69" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="165" cy="341" rx="96" ry="27" fill="url(#shadow)"/>
+<path d="M91 323q40-9 101-29l11 13q-50 25-105 32-15-1-7-16Z" fill="#a65e37" stroke="#714531" stroke-width="2.4"/>
+<path d="M101 325q47-10 91-25m-89 31q47-7 91-24" fill="none" stroke="#d58f54" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M99 324q-11-5-14 3-4 9 8 13 10 1 13-7 0-5-6-6-6-1-6 4" fill="#c48656" stroke="#76472d" stroke-width="2.5"/>
+<path d="M133 330q-7-18 18-31 24-11 35 0 11 10-8 23-16 11-8 16 9 5 24-9l8 9q-19 20-37 15-19-5-13-22 5-10 17-17 7-5 6-8-4-6-14-2-18 7-15 20Z"
+      fill="#e87d2f" stroke="#a9552b" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M137 321q9-17 27-20m2 44q10 2 28-12" fill="none" stroke="#ffc36e" stroke-width="4" stroke-linecap="round"/>
 
+<g transform="translate(168 323)"><path d="M0-27q9 7 9 17 9-8 21-4-2 10-13 16 10 5 11 15-11 2-20-6-3 15-13 18-5-8-3-19-13 4-23-4 4-8 17-11-9-7-9-18 10 0 17 10Z" fill="#965736" stroke="#6a3e2b" stroke-width="2.5" stroke-linejoin="round"/><path d="M1-20 1-7m21-4L8-4m10 16L8 6m-13 17 5-13m-24-5 13-5m-7-12 9 7" fill="none" stroke="#c28a58" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="1" rx="5" ry="3.5" fill="#c18a57" stroke="none" stroke-width="2"/></g>
 </svg>
