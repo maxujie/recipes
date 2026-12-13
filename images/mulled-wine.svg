@@ -1,4 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<!--
+绘制过程日志
+补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
+证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
+原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
+食谱：recipes/20261209-热红酒.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：ed8e6cfce6f840a341e09595c2859eed55a3b4ac。
+注释前 SVG SHA-256：4c70bec50b03b7df009a23169cd3f2a0477fe67652cace1c1e31867e9d7ca824。
+
+1. 构思
+用透明耐热杯和可见的厚杯底表现深红热酒，橙皮、肉桂棒和八角在杯旁提示香料。
+
+2. 调查
+在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
+1) Delish：俯看杯口可看见红色酒面椭圆及玻璃反光，取酒面与杯沿的两层轮廓。
+   https://www.delish.com/cooking/recipe-ideas/a23364385/mulled-wine-recipe/
+2) Once Upon a Chef：厚玻璃杯沿、杯把和深酒色构成主要形体，借鉴杯把在侧面的姿态。
+   https://www.onceuponachef.com/recipes/mulled-wine.html
+3) Bon Viveur：单杯与杯旁散放的原料提供了构图依据，取其杯外的原料提示。
+   https://bonviveur.com/es/recetas/vino-caliente
+项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=117、y=39、宽=61、高=73 像素（原图左上角为原点）。
+观察与转译：有柄玻璃饮品图标。借鉴杯沿、把手与透明高光，用深红酒色和淡蒸汽表现本食谱。
+
+3. 初稿与修改
+相对旧图将杯把移到左侧，增加透明厚杯底与酒面反光，重新排布杯旁香料。照片中的杯内橙片或香料按本食谱过滤步骤改为杯外提示。对照后保留此安排。
+
+4. 验证
+原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下可辨清澈酒面、厚玻璃杯底、橙皮、肉桂棒和八角；杯内保持过滤后的状态。
+原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
+本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
+验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+-->
 <title id="title">热红酒</title>
 <desc id="desc">有厚玻璃杯底的热红酒已经滤去香料，杯旁提示橙皮、肉桂棒和八角。</desc>
 <defs>

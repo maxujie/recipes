@@ -1,4 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<!--
+绘制过程日志
+补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
+证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
+原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
+食谱：recipes/20261209-Keema咖喱.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：bfdee44402ebaaa48ba3be34a975c48e6bded49c。
+注释前 SVG SHA-256：6d35f6b0209b076fae88a548ac49b8ca08b24421cadeb1923845bf78c7f85b56。
+
+1. 构思
+用饭团背后的白色轮廓衬出前景低堆、收汁后的鸡肉末，用少量暖色碎块提示番茄和胡萝卜。
+
+2. 调查
+在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
+1) House Foods：碗中的番茄鸡肉末浓稠且有小颗粒，可作为肉末和番茄碎的尺度参考。
+   https://housefoods.jp/recipe/rcp_00026243.html
+2) 生协 Pal System：肉末铺在饭上，仍能看到白饭边缘；取前后重叠关系。
+   https://daidokolog.pal-system.co.jp/recipe/7236
+3) Kagome：白米饭和收汁后的肉末形成鲜明浅深区分，取米饭与咖喱的色块对比。
+   https://www.kagome.co.jp/products/recipe/15167/
+项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=0、y=83、宽=115、高=41 像素（原图左上角为原点）。
+观察与转译：盘装咖喱饭图标。借鉴饭与酱的色块层次，并依照片将块状咖喱改为细碎肉末。
+
+3. 初稿与修改
+由旧版左右分盘改为前景咖喱、后景饭团。首轮对照发现肉末区偏平；增加碎粒密度、尺寸变化以及亮暗，保留番茄与胡萝卜的暖色提示。
+
+4. 验证
+原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下可辨白饭外缘、收汁肉末和暖色配料颗粒，颗粒形态与游戏参考中的大块咖喱区分开。
+原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
+本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
+验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+-->
 <title id="title">Keema 咖喱</title>
 <desc id="desc">白米饭前铺着收汁后的鸡肉末咖喱，可见胡萝卜细丁和煮软的番茄碎。</desc>
 <defs>

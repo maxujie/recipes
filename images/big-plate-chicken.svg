@@ -1,4 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<!--
+绘制过程日志
+补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
+证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
+原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
+食谱：recipes/20261209-大盘鸡.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：5179a579eee7289a87a4be5f9a6b00b94022df95。
+注释前 SVG SHA-256：0367b4df29bca10282eda5da7b3fb0b4ee8c0ea9c1615738cb6f5081266b5f88。
+
+1. 构思
+用宽浅盘容纳堆叠的鸡腿肉、土豆和青椒，前景让宽面带从菜堆下方露出，突出面宽与酱汁量。
+
+2. 调查
+在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
+1) Omnivore’s Cookbook：带汁鸡块和土豆以不规则大块叠放，取其堆叠高度。
+   https://omnivorescookbook.com/da-pan-ji/
+2) 新浪新闻：近景可见扁宽面和盘底一圈红汁，取其面带宽度和前景露出方式。
+   https://k.sina.com.cn/article_6440890453_17fe83055001006k1x.html
+3) DolanChick：俯视长盘可区分褐色肉块、金黄土豆与绿色椒块，取其大色块分组。
+   https://www.dolanchick.com/blog-uyghur-food-recipes/how-to-make-chicken-stew-big-plate-chicken-da-pan-ji
+项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=208、y=72、宽=91、高=49 像素（原图左上角为原点）。
+观察与转译：浅方钵炖菜。借鉴块状食材的前后叠放、深边和局部高光，用本食谱的宽盘构图。
+
+3. 初稿与修改
+相对上版，将原本偏平的铺盘结构换成中央菜堆，加粗并增加前景宽面带，给盘沿留出红汁。完成并排比较后，本轮没有对该稿再做局部修改。
+
+4. 验证
+原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下可区分褐色鸡块、金黄土豆、青椒块和扁宽面；宽面埋在菜堆下，对照炒拉条的圆面结构。
+原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
+本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
+验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+-->
 <title id="title">大盘鸡</title>
 <desc id="desc">鸡腿肉、金黄土豆和青椒堆在宽面上，浅盘边缘露出一圈红亮的豆瓣酱汁。</desc>
 <defs>

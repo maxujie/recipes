@@ -1,4 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+<!--
+绘制过程日志
+补录时间：2026-12-14T00:02:48+09:00（JST）。原绘制与交付：2026-12-13（JST）。
+证据：当轮照片记录 recipe-icon-photo-references.md、并排对照和修改记录、原提交 df20a531a2c282f302f37d922845c51701bf044c。
+原绘制各步骤的精确时间与中间稿哈希未留存。阶段顺序按当轮记录补录。
+食谱：recipes/20261211-南瓜派.md；食谱版本：a94f5f8b9d29ce3d272619b57fdd4dc63a1ddf93；食谱 Git blob：cd0f8f707ed3464c95907c7a390befea43a73bb9。
+注释前 SVG SHA-256：799a1e9af2e73d6434a563e2a0a5fd1b32cfbfbc9ae13e38b8c0e6f3706408ad。
+
+1. 构思
+用切下的一块展示厚南瓜馅和较薄的饼干屑派皮，派面的可选巧克力装饰与盘旁南瓜提示保留。
+
+2. 调查
+在网络图片检索中筛选与做法或食材形态接近的成品照，实际查看以下三张。链接指向原照片所在页面。
+1) girl. Inspired.：侧面切片显示厚馅与薄饼干屑皮的边界，取其层厚关系。
+   https://thegirlinspired.com/pumpkin-pie-with-graham-cracker-crust/
+2) Foodtalk：俯看缺了一块的圆派，可见切口和切片的对应关系。
+   https://www.foodtalkdaily.com/recipes/cobblers-pies/pumpkin-pie/graham-cracker-crust-pumpkin-pie-44321210
+3) In Search of Yummy-ness：侧光照片可区分细腻南瓜馅和较粗的派皮，借鉴切面的明暗。
+   https://insearchofyummyness.com/pumpkin-pie-in-graham-cracker-crust/
+项目素材：hungry_hearts_diner.png；SHA-256：6f3e214488ebd9bf3a350cfb4b7cad76fe0708c99d495f356d3fb7bd8926e486。参考区域：x=114、y=307、宽=109、高=46 像素（原图左上角为原点）。
+观察与转译：橙黄色盘装料理图标。借鉴干净的表面高光和浅色盘沿，用切面展示本食谱的两层。
+
+3. 初稿与修改
+相对旧版重画切口与前景切片，强调厚馅与薄派皮的界面。照片中的奶油顶饰按本食谱改为可选巧克力图案，盘旁保留南瓜提示。并排复核后沿用此构图。
+
+4. 验证
+原绘制：将渲染图与上述三张照片和相近的游戏图标并排查看。在 320 px 下能辨认派皮、南瓜馅、切片、巧克力装饰与盘旁南瓜。
+原绘制：Inkscape 渲染 320×212 px；检查本地 SVG 引用；用网站的食谱解析器验证成品插画相对路径。
+本次补录复核：使用 Inkscape 1.4 分别渲染原提交与加注释后的 SVG，尺寸均为 320×212 px。RGBA 像素逐个一致；XML、资源引用和食谱链接复验通过。
+验证范围：静态渲染与网站食谱解析；未测试线上页面的浏览器显示。
+-->
 <title id="title">南瓜派</title>
 <desc id="desc">熟饼干派皮包着平整的南瓜馅，切片露出南瓜泥和派皮的层次。派面是可选的巧克力装饰，盘旁有南瓜切块作为原料提示。</desc>
 <defs>
