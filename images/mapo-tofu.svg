@@ -1,104 +1,156 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <title id="title">麻婆豆腐</title>
-<desc id="desc">浅碗里浅色的木棉豆腐方块和焦香牛肉粒浸在红亮、略稠的麻婆酱汁中。</desc>
+<desc id="desc">深色陶碗盛着木棉豆腐和红亮的麻婆酱汁，豆腐块之间分布着表面煎香的细小牛肉粒。</desc>
 <defs>
-<radialGradient id="paper" cx=".43" cy=".28" r=".8"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#efd9b9"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#633b23" stop-opacity=".36"/><stop offset=".68" stop-color="#633b23" stop-opacity=".18"/><stop offset="1" stop-color="#633b23" stop-opacity="0"/></radialGradient>
-<linearGradient id="china" x2=".15" y2="1"><stop stop-color="#fffaf2"/><stop offset=".56" stop-color="#ead9ba"/><stop offset="1" stop-color="#fff7e4"/></linearGradient>
-<linearGradient id="bowl" x2=".18" y2="1"><stop stop-color="#ca7659"/><stop offset="1" stop-color="#9d4b40"/></linearGradient><linearGradient id="chili-oil" x2=".18" y2="1"><stop stop-color="#d2552c"/><stop offset=".57" stop-color="#c54422"/><stop offset="1" stop-color="#a8321c"/></linearGradient><linearGradient id="tofu-top" x2=".18" y2="1"><stop stop-color="#fff5d6"/><stop offset="1" stop-color="#f2d7a6"/></linearGradient>
-<g id="tofu">
-<path d="M3 16 37 3 75 17 73 50 39 64 3 48Z" fill="#e8ba82" stroke="#a46840" stroke-width="2.4"/>
-<path d="m4 16 33-12 36 14-35 15Z" fill="url(#tofu-top)"/>
-<path d="m39 34 34-15-1 30-32 13Z" fill="#cca074"/>
-<path d="m5 19 34 15 1 27-33-14Z" fill="#f5d4a1"/>
-<path d="m7 42 12 1 8 10 12 4v4l-31-14Zm34 15 8-8 17 2-26 10Z" fill="#dc864c"/>
-<path d="m11 17 24-9m7 21 17-8" fill="none" stroke="#fff7d5" stroke-width="2.5" stroke-linecap="round"/>
-<path d="m20 20 2 1m28-5 3 1m-23 12 3 1" stroke="#e6c496" stroke-width="2" stroke-linecap="round"/>
+<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
+<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
+<g xmlns="http://www.w3.org/2000/svg" id="tofu">
+<path d="M3 16 37 3 75 17 73 50 39 64 3 48Z" fill="#e8ba82" stroke="#a46840" stroke-width="2.4" />
+<path d="m4 16 33-12 36 14-35 15Z" fill="url(#tofu-top)" />
+<path d="m39 34 34-15-1 30-32 13Z" fill="#cca074" />
+<path d="m5 19 34 15 1 27-33-14Z" fill="#f5d4a1" />
+<path d="m7 42 12 1 8 10 12 4v4l-31-14Zm34 15 8-8 17 2-26 10Z" fill="#dc864c" />
+<path d="m11 17 24-9m7 21 17-8" fill="none" stroke="#fff7d5" stroke-width="2.5" stroke-linecap="round" />
+<path d="m20 20 2 1m28-5 3 1m-23 12 3 1" stroke="#e6c496" stroke-width="2" stroke-linecap="round" />
 </g>
-<g id="beef">
-<path d="M1 6 6 1l9 2 5 5-3 8-8 2-7-6Z" fill="#7f482a" stroke="#6a3c27" stroke-width="1.2"/>
-<path d="m3 6 4-4 8 2 3 4-8 4Z" fill="#ad6b3d"/>
-<path d="m6 6 4-2 3 2" fill="none" stroke="#d7995d" stroke-width="1.2" stroke-linecap="round"/>
-</g>
-</defs>
-<rect width="640" height="424" fill="url(#paper)"/>
 
-<ellipse cx="320" cy="330" rx="248" ry="63" fill="url(#shadow)"/>
-<path d="M91 211 108 258q41 90 211 105 167-10 210-105l19-47Z" fill="url(#bowl)" stroke="#86513f" stroke-width="2.8"/>
-<path d="M121 267q68 78 206 84 120-4 188-77" fill="none" stroke="#d88164" stroke-width="5" stroke-linecap="round"/>
-<ellipse cx="320" cy="208" rx="228" ry="105" fill="#fff1d5" stroke="#9b6a51" stroke-width="2.7"/>
-<ellipse cx="320" cy="212" rx="207" ry="89" fill="#e9c9a4" stroke="#bc9170" stroke-width="2.2"/>
-<path d="M119 224c3-48 92-88 201-88s198 40 201 88c-15 43-104 80-201 81-107 0-188-38-201-81Z" fill="url(#chili-oil)" stroke="#973920" stroke-width="2.2" stroke-linejoin="round"/><path d="M137 226q12 22 44 29m218 36q77-11 102-54m-362-34 22-15" fill="none" stroke="#ffad64" stroke-width="5" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="496" cy="221" rx="3" ry="1" fill="#6d3925"/>
-<ellipse cx="170" cy="216" rx="4" ry="2" fill="#e57e36"/>
-<ellipse cx="327" cy="254" rx="2" ry="1" fill="#6d3925"/>
-<ellipse cx="388" cy="169" rx="4" ry="1" fill="#b44720"/>
-<ellipse cx="354" cy="257" rx="4" ry="1" fill="#b44720"/>
-<ellipse cx="362" cy="240" rx="2" ry="2" fill="#e57e36"/>
-<ellipse cx="207" cy="237" rx="4" ry="1" fill="#b44720"/>
-<ellipse cx="405" cy="187" rx="2" ry="2" fill="#e57e36"/>
-<ellipse cx="180" cy="194" rx="3" ry="1" fill="#e57e36"/>
-<ellipse cx="413" cy="164" rx="2" ry="1" fill="#e57e36"/>
-<ellipse cx="214" cy="239" rx="4" ry="2" fill="#6d3925"/>
-<ellipse cx="294" cy="263" rx="3" ry="2" fill="#6d3925"/>
-<ellipse cx="321" cy="191" rx="3" ry="1" fill="#e57e36"/>
-<ellipse cx="319" cy="283" rx="2" ry="1" fill="#6d3925"/>
-<ellipse cx="243" cy="276" rx="4" ry="1" fill="#e57e36"/>
-<ellipse cx="310" cy="165" rx="3" ry="2" fill="#b44720"/>
-<ellipse cx="195" cy="228" rx="3" ry="1" fill="#e57e36"/>
-<ellipse cx="370" cy="269" rx="3" ry="1" fill="#b44720"/>
-<ellipse cx="148" cy="223" rx="2" ry="2" fill="#b44720"/>
-<ellipse cx="414" cy="181" rx="2" ry="1" fill="#e57e36"/>
-<ellipse cx="234" cy="226" rx="4" ry="1" fill="#6d3925"/>
-<ellipse cx="424" cy="259" rx="3" ry="2" fill="#b44720"/>
-<ellipse cx="317" cy="154" rx="4" ry="1" fill="#6d3925"/>
-<ellipse cx="332" cy="200" rx="4" ry="2" fill="#e57e36"/>
-<ellipse cx="169" cy="239" rx="2" ry="1" fill="#6d3925"/>
-<ellipse cx="177" cy="226" rx="2" ry="1" fill="#e57e36"/>
-<ellipse cx="189" cy="210" rx="4" ry="2" fill="#e57e36"/>
-<ellipse cx="219" cy="230" rx="4" ry="2" fill="#6d3925"/>
-<ellipse cx="360" cy="228" rx="4" ry="1" fill="#b44720"/>
-<ellipse cx="213" cy="236" rx="4" ry="1" fill="#6d3925"/>
-<ellipse cx="200" cy="271" rx="4" ry="1" fill="#6d3925"/>
-<ellipse cx="359" cy="232" rx="3" ry="1" fill="#6d3925"/>
-<ellipse cx="189" cy="253" rx="2" ry="2" fill="#6d3925"/>
-<ellipse cx="232" cy="264" rx="2" ry="2" fill="#b44720"/>
-<ellipse cx="162" cy="207" rx="3" ry="1" fill="#6d3925"/>
-<ellipse cx="364" cy="244" rx="3" ry="1" fill="#e57e36"/>
-<ellipse cx="493" cy="199" rx="2" ry="1" fill="#e57e36"/>
-<ellipse cx="260" cy="284" rx="2" ry="2" fill="#e57e36"/>
-<ellipse cx="377" cy="237" rx="2" ry="1" fill="#b44720"/>
-<ellipse cx="415" cy="174" rx="3" ry="1" fill="#b44720"/>
-<ellipse cx="205" cy="229" rx="4" ry="2" fill="#b44720"/><use href="#beef" transform="translate(147 223) rotate(6) scale(0.94)"/>
-<use href="#beef" transform="translate(208 167) rotate(-13) scale(0.68)"/>
-<use href="#beef" transform="translate(260 180) rotate(18) scale(0.87)"/>
-<use href="#beef" transform="translate(334 148) rotate(-14) scale(0.93)"/>
-<use href="#beef" transform="translate(470 183) rotate(1) scale(0.9)"/>
-<use href="#beef" transform="translate(481 231) rotate(-15) scale(1.03)"/>
-<use href="#beef" transform="translate(438 245) rotate(-23) scale(0.9)"/>
-<use href="#beef" transform="translate(151 248) rotate(-7) scale(0.83)"/>
-<use href="#beef" transform="translate(289 268) rotate(20) scale(0.96)"/>
-<use href="#beef" transform="translate(369 261) rotate(12) scale(1.01)"/>
-<use href="#beef" transform="translate(391 280) rotate(-11) scale(0.94)"/>
-<use href="#beef" transform="translate(249 269) rotate(-13) scale(0.82)"/><use href="#tofu" transform="translate(172 147) rotate(-9) scale(0.83)"/>
-<use href="#tofu" transform="translate(247 131) rotate(7) scale(0.86)"/>
-<use href="#tofu" transform="translate(365 128) rotate(2) scale(0.94)"/>
-<use href="#tofu" transform="translate(426 155) rotate(10) scale(0.82)"/>
-<use href="#tofu" transform="translate(150 194) rotate(-6) scale(0.92)"/>
-<use href="#tofu" transform="translate(216 181) rotate(7) scale(0.96)"/>
-<use href="#tofu" transform="translate(315 159) rotate(-7) scale(1.01)"/>
-<use href="#tofu" transform="translate(386 187) rotate(5) scale(0.92)"/>
-<use href="#tofu" transform="translate(443 209) rotate(11) scale(0.85)"/>
-<use href="#tofu" transform="translate(191 223) rotate(-14) scale(0.92)"/>
-<use href="#tofu" transform="translate(270 206) rotate(2) scale(1.07)"/>
-<use href="#tofu" transform="translate(343 225) rotate(-3) scale(1.02)"/><use href="#beef" transform="translate(259 251) rotate(19) scale(1.04)"/>
-<use href="#beef" transform="translate(308 249) rotate(-16) scale(0.66)"/>
-<use href="#beef" transform="translate(371 225) rotate(-17) scale(0.69)"/>
-<use href="#beef" transform="translate(413 264) rotate(13) scale(0.92)"/>
-<use href="#beef" transform="translate(201 202) rotate(15) scale(0.64)"/>
-<use href="#beef" transform="translate(465 243) rotate(3) scale(0.69)"/>
-<use href="#beef" transform="translate(334 280) rotate(-17) scale(0.93)"/><path d="M167 252q13 8 26 10m91 19 24 7m131-4 15-6m29-26 7-7" fill="none" stroke="#ffab63" stroke-width="3" stroke-opacity="0.83" stroke-linecap="round" stroke-linejoin="round"/>
-<use href="#beef" transform="translate(221 267) rotate(-18) scale(.93)"/>
-<use href="#beef" transform="translate(307 265) rotate(18) scale(.83)"/>
-<use href="#beef" transform="translate(430 251) rotate(-19) scale(.88)"/>
-<use href="#beef" transform="translate(163 224) rotate(13) scale(.88)"/>
+<g xmlns="http://www.w3.org/2000/svg" id="beef">
+<path d="M1 6 6 1l9 2 5 5-3 8-8 2-7-6Z" fill="#7f482a" stroke="#6a3c27" stroke-width="1.2" />
+<path d="m3 6 4-4 8 2 3 4-8 4Z" fill="#ad6b3d" />
+<path d="m6 6 4-2 3 2" fill="none" stroke="#d7995d" stroke-width="1.2" stroke-linecap="round" />
+</g>
+
+<linearGradient xmlns="http://www.w3.org/2000/svg" id="tofu-top" x2=".18" y2="1"><stop stop-color="#fff5d6" /><stop offset="1" stop-color="#f2d7a6" /></linearGradient>
+<linearGradient id="stoneware" x2=".24" y2="1"><stop stop-color="#617783"/><stop offset=".53" stop-color="#4a5864"/><stop offset="1" stop-color="#293a47"/></linearGradient><linearGradient id="mapo" x2=".24" y2="1"><stop stop-color="#d3793d"/><stop offset=".53" stop-color="#c75f33"/><stop offset="1" stop-color="#a63c23"/></linearGradient></defs>
+<rect width="640" height="424" fill="url(#paper)"/>
+<ellipse cx="321" cy="342" rx="244" ry="62" fill="url(#shadow)" stroke="none" stroke-width="2"/>
+<path d="M87 185Q104 289 161 316Q320 371 479 316Q536 288 553 185Z" fill="url(#stoneware)" stroke="#344b56" stroke-width="2.9" stroke-linejoin="round"/>
+<path d="M107 246q32 62 103 77 M451 320q50-16 77-67" fill="none" stroke="#788a8b" stroke-width="4" opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="320" cy="185" rx="233" ry="108" fill="#9aa29a" stroke="#344b56" stroke-width="2.8"/>
+<ellipse cx="320" cy="188" rx="216" ry="95" fill="#728381" stroke="#a6815c" stroke-width="1.8"/>
+<path d="M104 193q10-44 86-68 67-22 130-20 86 0 149 29 66 22 69 60-10 51-89 80-69 25-129 25-99 0-174-46-34-21-42-60Z" fill="url(#mapo)" stroke="#963f2b" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M115 199q16 31 54 45m248 32q66-18 95-52m-332-83q26-12 56-15" fill="none" stroke="#ffb467" stroke-width="5.5" opacity="0.84" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M254 130q3.0 -3 6 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M306 221q1.0 -3 2 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M198 222q1.5 -3 3 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M395 216q2.5 -3 5 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M238 134q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M363 176q2.0 -3 4 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M329 148q1.0 -3 2 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M304 256q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M320 250q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M260 140q2.0 -3 4 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M474 225q3.0 -3 6 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M363 233q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M228 195q1.5 -3 3 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M203 171q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M405 232q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M239 251q2.5 -3 5 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M456 154q1.0 -3 2 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M307 184q1.0 -3 2 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M381 156q1.0 -3 2 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M270 234q1.0 -3 2 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M397 156q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M162 180q2.0 -3 4 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M304 181q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M158 183q1.0 -3 2 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M467 166q1.5 -3 3 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M279 209q2.0 -3 4 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M465 220q2.0 -3 4 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M364 174q1.0 -3 2 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M484 193q2.0 -3 4 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M337 259q2.5 -3 5 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M472 240q2.0 -3 4 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M376 132q1.0 -3 2 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M348 170q1.0 -3 2 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M264 184q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M377 179q1.5 -3 3 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M449 204q2.5 -3 5 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M234 208q1.5 -3 3 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M185 246q1.5 -3 3 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M482 191q3.0 -3 6 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M336 137q2.5 -3 5 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M295 267q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M252 203q1.5 -3 3 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M485 237q2.5 -3 5 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M198 225q2.0 -3 4 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M156 222q3.0 -3 6 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M342 137q2.5 -3 5 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M470 216q1.5 -3 3 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M173 223q1.0 -3 2 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M407 195q3.0 -3 6 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M285 215q2.5 -3 5 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M391 245q2.0 -3 4 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M482 231q1.5 -3 3 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M342 161q2.0 -3 4 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M437 237q3.0 -3 6 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M357 141q1.0 -3 2 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M332 226q1.0 -3 2 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M319 193q1.5 -3 3 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M197 145q2.0 -3 4 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M224 181q2.5 -3 5 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M285 169q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M430 262q3.0 -3 6 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M188 221q2.5 -3 5 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M312 185q3.0 -3 6 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M179 203q3.0 -3 6 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M338 129q3.0 -3 6 -1l1 4-5 2Z" fill="#823e27" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M391 255q1.0 -3 2 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M409 204q3.0 -3 6 -1l1 4-5 2Z" fill="#8b4a2e" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M384 252q2.0 -3 4 -1l1 4-5 2Z" fill="#e59455" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<path d="M317 205q3.0 -3 6 -1l1 4-5 2Z" fill="#a85731" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<use href="#tofu" transform="translate(154 154) rotate(-13) scale(0.66)"/>
+<use href="#tofu" transform="translate(195 125) rotate(6) scale(0.74)"/>
+<use href="#tofu" transform="translate(251 119) rotate(-7) scale(0.77)"/>
+<use href="#tofu" transform="translate(309 110) rotate(9) scale(0.7)"/>
+<use href="#tofu" transform="translate(361 126) rotate(-6) scale(0.72)"/>
+<use href="#tofu" transform="translate(414 133) rotate(13) scale(0.74)"/>
+<use href="#tofu" transform="translate(456 161) rotate(14) scale(0.66)"/>
+<use href="#tofu" transform="translate(134 183) rotate(-9) scale(0.73)"/>
+<use href="#tofu" transform="translate(186 171) rotate(8) scale(0.86)"/>
+<use href="#tofu" transform="translate(245 166) rotate(-7) scale(0.89)"/>
+<use href="#tofu" transform="translate(308 158) rotate(8) scale(0.89)"/>
+<use href="#tofu" transform="translate(371 173) rotate(-5) scale(0.87)"/>
+<use href="#tofu" transform="translate(429 185) rotate(7) scale(0.83)"/>
+<use href="#tofu" transform="translate(477 203) rotate(11) scale(0.65)"/>
+<use href="#tofu" transform="translate(165 221) rotate(-9) scale(0.73)"/>
+<use href="#tofu" transform="translate(217 222) rotate(6) scale(0.73)"/>
+<use href="#tofu" transform="translate(273 221) rotate(-6) scale(0.87)"/>
+<use href="#tofu" transform="translate(342 217) rotate(5) scale(0.9)"/>
+<use href="#tofu" transform="translate(401 219) rotate(-8) scale(0.83)"/>
+<use href="#beef" transform="translate(141 226) rotate(-8) scale(0.93)"/>
+<use href="#beef" transform="translate(184 236) rotate(12) scale(0.83)"/>
+<use href="#beef" transform="translate(201 214) rotate(27) scale(0.85)"/>
+<use href="#beef" transform="translate(221 267) rotate(3) scale(0.93)"/>
+<use href="#beef" transform="translate(257 205) rotate(-12) scale(0.72)"/>
+<use href="#beef" transform="translate(272 275) rotate(-6) scale(0.91)"/>
+<use href="#beef" transform="translate(306 201) rotate(-8) scale(0.8)"/>
+<use href="#beef" transform="translate(325 264) rotate(-14) scale(1)"/>
+<use href="#beef" transform="translate(362 207) rotate(16) scale(0.86)"/>
+<use href="#beef" transform="translate(379 274) rotate(12) scale(1.03)"/>
+<use href="#beef" transform="translate(398 219) rotate(-11) scale(0.84)"/>
+<use href="#beef" transform="translate(429 258) rotate(-11) scale(0.94)"/>
+<use href="#beef" transform="translate(462 245) rotate(-8) scale(0.89)"/>
+<use href="#beef" transform="translate(484 215) rotate(17) scale(0.95)"/>
+<use href="#beef" transform="translate(457 186) rotate(3) scale(0.66)"/>
+<use href="#beef" transform="translate(166 169) rotate(-18) scale(0.66)"/>
+<use href="#beef" transform="translate(294 145) rotate(5) scale(0.62)"/>
+<use href="#beef" transform="translate(386 147) rotate(-10) scale(0.62)"/>
+<use href="#beef" transform="translate(157 215) rotate(14) scale(0.76)"/>
+<use href="#beef" transform="translate(197 245) rotate(8) scale(0.73)"/>
+<use href="#beef" transform="translate(233 214) rotate(-22) scale(0.81)"/>
+<use href="#beef" transform="translate(248 238) rotate(21) scale(0.76)"/>
+<use href="#beef" transform="translate(279 193) rotate(-8) scale(0.76)"/>
+<use href="#beef" transform="translate(288 255) rotate(18) scale(0.84)"/>
+<use href="#beef" transform="translate(316 219) rotate(-15) scale(0.77)"/>
+<use href="#beef" transform="translate(350 249) rotate(15) scale(0.74)"/>
+<use href="#beef" transform="translate(374 196) rotate(-9) scale(0.72)"/>
+<use href="#beef" transform="translate(390 239) rotate(-11) scale(0.73)"/>
+<use href="#beef" transform="translate(418 213) rotate(13) scale(0.79)"/>
+<use href="#beef" transform="translate(446 229) rotate(-8) scale(0.87)"/>
+<use href="#beef" transform="translate(468 235) rotate(-8) scale(0.68)"/>
+<use href="#beef" transform="translate(478 198) rotate(2) scale(0.63)"/>
+<use href="#beef" transform="translate(452 190) rotate(18) scale(0.65)"/>
+<path d="M153 233q14 11 24 11m-2-95 11-6m112 138 15 4m107-19 18-8m22-7 7-6m34-23 7-9" fill="none" stroke="#ffbb70" stroke-width="2.4" opacity="0.92" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

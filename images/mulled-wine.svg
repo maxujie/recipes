@@ -1,45 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <title id="title">热红酒</title>
-<desc id="desc">一只耐热玻璃杯盛着过滤后的橙香热红酒，深红酒面微微冒着热气，杯旁有橙皮、肉桂棒和八角。</desc>
+<desc id="desc">有厚玻璃杯底的热红酒已经滤去香料，杯旁提示橙皮、肉桂棒和八角。</desc>
 <defs>
-<radialGradient id="paper" cx=".43" cy=".28" r=".8"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#efd9b9"/></radialGradient>
-<radialGradient id="shadow"><stop stop-color="#633b23" stop-opacity=".36"/><stop offset=".68" stop-color="#633b23" stop-opacity=".18"/><stop offset="1" stop-color="#633b23" stop-opacity="0"/></radialGradient>
-<linearGradient id="china" x2=".15" y2="1"><stop stop-color="#fffaf2"/><stop offset=".56" stop-color="#ead9ba"/><stop offset="1" stop-color="#fff7e4"/></linearGradient>
-<linearGradient id="glass" x2=".18" y2="1"><stop stop-color="#fff4d8"/><stop offset=".57" stop-color="#e6ba92"/><stop offset="1" stop-color="#c49c74"/></linearGradient><linearGradient id="wine" x2=".18" y2="1"><stop stop-color="#933b49"/><stop offset=".57" stop-color="#713042"/><stop offset="1" stop-color="#4c2134"/></linearGradient><linearGradient id="liquid-top" x2=".18" y2="1"><stop stop-color="#b9565d"/><stop offset="1" stop-color="#782b3d"/></linearGradient></defs>
+<radialGradient id="paper" cx=".46" cy=".32" r=".83"><stop stop-color="#fff5df"/><stop offset=".74" stop-color="#f5e5c8"/><stop offset="1" stop-color="#edd7b6"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#5c3d29" stop-opacity=".32"/><stop offset=".55" stop-color="#5c3d29" stop-opacity=".18"/><stop offset="1" stop-color="#5c3d29" stop-opacity="0"/></radialGradient>
+<linearGradient id="porcelain" x2=".16" y2="1"><stop stop-color="#fffcf1"/><stop offset=".58" stop-color="#f5e5cb"/><stop offset="1" stop-color="#fff8e6"/></linearGradient>
+<linearGradient id="glass" x2=".24" y2="1"><stop stop-color="#fff9e5"/><stop offset=".53" stop-color="#edc49a"/><stop offset="1" stop-color="#c48d6c"/></linearGradient><linearGradient id="wine" x2=".24" y2="1"><stop stop-color="#a14245"/><stop offset=".53" stop-color="#721e39"/><stop offset="1" stop-color="#3e1e34"/></linearGradient><linearGradient id="meniscus" x2=".24" y2="1"><stop stop-color="#bd605d"/><stop offset=".53" stop-color="#932f44"/><stop offset="1" stop-color="#70283a"/></linearGradient></defs>
 <rect width="640" height="424" fill="url(#paper)"/>
 
-<ellipse cx="320" cy="341" rx="183" ry="53" fill="url(#shadow)"/>
-<path d="M424 166q67-18 82 26 16 53-37 81-22 12-50 11l2-21q26-1 41-11 31-19 24-51-6-22-61-12Z" fill="#f3d6af" fill-opacity=".82" stroke="#96775e" stroke-width="3"/>
-<path d="M436 173q48-1 55 21 10 31-12 51m-41 29q25-6 39-17" fill="none" stroke="#fff4da" stroke-width="5" stroke-linecap="round"/>
-<path d="M202 135q0-30 118-33 118 0 118 34l-20 169q-5 37-97 38-87 0-97-33Z" fill="url(#glass)" fill-opacity=".76" stroke="#956e58" stroke-width="3"/>
-<path d="M216 171c0-21 48-37 103-37 55-1 108 15 108 37l-18 129q-3 29-89 32-77-4-86-29Z" fill="url(#wine)" stroke="#7a4150" stroke-width="2.5"/>
-<ellipse cx="321" cy="167" rx="105" ry="32" fill="url(#liquid-top)" stroke="#7b3d4b" stroke-width="2.2"/>
-<path d="M222 170q23 21 86 25 56 2 104-20" fill="none" stroke="#e48d80" stroke-opacity=".74" stroke-width="4" stroke-linecap="round"/>
-<path d="M241 158q27-10 79-10 31 0 59 6" fill="none" stroke="#e79785" stroke-width="3" stroke-opacity=".73" stroke-linecap="round"/>
-<path d="M223 188l15 13 13 93-9-10Zm179-1 12-8-15 109-8 8Z" fill="#ffcba6" opacity=".48"/>
-<path d="M211 154l12 104m9-63 8 62m186-90-12 84m-171 59q21 15 66 16m35-2q32-4 51-13" fill="none" stroke="#fff0cf" stroke-width="4" stroke-opacity=".84" stroke-linecap="round"/>
-<path d="M240 292q12 21 78 24 59 0 84-20" fill="none" stroke="#a95965" stroke-width="3" stroke-opacity=".83" stroke-linecap="round"/>
-<ellipse cx="320" cy="134" rx="117" ry="31" fill="none" stroke="#a28567" stroke-width="3.2"/>
-<path d="M207 133q8-22 86-27m25-2q55 0 94 15m-202 21q13 19 58 22m85 0q49-4 73-19" fill="none" stroke="#fff9e2" stroke-width="4.2" stroke-linecap="round"/>
-<g fill="none" stroke="#fffbeb" stroke-linecap="round">
-<path d="M267 135q-15-20 10-38 20-17 6-42" stroke-width="8" opacity=".49"/>
-<path d="M326 128q-21-25 2-47 23-21 10-44" stroke-width="9" opacity=".64"/>
-<path d="M371 136q-13-15 4-32 16-14 10-28" stroke-width="7" opacity=".47"/>
+<ellipse cx="322" cy="340" rx="209" ry="58" fill="url(#shadow)"/>
+<path d="M227 152q-64-25-95 2-41 39-5 85 32 39 108 42l-2-24q-60-5-84-33-21-27 1-48 25-19 80-1Z" fill="#f2d5aa" fill-opacity=".7" stroke="#91694f" stroke-width="3"/>
+<path d="M216 156q-52-15-76 7-27 25-9 59m16 13q32 27 71 29" fill="none" stroke="#fff6db" stroke-width="5" stroke-linecap="round"/>
+<path d="M217 131q-3-32 118-41 129 3 131 39l-8 162q-1 50-114 52-108 1-118-43Z" fill="url(#glass)" stroke="#986f57" stroke-width="3" fill-opacity=".75"/>
+<path d="M226 168q1-35 114-35 113 0 117 31l-7 119q-9 33-107 36-96 3-109-33Z" fill="url(#wine)" stroke="#713149" stroke-width="2.2"/>
+<ellipse cx="341" cy="165" rx="115" ry="35" fill="url(#meniscus)" stroke="#743346" stroke-width="2.2"/>
+<path d="M234 163q23-19 79-22 63-6 112 10m-194 22q26 27 111 27 66-1 108-20" fill="none" stroke="#e89989" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
+<path d="M246 191q12 8 18 10l5 93q-12-5-18-16Zm183-2 13-7-5 98-13 13Z" fill="#edb6a1" opacity=".54"/>
+<path d="M231 162 237 269m16-62 4 52m191-62-4 73m-194 32q28 19 84 19m31-3q37-3 67-21" fill="none" stroke="#ffe9c8" stroke-width="4.2" stroke-linecap="round" opacity=".82"/>
+<path d="M229 294q20 34 116 34 86-1 109-30-2 39-112 44-95-1-113-34Z" fill="#e9c9a4" fill-opacity=".8"/>
+<path d="M239 312q26 20 103 20 64-2 93-19m-172 15 24 6m98 0 24-4" fill="none" stroke="#fff2d0" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="341" cy="130" rx="123" ry="39" fill="none" stroke="#a27b5d" stroke-width="3"/>
+<path d="M222 125q10-25 81-32m24-2q71-1 117 19m-222 24q14 25 75 33m70 1q49-3 84-23" fill="none" stroke="#fff7df" stroke-width="4.5" stroke-linecap="round"/>
+<g fill="none" stroke="#fff9e8" stroke-linecap="round">
+<path d="M288 123q-21-18 0-42 20-23 7-45" stroke-width="8" opacity=".7"/>
+<path d="M342 118q-18-17 0-37 16-20 11-49" stroke-width="9" opacity=".66"/>
+<path d="M390 123q-14-20 3-36 13-17 4-35" stroke-width="6" opacity=".49"/>
 </g>
+<path d="M404 336q68-10 115-28l9 13q-40 23-114 32-10 1-11-7Z" fill="#9c5935" stroke="#6f3f2e" stroke-width="2.4"/>
+<path d="M415 342q52-9 102-27m-96 32q61-11 98-27" fill="none" stroke="#cb8550" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M414 337q-9-2-12 3-5 9 7 13 10 2 13-6 2-6-7-7-6 0-5 5" fill="#bd8053" stroke="#74422c" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M475 285q12 0 16 14 10-8 23-5-1 9-12 17 11 5 11 17-14 2-23-8-5 13-16 17-6-9-1-21-13 3-22-3 3-10 18-13-11-9-9-20 10 0 15 5Z" fill="#92513a" stroke="#683a29" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="m476 287 6 16m25-5-13 8m13 16-14-8m-14 17 5-15m-26-5 15-5" fill="none" stroke="#c58b5c" stroke-width="2.8" stroke-linecap="round"/>
+<ellipse cx="485" cy="307" rx="5" ry="4.4" fill="#c58a61"/>
+<path d="M111 324q-5-27 34-35 22-4 31 8 10 14-13 27-14 9-6 16 10 7 35-12l8 9q-24 24-45 18-20-5-17-19 2-10 15-20 13-8 8-14-4-6-21 0-15 5-15 17Z" fill="#e7872b" stroke="#a95a25" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M116 320q4-15 23-22 15-5 25 0m-9 46q12 6 37-10" fill="none" stroke="#ffbd69" stroke-width="4" stroke-linecap="round"/>
 
-<!-- Aromatics are placed beside the glass to show the filtered serving. -->
-<ellipse cx="160" cy="336" rx="76" ry="23" fill="url(#shadow)"/>
-<ellipse cx="456" cy="338" rx="62" ry="20" fill="url(#shadow)"/>
-<g stroke-linecap="round" stroke-linejoin="round">
-  <path d="M123 313q58-11 102-28l6 9q-41 23-98 29-12-1-10-10Z" fill="#9c5c35" stroke="#764126" stroke-width="2"/>
-  <path d="M132 314q45-11 88-25m-83 29q45-7 86-26" fill="none" stroke="#cb8a52" stroke-width="2.3"/>
-  <path d="M132 312q-8-5-12 2-3 7 7 9 8 0 9-5 0-4-6-4-5 1-2 4" fill="#c48a59" stroke="#764126" stroke-width="2"/>
-  <path d="M107 319c1-21 28-33 49-26 15 6 14 22-3 28-20 7-13 21 5 19 12-1 16-8 24-11l6 8c-10 8-19 15-35 15-29 0-39-25-9-37 10-4 12-9 6-12-10-5-28 2-28 13Z" fill="#dd791f" stroke="#a95222" stroke-width="2.2"/>
-  <path d="M111 317c7-19 28-23 42-20m-17 38q8 16 28 10l19-11" fill="none" stroke="#ffbd63" stroke-width="3.6"/>
-</g>
-<g transform="translate(455 329) rotate(-12) scale(.89)">
-  <path d="M0-31q10 7 9 20 12-8 23-4-4 12-17 17 13 7 13 19-13 1-23-9-4 15-15 20-5-10-1-22-13 5-25-2 5-9 20-11-10-8-10-21 13 1 21 12 0-11 5-19Z" fill="#8d5031" stroke="#6c3b27" stroke-width="2.6" stroke-linejoin="round"/>
-  <path d="M0-23 0-7m23-4L8-4m12 19L7 6m-15 18 4-14m-24-4 16-7m-8-16L-9-7" stroke="#c58a58" stroke-width="3" stroke-linecap="round"/>
-  <ellipse rx="6" ry="4.5" fill="#b57745"/>
-</g>
 </svg>
