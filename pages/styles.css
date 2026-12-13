@@ -179,7 +179,7 @@ body:has(.flowchart-dialog[open]) { overflow: hidden; }
 
 @media (max-width: 510px) {
   .grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .detail-header:has(.recipe-artwork) { display: grid; gap: 16px; }
+  .detail-header:has(.recipe-artwork) { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
 
 @container (max-width: 235px) {
