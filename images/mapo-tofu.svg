@@ -90,11 +90,15 @@
 <use href="#tofu" transform="translate(443 209) rotate(11) scale(0.85)"/>
 <use href="#tofu" transform="translate(191 223) rotate(-14) scale(0.92)"/>
 <use href="#tofu" transform="translate(270 206) rotate(2) scale(1.07)"/>
-<use href="#tofu" transform="translate(343 225) rotate(-3) scale(1.02)"/><use href="#beef" transform="translate(262 245) rotate(19) scale(0.75)"/>
+<use href="#tofu" transform="translate(343 225) rotate(-3) scale(1.02)"/><use href="#beef" transform="translate(259 251) rotate(19) scale(1.04)"/>
 <use href="#beef" transform="translate(308 249) rotate(-16) scale(0.66)"/>
 <use href="#beef" transform="translate(371 225) rotate(-17) scale(0.69)"/>
 <use href="#beef" transform="translate(413 264) rotate(13) scale(0.92)"/>
 <use href="#beef" transform="translate(201 202) rotate(15) scale(0.64)"/>
 <use href="#beef" transform="translate(465 243) rotate(3) scale(0.69)"/>
-<use href="#beef" transform="translate(338 285) rotate(-17) scale(0.71)"/><path d="M167 252q13 8 26 10m91 19 24 7m131-4 15-6m29-26 7-7" fill="none" stroke="#ffab63" stroke-width="3" stroke-opacity="0.83" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#beef" transform="translate(334 280) rotate(-17) scale(0.93)"/><path d="M167 252q13 8 26 10m91 19 24 7m131-4 15-6m29-26 7-7" fill="none" stroke="#ffab63" stroke-width="3" stroke-opacity="0.83" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#beef" transform="translate(221 267) rotate(-18) scale(.93)"/>
+<use href="#beef" transform="translate(307 265) rotate(18) scale(.83)"/>
+<use href="#beef" transform="translate(430 251) rotate(-19) scale(.88)"/>
+<use href="#beef" transform="translate(163 224) rotate(13) scale(.88)"/>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <title id="title">南瓜派</title>
-<desc id="desc">橙金色南瓜馅装在饼干派皮里，切下一块露出截面。派面画有可选的巧克力小猫、巫师帽、小幽灵与星月。</desc>
+<desc id="desc">橙金色南瓜馅装在饼干派皮里，切下一块露出截面。派面画有可选的巧克力小猫、巫师帽、小幽灵与星月，盘旁用一小块带皮南瓜提示馅料。</desc>
 <defs>
 <radialGradient id="paper" cx=".43" cy=".28" r=".8"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#efd9b9"/></radialGradient>
 <radialGradient id="shadow"><stop stop-color="#633b23" stop-opacity=".36"/><stop offset=".68" stop-color="#633b23" stop-opacity=".18"/><stop offset="1" stop-color="#633b23" stop-opacity="0"/></radialGradient>
@@ -23,4 +23,9 @@
 <path d="M361 157h1m15 0h1" stroke="#70432a" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M305 141q12 5 10 14-4 13-20 11 10-7 10-25Zm88 42 3 6 7 1-6 4-1 7-4-5-7 1 3-5-2-6 6 1Zm-101 38 3 5 6 1-5 4-1 6-4-4-6 1 3-5-2-5 5 1Z" fill="#fff1cb"/>
 <path d="M352 233l150 35q-22 29-91 43l-59-55Z" fill="#bc7543" stroke="#9c6339" stroke-width="2.5" stroke-linejoin="round"/><path d="M352 233l59 78q55-7 91-43l-2 20q-26 30-89 43l-59-75Z" fill="url(#crumb)" stroke="#9c6339" stroke-width="2.5" stroke-linejoin="round"/><path d="M352 233l150 35q-26 32-91 43Z" fill="#d8a066" stroke="#a87142" stroke-width="2.4" stroke-linejoin="round"/><path d="M363 239l128 32q-28 25-79 34Z" fill="url(#custard)" stroke="#c28245" stroke-width="1.7" stroke-linejoin="round"/><path d="M356 240l54 70 1 13-55-71Z" fill="#e2a34f" stroke="none" stroke-width="2" stroke-linejoin="round"/><path d="M416 314q51-10 75-29m-78 14q37-7 59-20m-84 6 14 19" fill="none" stroke="#f6c783" stroke-width="2.8" stroke-opacity="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="139" cy="318" rx="68" ry="23" fill="url(#shadow)"/>
+<path d="M83 276q32 22 103 9l-13 21q-10 19-33 22-31 5-49-15-10-11-8-37Z" fill="#667a43" stroke="#4b6033" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M84 275q32 5 52-14 13 12 50 23-13 29-46 34-39 3-56-43Z" fill="#e8a44d" stroke="#9a733a" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M87 276q27 17 52-9 17 14 38 18-12 18-34 22-27 4-56-31Z" fill="#f8bd65"/>
+<path d="M95 290q17 12 35 11m-29 15q16 14 44 8" fill="none" stroke="#c68e42" stroke-width="2.4" stroke-linecap="round"/>
 </svg>

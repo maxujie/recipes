@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
 <title id="title">Keema 咖喱</title>
-<desc id="desc">白米饭和收汁后的鸡肉末咖喱分在浅盘两边，肉末中可见细小的胡萝卜丁。</desc>
+<desc id="desc">白米饭和收汁后的鸡肉末咖喱分在浅盘两边，酱汁里能看见煮软的番茄碎和细小的胡萝卜丁。</desc>
 <defs>
 <radialGradient id="paper" cx=".43" cy=".28" r=".8"><stop stop-color="#fff4df"/><stop offset="1" stop-color="#efd9b9"/></radialGradient>
 <radialGradient id="shadow"><stop stop-color="#633b23" stop-opacity=".36"/><stop offset=".68" stop-color="#633b23" stop-opacity=".18"/><stop offset="1" stop-color="#633b23" stop-opacity="0"/></radialGradient>
@@ -189,5 +189,14 @@
 <path d="M455 223l8 -4 5 4-2 6-9 1Z" fill="#df9143" stroke="#af622d" stroke-width="1" stroke-linejoin="round"/>
 <path d="M508 237l8 -4 5 4-2 6-9 1Z" fill="#df9143" stroke="#af622d" stroke-width="1" stroke-linejoin="round"/>
 <path d="M401 216l8 -4 5 4-2 6-9 1Z" fill="#df9143" stroke="#af622d" stroke-width="1" stroke-linejoin="round"/>
-<path d="M453 279l8 -4 5 4-2 6-9 1Z" fill="#df9143" stroke="#af622d" stroke-width="1" stroke-linejoin="round"/></g><path d="M318 198q10-13 23-17m114 96q18-3 34-12m-157 20 17 6" fill="none" stroke="#ebad68" stroke-width="3" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M453 279l8 -4 5 4-2 6-9 1Z" fill="#df9143" stroke="#af622d" stroke-width="1" stroke-linejoin="round"/><g fill="#c86a42" stroke="#a14e30" stroke-width="1.1" stroke-linejoin="round">
+  <path d="M352 184q4-5 14-4l6 4-3 5-9 3-8-3Z"/>
+  <path d="M439 177q7-5 15 0l3 5-8 4-8-2Z"/>
+  <path d="M470 228q3-6 11-8l7 3 2 5-6 5-10 1Z"/>
+  <path d="M370 263q7-6 16-4l4 4-3 5-10 4-8-3Z"/>
+  <path d="M333 228q5-6 12-5l7 4-2 4-9 4-7-2Z"/>
+  <path d="M450 263q7-5 14-3l3 4-3 5-8 2-7-4Z"/>
+</g>
+<path d="m354 185 9-2m116 44 6-3m-111 42 10-3m-46-33 6-3m110 39 8-2" fill="none" stroke="#eb9468" stroke-width="1.9" stroke-linecap="round"/>
+</g><path d="M318 198q10-13 23-17m114 96q18-3 34-12m-157 20 17 6" fill="none" stroke="#ebad68" stroke-width="3" stroke-opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

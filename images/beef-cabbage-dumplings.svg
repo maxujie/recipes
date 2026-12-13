@@ -15,7 +15,7 @@
 <path d="M5 48Q14 23 41 11 73-5 106 18q17 12 14 31-4 26-43 35-41 9-64-9Q0 67 5 48Z" fill="url(#dough)" stroke="#a78b63" stroke-width="2.5"/>
 <path d="M16 44q12-20 34-28 31-9 54 9 12 11 4 25-11 20-54 24-22 1-34-9-10-8-4-21Z" fill="#8c5739" stroke="#ba9570" stroke-width="4"/>
 <path d="m24 46 7-9 12 1 6-8 14 1 9-4 16 6 9 9-10 7 1 8-20 8-10-6-10 4-15-3Z" fill="#a77452"/>
-<path d="m32 48 9-4 4 3-8 6Zm26-9 8-4 5 3-7 5Zm13 13 8-6 6 3-4 5Zm-18 5 6 2-1 5-10-2Z" fill="#b4aa77"/>
+<path d="m28 44 9-4 8 3-2 6-10 5-5-5Zm25-13 8-6 10 2 3 6-8 5-8-2Zm21 16 11-6 8 4-2 7-12 5-5-4Zm-24 9 9 1 4 7-7 4-10-4Zm41 3 9-5 4 4-6 6-8 1Z" fill="#ceca8f" stroke="#847c52" stroke-width="1.2"/>
 <path d="m30 61 7 1m44-3 9-6m-41-14 5 2m38-1 5 2" stroke="#d2a076" stroke-width="3" stroke-linecap="round"/>
 <path d="M13 41q11-18 28-23m-18 56q15 8 35 6" fill="none" stroke="#fff7db" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-linejoin="round"/></g></defs>
 <rect width="640" height="424" fill="url(#paper)"/>
@@ -32,5 +32,5 @@
 <use href="#dumpling" transform="translate(110 216) rotate(-17) scale(0.98)"/>
 <use href="#dumpling" transform="translate(205 199) rotate(-4) scale(1.16)"/>
 <use href="#dumpling" transform="translate(327 189) rotate(8) scale(1.1)"/>
-<use href="#dumpling" transform="translate(422 207) rotate(18) scale(0.85)"/><use href="#cut" transform="translate(290 247) rotate(-13) scale(1.06)"/>
+<use href="#dumpling" transform="translate(422 207) rotate(18) scale(0.85)"/><use href="#cut" transform="translate(284 242) rotate(-13) scale(1.16)"/>
 </svg>
