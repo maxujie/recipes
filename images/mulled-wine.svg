@@ -21,6 +21,15 @@
 
 2. 初稿渲染  2026-12-14T00:12:54+09:00
 以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
+初稿 Git 提交：8ac88011c5c55d7ced7a96da6599589b14262ce5；对应文件 images/mulled-wine.svg。
+
+3. 对照及修改  2026-12-14T00:13:44+09:00
+初稿八角压在橙皮与肉桂上，三个轮廓互相遮挡。把八角向左上移，留出辨认尖角的间距。
+
+4. 复验  2026-12-14T00:15:33+09:00
+尺寸 320×212 像素。第二次与同一组三张照片及同一游戏参考对照。玻璃高光、过滤后的酒面和杯外三种原料可分别辨认。
+通过：XML 可解析，SVG 仅使用内置矢量和本地资源引用，食谱插画路径由网站解析器解析并能定位文件。
+验证范围：静态 SVG、缩略图与食谱解析；未测线上浏览器显示。
 -->
   <title id="title">热红酒</title>
   <desc id="desc">热红酒过滤后盛进透明耐热杯，杯旁摆着橙皮、肉桂棒和一颗八角。</desc>
@@ -71,5 +80,5 @@
       fill="#e87d2f" stroke="#a9552b" stroke-width="2.3" stroke-linejoin="round"/>
 <path d="M137 321q9-17 27-20m2 44q10 2 28-12" fill="none" stroke="#ffc36e" stroke-width="4" stroke-linecap="round"/>
 
-<g transform="translate(168 323)"><path d="M0-27q9 7 9 17 9-8 21-4-2 10-13 16 10 5 11 15-11 2-20-6-3 15-13 18-5-8-3-19-13 4-23-4 4-8 17-11-9-7-9-18 10 0 17 10Z" fill="#965736" stroke="#6a3e2b" stroke-width="2.5" stroke-linejoin="round"/><path d="M1-20 1-7m21-4L8-4m10 16L8 6m-13 17 5-13m-24-5 13-5m-7-12 9 7" fill="none" stroke="#c28a58" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="1" rx="5" ry="3.5" fill="#c18a57" stroke="none" stroke-width="2"/></g>
+<g transform="translate(111 303)"><path d="M0-27q9 7 9 17 9-8 21-4-2 10-13 16 10 5 11 15-11 2-20-6-3 15-13 18-5-8-3-19-13 4-23-4 4-8 17-11-9-7-9-18 10 0 17 10Z" fill="#965736" stroke="#6a3e2b" stroke-width="2.5" stroke-linejoin="round"/><path d="M1-20 1-7m21-4L8-4m10 16L8 6m-13 17 5-13m-24-5 13-5m-7-12 9 7" fill="none" stroke="#c28a58" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="0" cy="1" rx="5" ry="3.5" fill="#c18a57" stroke="none" stroke-width="2"/></g>
 </svg>

@@ -21,6 +21,15 @@
 
 2. 初稿渲染  2026-12-14T00:12:54+09:00
 以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
+初稿 Git 提交：8ac88011c5c55d7ced7a96da6599589b14262ce5；对应文件 images/big-plate-chicken.svg。
+
+3. 对照及修改  2026-12-14T00:13:44+09:00
+初稿的面带与土豆重叠较多，左前方只露出几条。实际补画两段宽面并错开折线，在缩略图中让扁面与红汁之间形成清楚的边界。
+
+4. 复验  2026-12-14T00:15:33+09:00
+尺寸 320×212 像素。第二次与同一组三张照片及同一游戏参考对照。鸡腿块、土豆、青椒及左侧扁宽面可区分，红汁在边缘连续可见。
+通过：XML 可解析，SVG 仅使用内置矢量和本地资源引用，食谱插画路径由网站解析器解析并能定位文件。
+验证范围：静态 SVG、缩略图与食谱解析；未测线上浏览器显示。
 -->
   <title id="title">大盘鸡</title>
   <desc id="desc">青椒、金黄土豆和炖鸡腿块堆在长盘中，红亮酱汁里露出几折扁宽面。</desc>
@@ -62,6 +71,8 @@
 <path d="M156 297q23-20 53-15l32 16q24 16 67 8l2 18q-49 10-78-7l-28-13q-21-2-35 9Z" fill="url(#band)" stroke="#a75834" stroke-width="2.3" stroke-linejoin="round"/>
 <path d="M280 286q32 8 60-4 45-20 79-7l-5 18q-28-9-65 8-30 14-67 2Z" fill="url(#band)" stroke="#a75834" stroke-width="2.3" stroke-linejoin="round"/>
 <path d="M418 220q28-18 68-10 37 10 34 33-3 21-66 33l-8-17q45-11 49-20 1-9-23-13-24-4-47 10Z" fill="url(#band)" stroke="#a75834" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M107 261q16-18 38-22l15 8q-29 9-37 23l-11 2Z" fill="url(#band)" stroke="#a75834" stroke-width="2.3" stroke-linejoin="round"/>
+<path d="M170 282q17-14 37-12 20 0 31 8l-4 12q-18-11-31-7l-24 10Z" fill="url(#band)" stroke="#a75834" stroke-width="2.3" stroke-linejoin="round"/>
 <path d="M135 273q24-14 52-15m-21 44q14-12 30-11m104 20q33-1 51-12m121-78q25 5 29 13" fill="none" stroke="#fff1cb" stroke-width="3.1" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"/>
 <use href="#pot" transform="translate(220 119) rotate(-10) scale(0.81)"/>
 <use href="#thigh" transform="translate(272 116) rotate(4) scale(1.05)"/>

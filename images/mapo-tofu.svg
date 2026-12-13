@@ -21,6 +21,15 @@
 
 2. 初稿渲染  2026-12-14T00:12:54+09:00
 以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
+初稿 Git 提交：8ac88011c5c55d7ced7a96da6599589b14262ce5；对应文件 images/mapo-tofu.svg。
+
+3. 对照及修改  2026-12-14T00:13:44+09:00
+初稿牛肉粒被多块豆腐遮挡，酱汁空隙偏平。沿豆腐间隙增加独立的小粒，并保持它们明显小于豆腐块。
+
+4. 复验  2026-12-14T00:15:33+09:00
+尺寸 320×212 像素。第二次与同一组三张照片及同一游戏参考对照。红酱、浅豆腐、深小牛肉粒和红陶碗的外轮廓可分开辨认。
+通过：XML 可解析，SVG 仅使用内置矢量和本地资源引用，食谱插画路径由网站解析器解析并能定位文件。
+验证范围：静态 SVG、缩略图与食谱解析；未测线上浏览器显示。
 -->
   <title id="title">麻婆豆腐</title>
   <desc id="desc">红陶碗里是木棉豆腐、煎香的小牛肉粒和浓稠的暖红麻婆酱汁。</desc>
@@ -141,5 +150,15 @@
 <use href="#beef-speck" transform="translate(402 261) rotate(-8) scale(0.95)"/>
 <use href="#beef-speck" transform="translate(457 232) rotate(8) scale(0.85)"/>
 <use href="#beef-speck" transform="translate(482 222) rotate(-8) scale(0.71)"/>
+<use href="#beef-speck" transform="translate(155 238) rotate(3) scale(0.9)"/>
+<use href="#beef-speck" transform="translate(205 230) rotate(-9) scale(0.71)"/>
+<use href="#beef-speck" transform="translate(247 255) rotate(8) scale(0.78)"/>
+<use href="#beef-speck" transform="translate(283 197) rotate(-12) scale(0.71)"/>
+<use href="#beef-speck" transform="translate(301 262) rotate(9) scale(0.9)"/>
+<use href="#beef-speck" transform="translate(366 271) rotate(22) scale(0.85)"/>
+<use href="#beef-speck" transform="translate(420 259) rotate(-7) scale(0.88)"/>
+<use href="#beef-speck" transform="translate(454 251) rotate(14) scale(0.91)"/>
+<use href="#beef-speck" transform="translate(495 215) rotate(16) scale(0.85)"/>
+<use href="#beef-speck" transform="translate(382 166) rotate(-4) scale(0.68)"/>
 <path d="M127 238q22 37 60 52m285-14q37-16 48-37m-282 72q53 13 96 10" fill="none" stroke="#df9671" stroke-width="3.3" opacity="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

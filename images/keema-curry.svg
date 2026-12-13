@@ -21,6 +21,15 @@
 
 2. 初稿渲染  2026-12-14T00:12:54+09:00
 以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
+初稿 Git 提交：8ac88011c5c55d7ced7a96da6599589b14262ce5；对应文件 images/keema-curry.svg。
+
+3. 对照及修改  2026-12-14T00:13:44+09:00
+并排时番茄碎与胡萝卜丁尺度过近。将部分软番茄色块加宽，保留胡萝卜丁的原尺度与橙色。
+
+4. 复验  2026-12-14T00:15:33+09:00
+尺寸 320×212 像素。第二次与同一组三张照片及同一游戏参考对照。白饭、收汁肉末和暖色碎料仍能辨认，肉末区域保持细颗粒质感。
+通过：XML 可解析，SVG 仅使用内置矢量和本地资源引用，食谱插画路径由网站解析器解析并能定位文件。
+验证范围：静态 SVG、缩略图与食谱解析；未测线上浏览器显示。
 -->
   <title id="title">Keema 咖喱</title>
   <desc id="desc">白米饭与收汁的鸡肉末咖喱并排，深褐色肉末中散有番茄碎和胡萝卜细丁。</desc>
@@ -414,21 +423,21 @@
 <path d="M425 232l8 -4 6 5-3 7-9 1Z" fill="#e89441" stroke="#a45834" stroke-width="1.2" stroke-linejoin="round"/>
 <path d="M416 292l8 -4 6 5-3 7-9 1Z" fill="#e89441" stroke="#a45834" stroke-width="1.2" stroke-linejoin="round"/>
 <path d="M502 219l8 -4 6 5-3 7-9 1Z" fill="#e89441" stroke="#a45834" stroke-width="1.2" stroke-linejoin="round"/>
-<path d="M338 204q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M338 204q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m342 204 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M370 230q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M370 230q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m374 230 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M433 211q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M433 211q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m437 211 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M476 248q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M476 248q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m480 248 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M310 267q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M310 267q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m314 267 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M380 282q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M380 282q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m384 282 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M462 299q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M462 299q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m466 299 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M511 245q5 -7 8 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M511 245q5 -7 12 -5l7 4-2 6-11 3-6-3Z" fill="#c56649" stroke="#a35035" stroke-width="1.3" stroke-linejoin="round"/>
 <path d="m515 245 7-3" fill="none" stroke="#e4956c" stroke-width="1.7" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <path d="M276 279q8 9 21 12m179-5q16-7 25-14m-206-66 18-9" fill="none" stroke="#deb074" stroke-width="2.5" opacity="0.72" stroke-linecap="round" stroke-linejoin="round"/>

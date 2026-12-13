@@ -21,6 +21,15 @@
 
 2. 初稿渲染  2026-12-14T00:12:54+09:00
 以 640×424 原生 SVG 作图，使用 Inkscape 1.4 导出 320×212 像素初稿，与照片和游戏参考并排查看。
+初稿 Git 提交：8ac88011c5c55d7ced7a96da6599589b14262ce5；对应文件 images/beef-cabbage-dumplings.svg。
+
+3. 对照及修改  2026-12-14T00:13:44+09:00
+初稿切面的白菜色块在小图上偏小。将切开的水饺放大并略向左前移，保留完整饺子褶边。
+
+4. 复验  2026-12-14T00:15:33+09:00
+尺寸 320×212 像素。第二次与同一组三张照片及同一游戏参考对照。可见浅色水煮面皮、褶边、棕色熟牛肉和浅绿白菜。
+通过：XML 可解析，SVG 仅使用内置矢量和本地资源引用，食谱插画路径由网站解析器解析并能定位文件。
+验证范围：静态 SVG、缩略图与食谱解析；未测线上浏览器显示。
 -->
   <title id="title">白菜牛肉水饺</title>
   <desc id="desc">月牙形水饺自然堆放在瓷托盘上，前面的切口能看到牛肉与浅绿色白菜。</desc>
@@ -60,5 +69,5 @@
 <use href="#parcel" transform="translate(136 231) rotate(-13) scale(1.01)"/>
 <use href="#parcel" transform="translate(248 207) rotate(-3) scale(1.14)"/>
 <use href="#parcel" transform="translate(378 210) rotate(12) scale(0.94)"/>
-<use href="#open" transform="translate(304 246) rotate(-10) scale(1.04)"/>
+<use href="#open" transform="translate(286 259) rotate(-10) scale(1.17)"/>
 </svg>
