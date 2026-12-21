@@ -91,7 +91,14 @@ h1, h2, p { margin: 0; }
 .retry { padding: 0; border: 0; background: transparent; text-decoration: underline; }
 
 #detail { padding-block: 25px 48px; }
-.back-link { display: inline-block; margin-bottom: 17px; color: var(--accent); font-size: .9rem; text-decoration: none; }
+.detail-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 17px; }
+.back-link { color: var(--accent); font-size: .9rem; text-decoration: none; }
+.pdf-export {
+  min-height: 44px; padding-inline: 14px; border: 1px solid var(--line);
+  border-radius: 8px; background: white; color: var(--accent); font-size: .875rem;
+}
+.pdf-export:enabled:hover { border-color: var(--accent); }
+.pdf-export:disabled { opacity: .55; cursor: default; }
 .detail-header {
   display: flex; align-items: center; justify-content: space-between; gap: 24px; overflow: hidden;
   padding: clamp(20px, 5vw, 48px); border-radius: 18px; background: var(--tone);
@@ -169,7 +176,7 @@ body:has(.flowchart-dialog[open]) { overflow: hidden; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-@media (max-width: 860px) {
+@media screen and (max-width: 860px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shell { width: calc(100% - 40px); }
   .detail-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
@@ -177,7 +184,7 @@ body:has(.flowchart-dialog[open]) { overflow: hidden; }
   .nutrition { order: 1; margin-top: 0 !important; }
 }
 
-@media (max-width: 510px) {
+@media screen and (max-width: 510px) {
   .grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .detail-header:has(.recipe-artwork) { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
@@ -188,4 +195,26 @@ body:has(.flowchart-dialog[open]) { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
+}
+
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+
+  :root { background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .shell { width: 100%; }
+  .site-header, .detail-actions, .flowchart-open, .flowchart-dialog { display: none !important; }
+  #detail { padding: 0; }
+  .detail-header { padding: 22px; break-inside: avoid; }
+  .detail-header h1 { font-size: 2.5rem; }
+  .detail-header .recipe-artwork { flex-basis: 28%; }
+  .recipe-section { padding: 16px; line-height: 1.55; }
+  .recipe-section h2 { break-after: avoid; }
+  .ingredient-table :is(th, td) { padding-block: 5px; }
+  .ingredient-table tr, .steps li, .nutrition-group { break-inside: avoid; }
+  .recipe-flowchart { break-inside: avoid; }
+  .recipe-flowchart summary { padding-inline-end: 0; list-style: none; }
+  .recipe-flowchart summary::-webkit-details-marker { display: none; }
+  .flowchart-viewport { overflow: visible; }
+  .flowchart-canvas svg { max-height: 150mm; }
+  .flowchart-canvas pre { white-space: pre-wrap; }
 }

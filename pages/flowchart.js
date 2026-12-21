@@ -27,9 +27,9 @@ export function flowchartSection(source) {
   const message = panel.querySelector('.flowchart-message');
   const expand = panel.querySelector('.flowchart-open');
 
-  panel.addEventListener('toggle', async function render() {
-    if (!panel.open || !panel.isConnected) return;
-    panel.removeEventListener('toggle', render);
+  // The detail renderer attaches the panel before this microtask runs.
+  const ready = Promise.resolve().then(async () => {
+    if (!panel.isConnected) return;
     try {
       const mermaid = await loadMermaid();
       if (!panel.isConnected) return;
@@ -48,5 +48,5 @@ export function flowchartSection(source) {
     }
   });
   panel.open = true;
-  return panel;
+  return { panel, ready };
 }

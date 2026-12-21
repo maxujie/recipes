@@ -189,9 +189,13 @@ function renderCatalog() {
   status.textContent = '没有符合条件的食谱。';
 }
 
-function sectionContent(section) {
+function sectionContent(section, pending) {
   const [block] = section.blocks;
-  if (block?.type === 'mermaid') return flowchartSection(block.text);
+  if (block?.type === 'mermaid') {
+    const { panel, ready } = flowchartSection(block.text);
+    pending.push(ready);
+    return panel;
+  }
 
   const node = element('section', 'recipe-section');
   if (section.title) node.append(element('h2', '', section.title));
@@ -224,8 +228,14 @@ function renderNutrition(groups) {
 }
 
 function renderDetail(recipe) {
+  const actions = element('div', 'detail-actions');
   const back = element('a', 'back-link', '← 全部食谱');
   back.href = '#';
+  const exportPdf = element('button', 'pdf-export', '导出 PDF');
+  exportPdf.type = 'button';
+  exportPdf.disabled = true;
+  exportPdf.addEventListener('click', () => window.print());
+  actions.append(back, exportPdf);
   const header = element('header', 'detail-header tone-' + recipe.tone);
   const title = element('h1', '', recipe.title);
   title.tabIndex = -1;
@@ -236,10 +246,11 @@ function renderDetail(recipe) {
   const layout = element('div', 'detail-layout');
   const ingredients = element('div', 'detail-ingredients');
   const instructions = element('div', 'detail-instructions');
+  const pending = [];
   const afterSteps = [];
   for (const section of recipe.sections) {
     if (!section.blocks.length) continue;
-    const content = sectionContent(section);
+    const content = sectionContent(section, pending);
     if (section.title === '食材') ingredients.append(content);
     else if (section.title === '流程图' || afterSteps.length) afterSteps.push(content);
     else instructions.append(content);
@@ -255,7 +266,13 @@ function renderDetail(recipe) {
   source.rel = 'noopener';
   footer.append(source);
 
-  detail.replaceChildren(back, header, layout, ...afterSteps, footer);
+  detail.replaceChildren(actions, header, layout, ...afterSteps, footer);
+  const artwork = header.querySelector('img');
+  if (artwork) pending.push(artwork.decode());
+  Promise.allSettled(pending).then(async () => {
+    await document.fonts.ready;
+    exportPdf.disabled = false;
+  });
   document.title = recipe.title + ' · 周末食谱';
   return title;
 }
@@ -338,6 +355,18 @@ async function initialize() {
 
 search.addEventListener('input', () => {
   if (loaded && recipes.length) renderCatalog();
+});
+const collapsedForPrint = new Set();
+window.addEventListener('beforeprint', () => {
+  if (detail.hidden) return;
+  for (const panel of detail.querySelectorAll('.recipe-flowchart:not([open])')) {
+    collapsedForPrint.add(panel);
+    panel.open = true;
+  }
+});
+window.addEventListener('afterprint', () => {
+  for (const panel of collapsedForPrint) panel.open = false;
+  collapsedForPrint.clear();
 });
 window.addEventListener('hashchange', () => route(true));
 initialize();
