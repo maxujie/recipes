@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
   <title id="title">冬日苹果派</title>
-  <desc id="desc">金棕色饼干派皮内，肉桂焦糖苹果薄片环形叠放。基础版本，不含可选圣诞装饰。</desc>
+  <desc id="desc">一圈弯曲的琥珀色苹果片，围着椰蓉雪边。浅绿色巧克力圣诞树上点缀红星和彩球。</desc>
   <!--
   2026-12-27 12:26 JST 输入：recipes/20261227-冬日苹果派.md 初版、用户实拍。
   目标：5号熟饼干派皮、环形叠放的焦糖色苹果薄片；按默认基础版本省略可选装饰。
@@ -11,76 +11,214 @@
   游戏参考：项目 hungry_hearts_diner.png 中的橙片盘及盘装料理，只参考暖色块、清楚的轮廓与浅俯视；本图为原创食品图形。
   初稿：以波纹圆形饼干底、浅色盘、三圈复用苹果片构成，不复刻游戏图标。
   2026-12-27 12:27 JST 验证：Inkscape 独立导出 320px 宽 PNG，人工检查饼干皮、苹果片和浅色盘轮廓清楚，同心叠片与实拍及三张参考照片相符。与项目素材比较采用相近暖色轮廓和层次，但保持原创形体。未在真实站点手机页面测试。
+  2026-12-27 14:12 JST 重绘：食谱版本 1eba661，旧图 5f82227。用户指出实拍只有一圈。复核上列三张参考和项目橙片盘，沿用烤边、弧面高光和暖色块，放弃参考中的多圈构图。
+  按用户照片 1033.jpg 画一圈厚苹果片、花边饼干底、手绘巧克力树、红星和椰蓉。省略照片里的锡纸和桌面。
+  14:14 JST 第一稿单圈仍过于规整，第二稿以果片外端为轴改变倾角、缩短高光、调整果肉深浅，保留一圈和实拍装饰。
+  14:14 JST Inkscape 独立渲染 640、320、358（手机单列封面等比预览）、105 px，逐张检查。与前述照片、项目小图对照，单圈果片与烤边可辨，红星和绿色枝条清楚。食谱相对链接不变，未实机检查上线页面。
   -->
   <defs>
-    <linearGradient id="crust" x1="0" y1="0" x2=".25" y2="1">
-      <stop stop-color="#d99a46"/><stop offset=".65" stop-color="#b9732d"/><stop offset="1" stop-color="#8b491d"/>
-    </linearGradient>
-    <linearGradient id="apple" x1="0" y1="0" x2=".16" y2="1">
-      <stop stop-color="#ffe1a0"/><stop offset=".52" stop-color="#eab35d"/><stop offset="1" stop-color="#ca7a32"/>
-    </linearGradient>
-    <g id="slice">
-      <path d="M-52 12 Q-62 3 -51 -10 Q-12 -45 44 -18 Q62 -8 55 7 Q38 27 -15 25 Q-40 23 -52 12Z" fill="#92501f" stroke="#86471d" stroke-width="1.3"/>
-      <path d="M-50 7 Q-57 -1 -45 -11 Q-9 -40 41 -17 Q58 -8 51 4 Q33 22 -15 20 Q-39 19 -50 7Z" fill="url(#apple)" stroke="#c38339" stroke-width="1.3"/>
-      <path d="M-39 -9 Q-11 -30 29 -18" fill="none" stroke="#fff0bf" opacity=".67" stroke-width="3" stroke-linecap="round"/>
-      <path d="M-34 12 Q-8 22 26 14" fill="none" stroke="#b56a32" opacity=".55" stroke-width="1.8" stroke-linecap="round"/>
-      <circle cx="-10" cy="4" r="1.25" fill="#a7682f" opacity=".65"/><circle cx="19" cy="-4" r="1" fill="#9c5a27" opacity=".6"/>
+    <path id="rim" d="M189.0 0.0 Q203.8 22.2 184.6 40.6
+ Q196.5 66.2 171.5 79.4
+ Q175.9 105.8 150.5 114.4
+ Q150.3 142.4 122.4 144.0
+ Q115.9 171.0 88.5 167.0
+ Q76.8 192.8 50.6 182.1
+ Q33.5 204.5 10.2 188.7
+ Q-11.1 205.3 -30.6 186.5
+ Q-55.0 198.1 -70.0 175.6
+ Q-96.4 181.9 -106.1 156.4
+ Q-134.3 158.1 -137.2 130.0
+ Q-163.9 124.6 -161.9 97.4
+ Q-189.6 87.7 -179.1 60.3
+ Q-201.8 44.4 -187.9 20.4
+ Q-207.6 0.0 -187.9 -20.4
+ Q-201.6 -44.4 -179.1 -60.3
+ Q-186.2 -86.2 -161.9 -97.4
+ Q-163.5 -124.3 -137.2 -130.0
+ Q-134.3 -158.1 -106.1 -156.4
+ Q-97.5 -184.0 -70.0 -175.6
+ Q-54.9 -197.6 -30.6 -186.5
+ Q-11.2 -205.7 10.2 -188.7
+ Q33.2 -202.6 50.6 -182.1
+ Q76.1 -191.1 88.5 -167.0
+ Q115.4 -170.2 122.4 -144.0
+ Q149.8 -141.9 150.5 -114.4
+ Q176.0 -105.9 171.5 -79.4
+ Q197.5 -66.5 184.6 -40.6
+ Q207.7 -22.6 189.0 -0.0Z"/>
+    <linearGradient id="pastry" x2=".3" y2="1"><stop stop-color="#ffcf77"/><stop offset=".55" stop-color="#d98735"/><stop offset="1" stop-color="#a95221"/></linearGradient>
+    <linearGradient id="fruit" x1="0" y1="0" x2=".94" y2=".18"><stop stop-color="#933519"/><stop offset=".21" stop-color="#d96221"/><stop offset=".6" stop-color="#ffae42"/><stop offset="1" stop-color="#ac4118"/></linearGradient>
+    <g id="wedge">
+      <path d="M-14 -168 C-54 -128 -46 -50 8 -4 Q19 5 31 -10 C9 -62 6 -115 20 -156 Q13 -180 -14 -168Z" fill="#883318" stroke="#722a13" stroke-width="2"/>
+      <path d="M-14 -168 C-47 -126 -40 -55 11 -12 Q20 -6 28 -15 C5 -66 7 -113 20 -156 Q11 -178 -14 -168Z" fill="url(#fruit)"/>
+      <path d="M-12 -164 C-36 -132 -38 -82 -8 -41 C-20 -87 -18 -128 1 -167Z" fill="currentColor" opacity=".77"/>
+      <path d="M-15 -148 Q-21 -137 -22 -128 M-24 -119 l0 3" fill="none" stroke="#ffe5a3" stroke-width="3" stroke-linecap="round" opacity=".86"/>
+      <path d="M14 -155 Q-5 -99 13 -54" fill="none" stroke="#a43b16" stroke-width="3" opacity=".65"/>
     </g>
-    <polygon id="shell" points="171.8,0.0 171.0,4.5 168.9,8.9 166.3,13.1 164.0,17.2 162.8,21.4 162.9,25.8 164.0,30.4 165.5,35.2 166.3,39.9 165.9,44.5 164.0,48.6 160.9,52.3 157.3,55.7 154.0,59.1 151.7,62.8 150.7,67.1 150.6,71.8 150.7,76.8 150.3,81.6 148.8,85.9 145.9,89.4 141.9,92.1 137.5,94.5 133.4,96.9 130.3,100.0 128.2,103.8 126.9,108.3 125.7,113.2 124.1,117.8 121.5,121.5 117.8,124.1 113.2,125.7 108.3,126.9 103.8,128.2 100.0,130.3 96.9,133.4 94.5,137.5 92.1,141.9 89.4,145.9 85.9,148.8 81.6,150.3 76.8,150.7 71.8,150.6 67.1,150.7 62.8,151.7 59.1,154.0 55.7,157.3 52.3,160.9 48.6,164.0 44.5,165.9 39.9,166.3 35.2,165.5 30.4,164.0 25.8,162.9 21.4,162.8 17.2,164.0 13.1,166.3 8.9,168.9 4.5,171.0 0.0,171.8 -4.5,171.0 -8.9,168.9 -13.1,166.3 -17.2,164.0 -21.4,162.8 -25.8,162.9 -30.4,164.0 -35.2,165.5 -39.9,166.3 -44.5,165.9 -48.6,164.0 -52.3,160.9 -55.7,157.3 -59.1,154.0 -62.8,151.7 -67.1,150.7 -71.8,150.6 -76.8,150.7 -81.6,150.3 -85.9,148.8 -89.4,145.9 -92.1,141.9 -94.5,137.5 -96.9,133.4 -100.0,130.3 -103.8,128.2 -108.3,126.9 -113.2,125.7 -117.8,124.1 -121.5,121.5 -124.1,117.8 -125.7,113.2 -126.9,108.3 -128.2,103.8 -130.3,100.0 -133.4,96.9 -137.5,94.5 -141.9,92.1 -145.9,89.4 -148.8,85.9 -150.3,81.6 -150.7,76.8 -150.6,71.8 -150.7,67.1 -151.7,62.8 -154.0,59.1 -157.3,55.7 -160.9,52.3 -164.0,48.6 -165.9,44.5 -166.3,39.9 -165.5,35.2 -164.0,30.4 -162.9,25.8 -162.8,21.4 -164.0,17.2 -166.3,13.1 -168.9,8.9 -171.0,4.5 -171.8,0.0 -171.0,-4.5 -168.9,-8.9 -166.3,-13.1 -164.0,-17.2 -162.8,-21.4 -162.9,-25.8 -164.0,-30.4 -165.5,-35.2 -166.3,-39.9 -165.9,-44.5 -164.0,-48.6 -160.9,-52.3 -157.3,-55.7 -154.0,-59.1 -151.7,-62.8 -150.7,-67.1 -150.6,-71.8 -150.7,-76.8 -150.3,-81.6 -148.8,-85.9 -145.9,-89.4 -141.9,-92.1 -137.5,-94.5 -133.4,-96.9 -130.3,-100.0 -128.2,-103.8 -126.9,-108.3 -125.7,-113.2 -124.1,-117.8 -121.5,-121.5 -117.8,-124.1 -113.2,-125.7 -108.3,-126.9 -103.8,-128.2 -100.0,-130.3 -96.9,-133.4 -94.5,-137.5 -92.1,-141.9 -89.4,-145.9 -85.9,-148.8 -81.6,-150.3 -76.8,-150.7 -71.8,-150.6 -67.1,-150.7 -62.8,-151.7 -59.1,-154.0 -55.7,-157.3 -52.3,-160.9 -48.6,-164.0 -44.5,-165.9 -39.9,-166.3 -35.2,-165.5 -30.4,-164.0 -25.8,-162.9 -21.4,-162.8 -17.2,-164.0 -13.1,-166.3 -8.9,-168.9 -4.5,-171.0 -0.0,-171.8 4.5,-171.0 8.9,-168.9 13.1,-166.3 17.2,-164.0 21.4,-162.8 25.8,-162.9 30.4,-164.0 35.2,-165.5 39.9,-166.3 44.5,-165.9 48.6,-164.0 52.3,-160.9 55.7,-157.3 59.1,-154.0 62.8,-151.7 67.1,-150.7 71.8,-150.6 76.8,-150.7 81.6,-150.3 85.9,-148.8 89.4,-145.9 92.1,-141.9 94.5,-137.5 96.9,-133.4 100.0,-130.3 103.8,-128.2 108.3,-126.9 113.2,-125.7 117.8,-124.1 121.5,-121.5 124.1,-117.8 125.7,-113.2 126.9,-108.3 128.2,-103.8 130.3,-100.0 133.4,-96.9 137.5,-94.5 141.9,-92.1 145.9,-89.4 148.8,-85.9 150.3,-81.6 150.7,-76.8 150.6,-71.8 150.7,-67.1 151.7,-62.8 154.0,-59.1 157.3,-55.7 160.9,-52.3 164.0,-48.6 165.9,-44.5 166.3,-39.9 165.5,-35.2 164.0,-30.4 162.9,-25.8 162.8,-21.4 164.0,-17.2 166.3,-13.1 168.9,-8.9 171.0,-4.5"/>
-    <clipPath id="fillClip"><circle r="151"/></clipPath>
+    <g id="snow" fill="none" stroke-linecap="round" stroke-width="2.6">
+      <path stroke="#ffe5b4" d="M-8 -2l9 5m-2 -9l4 8m-10 3l9 -2m2 -2l6 3"/>
+      <path stroke="#fff9dd" d="M-7 1l6 -4m-2 2l6 6m-3 -5l8 -4m-4 3l3 6m-13 -1l4 2"/>
+    </g>
+    <g id="berry"><path fill="#ac241c" d="M-9 0a10 10 0 1 0 19 0a10 10 0 1 0 -19 0"/><circle cy="-2" r="9" fill="#ed2538"/><ellipse cx="-3" cy="-5" rx="3" ry="2" fill="#ffaaa3"/></g>
+    <path id="tree" d="M15 -112 Q8 -88 -44 -65 Q-30 -57 -12 -60 Q-30 -41 -77 -32 Q-67 -21 -38 -23 Q-60 0 -111 9 Q-97 23 -57 17 Q-95 46 -131 47 Q-109 66 -70 57 Q-83 72 -109 82 Q-71 100 -27 88 L-29 119 Q-7 125 19 116 L18 89 Q59 104 99 87 L77 70 Q108 77 137 60 Q100 54 78 31 Q106 35 119 23 Q82 18 54 -8 Q93 -3 101 -23 Q61 -23 32 -51 Q58 -47 69 -60 Q32 -76 15 -112Z M-68 55 Q-32 53 -3 26 Q23 54 78 31 M-38 -23 Q-11 -32 4 -48 Q21 -22 54 -8"/>
   </defs>
   <rect width="640" height="424" fill="#fbf5e9"/>
-  <ellipse cx="320" cy="340" rx="220" ry="32" fill="#705139" opacity=".095"/>
-  <ellipse cx="320" cy="222" rx="222" ry="153" fill="#d9d0bf" stroke="#c9bba5" stroke-width="2"/>
-  <ellipse cx="320" cy="212" rx="222" ry="146" fill="#fffdf6" stroke="#ded4c3" stroke-width="2"/>
-  <ellipse cx="320" cy="211" rx="199" ry="127" fill="#f2eee6" stroke="#e9dfd0" stroke-width="2"/>
-  <g transform="translate(320 216) scale(1 .76)">
-    <use href="#shell" xlink:href="#shell" transform="translate(0 18)" fill="#8c4d24" stroke="#75401d" stroke-width="2"/>
-    <use href="#shell" xlink:href="#shell" transform="translate(0 9)" fill="#b87535" stroke="#a3602a" stroke-width="2"/>
-    <use href="#shell" xlink:href="#shell" fill="url(#crust)" stroke="#885221" stroke-width="2.3"/>
-    <circle r="155" fill="#9c582b" stroke="#f2bd72" stroke-width="3"/>
-    <circle r="151" fill="#b36e32"/>
-    <g clip-path="url(#fillClip)">
-    <use href="#slice" xlink:href="#slice" transform="rotate(0.00) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(18.95) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(37.89) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(56.84) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(75.79) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(94.74) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(113.68) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(132.63) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(151.58) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(170.53) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(189.47) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(208.42) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(227.37) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(246.32) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(265.26) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(284.21) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(303.16) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(322.11) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(341.05) translate(0 -116) rotate(-19) scale(1)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(13.00) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(40.69) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(68.38) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(96.08) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(123.77) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(151.46) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(179.15) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(206.85) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(234.54) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(262.23) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(289.92) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(317.62) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(345.31) translate(0 -65) rotate(-19) scale(0.78)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(24.00) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(75.43) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(126.86) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(178.29) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(229.71) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(281.14) translate(0 -20) rotate(-19) scale(0.53)"/>
-    <use href="#slice" xlink:href="#slice" transform="rotate(332.57) translate(0 -20) rotate(-19) scale(0.53)"/>
+  <ellipse cx="325" cy="344" rx="193" ry="35" fill="#734323" opacity=".1"/>
+  <g transform="translate(320 199) scale(1.07 .865)">
+          <use xlink:href="#rim" transform="translate(0 19)" fill="#97451c" stroke="#703218" stroke-width="4"/>
+          <use xlink:href="#rim" transform="translate(0 7)" fill="#bf6825" stroke="#984a1c" stroke-width="4"/>
+          <use xlink:href="#rim" transform="translate(0 0)" fill="url(#pastry)" stroke="#873d1b" stroke-width="3"/>
+    <circle r="177" fill="#8a3317" stroke="#ae581f" stroke-width="5"/>
+    <g>
+      <use xlink:href="#wedge" transform="rotate(-0.3) translate(5 -2) rotate(-12 0 -149) scale(0.92 1.00)" opacity="0.97" color="#ffcf78"/>
+      <use xlink:href="#wedge" transform="rotate(16.8) translate(1 -2) rotate(-8 0 -149) scale(1.19 0.99)" opacity="0.99" color="#ee8730"/>
+      <use xlink:href="#wedge" transform="rotate(31.2) translate(2 -3) rotate(-6 0 -149) scale(1.16 1.01)" opacity="0.92" color="#f9a944"/>
+      <use xlink:href="#wedge" transform="rotate(45.5) translate(-3 -1) rotate(0 0 -149) scale(0.94 1.01)" opacity="0.97" color="#df6c27"/>
+      <use xlink:href="#wedge" transform="rotate(59.2) translate(-2 7) rotate(5 0 -149) scale(1.17 1.01)" opacity="0.98" color="#faa444"/>
+      <use xlink:href="#wedge" transform="rotate(75.9) translate(4 -2) rotate(8 0 -149) scale(0.94 1.01)" opacity="0.97" color="#ffcf78"/>
+      <use xlink:href="#wedge" transform="rotate(91.7) translate(-4 -2) rotate(11 0 -149) scale(1.00 1.01)" opacity="0.80" color="#ee8730"/>
+      <use xlink:href="#wedge" transform="rotate(105.4) translate(-2 7) rotate(2 0 -149) scale(1.00 1.00)" opacity="0.86" color="#f9a944"/>
+      <use xlink:href="#wedge" transform="rotate(120.4) translate(-4 -1) rotate(-6 0 -149) scale(1.21 1.00)" opacity="0.84" color="#df6c27"/>
+      <use xlink:href="#wedge" transform="rotate(134.0) translate(-1 3) rotate(-11 0 -149) scale(1.17 1.01)" opacity="1.00" color="#faa444"/>
+      <use xlink:href="#wedge" transform="rotate(150.7) translate(4 4) rotate(-7 0 -149) scale(0.95 0.98)" opacity="0.82" color="#ffcf78"/>
+      <use xlink:href="#wedge" transform="rotate(163.6) translate(5 -2) rotate(1 0 -149) scale(0.95 1.02)" opacity="0.89" color="#ee8730"/>
+      <use xlink:href="#wedge" transform="rotate(180.5) translate(-1 -2) rotate(5 0 -149) scale(1.17 1.01)" opacity="0.93" color="#f9a944"/>
+      <use xlink:href="#wedge" transform="rotate(194.6) translate(-1 7) rotate(11 0 -149) scale(1.04 1.02)" opacity="0.93" color="#df6c27"/>
+      <use xlink:href="#wedge" transform="rotate(210.8) translate(0 -2) rotate(7 0 -149) scale(1.20 1.00)" opacity="0.92" color="#faa444"/>
+      <use xlink:href="#wedge" transform="rotate(225.3) translate(-5 0) rotate(0 0 -149) scale(0.88 1.02)" opacity="0.86" color="#ffcf78"/>
+      <use xlink:href="#wedge" transform="rotate(240.1) translate(-3 6) rotate(-3 0 -149) scale(0.93 1.01)" opacity="0.93" color="#ee8730"/>
+      <use xlink:href="#wedge" transform="rotate(256.3) translate(4 -1) rotate(-8 0 -149) scale(1.10 1.00)" opacity="1.00" color="#f9a944"/>
+      <use xlink:href="#wedge" transform="rotate(271.1) translate(-5 -2) rotate(-12 0 -149) scale(0.90 0.99)" opacity="0.93" color="#df6c27"/>
+      <use xlink:href="#wedge" transform="rotate(286.1) translate(4 6) rotate(-10 0 -149) scale(1.12 1.01)" opacity="0.81" color="#faa444"/>
+      <use xlink:href="#wedge" transform="rotate(301.4) translate(1 2) rotate(-4 0 -149) scale(1.05 0.99)" opacity="0.97" color="#ffcf78"/>
+      <use xlink:href="#wedge" transform="rotate(315.2) translate(0 5) rotate(0 0 -149) scale(1.04 1.00)" opacity="0.99" color="#ee8730"/>
+      <use xlink:href="#wedge" transform="rotate(330.9) translate(2 1) rotate(4 0 -149) scale(0.99 1.01)" opacity="0.82" color="#f9a944"/>
+      <use xlink:href="#wedge" transform="rotate(345.8) translate(-2 6) rotate(-5 0 -149) scale(1.08 1.00)" opacity="0.82" color="#df6c27"/>
     </g>
-    <path d="M-144,-76 A163,163 0 0 1 74,-146" fill="none" stroke="#f2c77e" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+    <g>
+      <use xlink:href="#snow" transform="rotate(0) translate(0 -173) rotate(136) scale(0.95)" />
+      <use xlink:href="#snow" transform="rotate(5) translate(0 -161) rotate(99) scale(0.96)" />
+      <use xlink:href="#snow" transform="rotate(9) translate(0 -167) rotate(31) scale(0.98)" />
+      <use xlink:href="#snow" transform="rotate(14) translate(0 -170) rotate(29) scale(1.23)" />
+      <use xlink:href="#snow" transform="rotate(18) translate(0 -169) rotate(25) scale(1.29)" />
+      <use xlink:href="#snow" transform="rotate(23) translate(0 -161) rotate(53) scale(1.13)" />
+      <use xlink:href="#snow" transform="rotate(27) translate(0 -162) rotate(33) scale(1.23)" />
+      <use xlink:href="#snow" transform="rotate(32) translate(0 -162) rotate(88) scale(0.97)" />
+      <use xlink:href="#snow" transform="rotate(36) translate(0 -169) rotate(44) scale(1.28)" />
+      <use xlink:href="#snow" transform="rotate(41) translate(0 -164) rotate(68) scale(1.25)" />
+      <use xlink:href="#snow" transform="rotate(46) translate(0 -167) rotate(34) scale(1.01)" />
+      <use xlink:href="#snow" transform="rotate(50) translate(0 -167) rotate(28) scale(0.86)" />
+      <use xlink:href="#snow" transform="rotate(55) translate(0 -174) rotate(147) scale(1.04)" />
+      <use xlink:href="#snow" transform="rotate(59) translate(0 -165) rotate(121) scale(0.98)" />
+      <use xlink:href="#snow" transform="rotate(64) translate(0 -169) rotate(97) scale(1.01)" />
+      <use xlink:href="#snow" transform="rotate(68) translate(0 -173) rotate(37) scale(1.11)" />
+      <use xlink:href="#snow" transform="rotate(73) translate(0 -165) rotate(90) scale(1.21)" />
+      <use xlink:href="#snow" transform="rotate(77) translate(0 -168) rotate(139) scale(0.71)" />
+      <use xlink:href="#snow" transform="rotate(82) translate(0 -163) rotate(63) scale(1.35)" />
+      <use xlink:href="#snow" transform="rotate(87) translate(0 -166) rotate(109) scale(1.04)" />
+      <use xlink:href="#snow" transform="rotate(91) translate(0 -170) rotate(65) scale(1.27)" />
+      <use xlink:href="#snow" transform="rotate(96) translate(0 -169) rotate(56) scale(1.21)" />
+      <use xlink:href="#snow" transform="rotate(100) translate(0 -163) rotate(92) scale(0.88)" />
+      <use xlink:href="#snow" transform="rotate(105) translate(0 -169) rotate(109) scale(0.95)" />
+      <use xlink:href="#snow" transform="rotate(109) translate(0 -168) rotate(158) scale(1.25)" />
+      <use xlink:href="#snow" transform="rotate(114) translate(0 -168) rotate(63) scale(0.70)" />
+      <use xlink:href="#snow" transform="rotate(118) translate(0 -161) rotate(45) scale(1.17)" />
+      <use xlink:href="#snow" transform="rotate(123) translate(0 -172) rotate(2) scale(0.82)" />
+      <use xlink:href="#snow" transform="rotate(128) translate(0 -163) rotate(74) scale(0.72)" />
+      <use xlink:href="#snow" transform="rotate(132) translate(0 -168) rotate(151) scale(0.79)" />
+      <use xlink:href="#snow" transform="rotate(137) translate(0 -174) rotate(27) scale(1.06)" />
+      <use xlink:href="#snow" transform="rotate(141) translate(0 -168) rotate(90) scale(1.33)" />
+      <use xlink:href="#snow" transform="rotate(146) translate(0 -170) rotate(68) scale(0.94)" />
+      <use xlink:href="#snow" transform="rotate(150) translate(0 -170) rotate(37) scale(0.90)" />
+      <use xlink:href="#snow" transform="rotate(155) translate(0 -166) rotate(52) scale(0.96)" />
+      <use xlink:href="#snow" transform="rotate(159) translate(0 -162) rotate(62) scale(0.91)" />
+      <use xlink:href="#snow" transform="rotate(164) translate(0 -163) rotate(48) scale(1.22)" />
+      <use xlink:href="#snow" transform="rotate(169) translate(0 -173) rotate(134) scale(1.11)" />
+      <use xlink:href="#snow" transform="rotate(173) translate(0 -171) rotate(34) scale(0.78)" />
+      <use xlink:href="#snow" transform="rotate(178) translate(0 -173) rotate(143) scale(1.26)" />
+      <use xlink:href="#snow" transform="rotate(182) translate(0 -162) rotate(129) scale(0.84)" />
+      <use xlink:href="#snow" transform="rotate(187) translate(0 -169) rotate(99) scale(0.93)" />
+      <use xlink:href="#snow" transform="rotate(191) translate(0 -168) rotate(57) scale(0.72)" />
+      <use xlink:href="#snow" transform="rotate(196) translate(0 -161) rotate(96) scale(1.14)" />
+      <use xlink:href="#snow" transform="rotate(201) translate(0 -163) rotate(116) scale(1.24)" />
+      <use xlink:href="#snow" transform="rotate(205) translate(0 -166) rotate(65) scale(0.80)" />
+      <use xlink:href="#snow" transform="rotate(210) translate(0 -165) rotate(104) scale(0.74)" />
+      <use xlink:href="#snow" transform="rotate(214) translate(0 -173) rotate(70) scale(1.17)" />
+      <use xlink:href="#snow" transform="rotate(219) translate(0 -173) rotate(132) scale(0.91)" />
+      <use xlink:href="#snow" transform="rotate(223) translate(0 -171) rotate(109) scale(1.26)" />
+      <use xlink:href="#snow" transform="rotate(228) translate(0 -171) rotate(100) scale(0.92)" />
+      <use xlink:href="#snow" transform="rotate(232) translate(0 -170) rotate(9) scale(0.84)" />
+      <use xlink:href="#snow" transform="rotate(237) translate(0 -163) rotate(17) scale(0.99)" />
+      <use xlink:href="#snow" transform="rotate(242) translate(0 -170) rotate(58) scale(1.16)" />
+      <use xlink:href="#snow" transform="rotate(246) translate(0 -170) rotate(56) scale(1.31)" />
+      <use xlink:href="#snow" transform="rotate(251) translate(0 -167) rotate(8) scale(0.74)" />
+      <use xlink:href="#snow" transform="rotate(255) translate(0 -162) rotate(27) scale(1.18)" />
+      <use xlink:href="#snow" transform="rotate(260) translate(0 -169) rotate(54) scale(1.04)" />
+      <use xlink:href="#snow" transform="rotate(264) translate(0 -165) rotate(137) scale(1.04)" />
+      <use xlink:href="#snow" transform="rotate(269) translate(0 -164) rotate(150) scale(1.23)" />
+      <use xlink:href="#snow" transform="rotate(273) translate(0 -164) rotate(134) scale(1.22)" />
+      <use xlink:href="#snow" transform="rotate(278) translate(0 -162) rotate(20) scale(1.03)" />
+      <use xlink:href="#snow" transform="rotate(283) translate(0 -165) rotate(152) scale(0.82)" />
+      <use xlink:href="#snow" transform="rotate(287) translate(0 -165) rotate(115) scale(1.06)" />
+      <use xlink:href="#snow" transform="rotate(292) translate(0 -161) rotate(32) scale(1.12)" />
+      <use xlink:href="#snow" transform="rotate(296) translate(0 -173) rotate(20) scale(0.91)" />
+      <use xlink:href="#snow" transform="rotate(301) translate(0 -167) rotate(129) scale(0.87)" />
+      <use xlink:href="#snow" transform="rotate(305) translate(0 -173) rotate(77) scale(1.02)" />
+      <use xlink:href="#snow" transform="rotate(310) translate(0 -164) rotate(158) scale(0.71)" />
+      <use xlink:href="#snow" transform="rotate(314) translate(0 -173) rotate(56) scale(0.93)" />
+      <use xlink:href="#snow" transform="rotate(319) translate(0 -162) rotate(9) scale(0.73)" />
+      <use xlink:href="#snow" transform="rotate(324) translate(0 -173) rotate(153) scale(1.32)" />
+      <use xlink:href="#snow" transform="rotate(328) translate(0 -172) rotate(63) scale(1.32)" />
+      <use xlink:href="#snow" transform="rotate(333) translate(0 -164) rotate(12) scale(0.71)" />
+      <use xlink:href="#snow" transform="rotate(337) translate(0 -164) rotate(128) scale(1.04)" />
+      <use xlink:href="#snow" transform="rotate(342) translate(0 -170) rotate(94) scale(1.11)" />
+      <use xlink:href="#snow" transform="rotate(346) translate(0 -168) rotate(145) scale(1.03)" />
+      <use xlink:href="#snow" transform="rotate(351) translate(0 -167) rotate(58) scale(1.21)" />
+      <use xlink:href="#snow" transform="rotate(355) translate(0 -167) rotate(37) scale(1.17)" />
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+            <use xlink:href="#tree" transform="translate(0 3)" stroke="#79381b" stroke-width="10" opacity=".67"/>
+            <use xlink:href="#tree" transform="translate(0 0)" stroke="#b5c465" stroke-width="8"/>
+            <use xlink:href="#tree" transform="translate(-.6 -1)" stroke="#e0eb98" stroke-width="4.5"/>
+    </g>
+    <path d="M15 -152 L25 -133 L46 -130 L30 -114 L32 -92 L13 -102 L-7 -94 L-3 -115 L-18 -132 L4 -134Z" fill="#f42a43" stroke="#bb252a" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-10 -129 L7 -130 L14 -144" fill="none" stroke="#ff9a92" stroke-width="3" stroke-linecap="round"/>
+      <use xlink:href="#berry" transform="translate(-43 -64) scale(0.76)" />
+      <use xlink:href="#berry" transform="translate(8 -66) scale(0.81)" />
+      <use xlink:href="#berry" transform="translate(68 -59) scale(0.82)" />
+      <use xlink:href="#berry" transform="translate(-76 -32) scale(0.84)" />
+      <use xlink:href="#berry" transform="translate(32 -28) scale(0.97)" />
+      <use xlink:href="#berry" transform="translate(101 -23) scale(0.97)" />
+      <use xlink:href="#berry" transform="translate(-110 9) scale(1.04)" />
+      <use xlink:href="#berry" transform="translate(-39 0) scale(1.07)" />
+      <use xlink:href="#berry" transform="translate(2 26) scale(0.98)" />
+      <use xlink:href="#berry" transform="translate(116 24) scale(0.93)" />
+      <use xlink:href="#berry" transform="translate(-131 48) scale(0.95)" />
+      <use xlink:href="#berry" transform="translate(-72 56) scale(1.00)" />
+      <use xlink:href="#berry" transform="translate(56 41) scale(0.90)" />
+      <use xlink:href="#berry" transform="translate(135 61) scale(0.81)" />
+      <use xlink:href="#berry" transform="translate(-102 83) scale(0.86)" />
+      <use xlink:href="#berry" transform="translate(-17 91) scale(1.03)" />
+      <use xlink:href="#berry" transform="translate(39 92) scale(0.88)" />
+      <use xlink:href="#berry" transform="translate(91 87) scale(0.72)" />
+      <use xlink:href="#snow" transform="rotate(125) translate(0 -152) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(63) translate(0 -156) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(248) translate(0 -143) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(183) translate(0 -67) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(99) translate(0 -98) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(191) translate(0 -146) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(329) translate(0 -146) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(55) translate(0 -105) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(154) translate(0 -109) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(245) translate(0 -89) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(78) translate(0 -99) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(105) translate(0 -113) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(228) translate(0 -107) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(102) translate(0 -70) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(249) translate(0 -75) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(7) translate(0 -74) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(272) translate(0 -137) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(337) translate(0 -77) scale(.43)" />
+      <use xlink:href="#snow" transform="rotate(122) translate(0 -104) scale(.43)" />
   </g>
 </svg>
