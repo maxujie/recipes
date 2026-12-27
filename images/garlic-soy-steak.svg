@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" stroke-linecap="round" stroke-linejoin="round">
+<title>蒜香酱油煎牛排</title>
+<desc>酱油黄油汁裹着整块焦褐色牛排，表面铺着金黄蒜片。</desc>
+<!-- 2026-12-27 JST
+14:10:32 recipes/20261227-蒜香酱油煎牛排.md 建档版，突出整块煎肉和蒜片，省去配菜。
+14:10:56 参考 hungry_hearts_diner.png 中部汉堡排的椭圆盘与深色边线。照片对照如下
+https://www.hotpepper.jp/strJ001259076/takeout/ 焦壳光泽
+https://tabelog.com/tokyo/A1323/A132302/13283492/dtlmenu/ 金黄蒜片的形状
+https://oceans-nadia.com/user/22183/recipe/409494 蒜片与深色肉面对比
+14:12:43 初稿以暖白瓷盘衬托带琥珀色酱汁的牛排，用浅色高光表现油润感。
+14:13:28 用 librsvg 独立渲染 320 和 150 px 宽预览，检查 XML、use 引用与食谱相对路径。对照三张照片及项目图标，主料和调味可辨，未加入额外配菜，保留初稿。150 px 为手机尺寸模拟，未实测网页。
+-->
+<defs>
+ <g id="chip" stroke="#813c16" stroke-width="3">
+  <path fill="#ffce56" d="M-24 3Q-21-15 8-14Q30-10 20 6Q7 22-18 13Z"/>
+  <path fill="#ffeb99" stroke="none" d="M-20 2Q-13-13 9-11Q23-10 14 2Q1 12-17 8Z"/>
+  <path d="M-5 0L3-3L6 1L0 4Z" fill="#cf742a" stroke="none"/>
+ </g>
+ <g id="steak" stroke="#4e2519" stroke-width="5">
+  <path fill="#73311d" d="M119 221Q115 270 164 284Q211 308 304 286L423 267Q516 257 518 209L515 167Z"/>
+  <path fill="#b65121" d="M119 222Q109 187 176 157Q203 138 263 139C343 140 370 93 456 119Q515 129 517 176Q520 219 455 237C389 259 358 240 293 261Q146 300 119 222Z"/>
+  <path fill="#dc792c" stroke="none" d="M128 219Q118 180 206 151L270 146Q305 148 356 128Q446 96 493 144Q421 120 365 148L276 169Q168 182 128 219Z"/>
+  <path fill="#873519" stroke="none" d="M142 222L201 206L267 222L327 188L394 195L452 164L499 176L479 209L427 227L352 229L264 257L195 257Z"/>
+  <path stroke="#ffb447" fill="none" stroke-width="6" d="M152 192l25-16m46-17 33-5m41 5 30-8m112-23 25 10m-12 80 23-11M167 244l21 7m115-9 29-9"/>
+  <path stroke="#b65a2e" stroke-width="7" d="M156 264l20 12m20 3 27 5m37-3 28-6m107-17 30-5m34-9 16-6"/>
+ </g>
+</defs>
+<rect width="640" height="424" fill="#fff5df"/>
+<ellipse cx="328" cy="253" rx="267" ry="130" fill="#e8cfac"/>
+<g stroke="#50362a" stroke-width="5">
+ <ellipse cx="320" cy="232" rx="267" ry="134" fill="#c3bcb0"/>
+ <ellipse cx="320" cy="219" rx="269" ry="132" fill="#fffcf1"/>
+ <ellipse cx="320" cy="219" rx="226" ry="106" fill="#e3dcd0" stroke="#b9a68c" stroke-width="3"/>
+</g>
+<ellipse cx="320" cy="228" rx="216" ry="95" fill="#faf0d9"/>
+<ellipse cx="320" cy="241" rx="208" ry="79" fill="#a4461e"/><use href="#steak"/>  <use href="#chip" transform="translate(194 190) rotate(-30) scale(1)"/>
+  <use href="#chip" transform="translate(244 177) rotate(8) scale(0.84)"/>
+  <use href="#chip" transform="translate(287 213) rotate(40) scale(1)"/>
+  <use href="#chip" transform="translate(346 175) rotate(-16) scale(1)"/>
+  <use href="#chip" transform="translate(402 159) rotate(14) scale(0.85)"/>
+  <use href="#chip" transform="translate(420 208) rotate(-24) scale(1)"/>
+  <use href="#chip" transform="translate(371 231) rotate(35) scale(0.8)"/>
+  <use href="#chip" transform="translate(219 233) rotate(24) scale(0.75)"/>
+  <use href="#chip" transform="translate(469 179) rotate(22) scale(0.7)"/>
+</svg>

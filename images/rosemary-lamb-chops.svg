@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" stroke-linecap="round" stroke-linejoin="round">
+<title>迷迭香烤羊排</title>
+<desc>三片肋排露出弧形长骨，烤焦的边缘上散着蒜粒和迷迭香碎。</desc>
+<!-- 2026-12-27 JST
+14:10:32 recipes/20261227-迷迭香烤羊排.md 建档版，突出带骨轮廓和香草，省去配菜。
+14:10:56 参考 hungry_hearts_diner.png 中部汉堡排的椭圆盘与深色边线。照片对照如下
+https://eat.de/rezept/lammkotelett-braten-mit-rosmarin/ 骨边焦色
+https://betterthanabistro.com/blogs/recipes/rosemary-and-garlic-lollipop-lamb-chops 长骨与圆肉眼
+https://tabelog.com/tokyo/A1301/A130103/13099388/dtlmenu/ 叠放角度
+14:12:43 初稿以暖白瓷盘衬托错落的三片带骨肉，复用肋排造型。
+14:13:28 用 librsvg 独立渲染 320 和 150 px 宽预览，检查 XML、use 引用与食谱相对路径。对照三张照片及项目图标，主料和调味可辨，未加入额外配菜，保留初稿。150 px 为手机尺寸模拟，未实测网页。
+-->
+<defs>
+ <g id="rib" stroke="#51291a" stroke-width="5">
+  <path fill="#f8d299" d="M-22-20Q-11-95 19-173Q16-191 32-190Q49-190 44-174Q15-124 14-21Z"/>
+  <path d="M-6-70Q5-130 27-172" stroke="#fff0cb" fill="none" stroke-width="7"/>
+  <path fill="#854020" d="M-78 13Q-77 70-13 73Q84 77 81 10L58-13Z"/>
+  <path fill="#cd6827" d="M-77 20Q-87-9-51-39Q-25-62-15-111L13-102Q9-56 44-43Q92-23 79 18Q70 57 8 56Q-55 59-77 20Z"/>
+  <path fill="#9a401f" stroke="#713016" stroke-width="3" d="M-62 6Q-56-29-14-35Q38-46 63-11Q81 36 16 43Q-53 52-62 6Z"/>
+  <path fill="none" stroke="#ffa942" stroke-width="8" d="M-68 1Q-67-14-43-34L-24-57M39-34L58-21M-43 41L-23 47"/>
+  <path stroke="#522116" stroke-width="7" d="M-38-6l17-9M-15 12l26-15M17 21l23-14"/>
+  <path stroke="#48511b" stroke-width="5" d="M-47 12l15 8M-10-51l10 13M14-23l19 2M-5 29l14-5M44-6l10-5"/>
+  <path stroke="#99a432" stroke-width="4" d="M-39 9l17 6M-8-43l-2 15M17-17l13-3M32 31l13-9"/>
+  <path stroke="#ffd467" stroke-width="8" d="M-20 2l4 2M8-22l4 1M43 15l4 2M-37-24l4 2"/>
+ </g>
+</defs>
+<rect width="640" height="424" fill="#fff5df"/>
+<ellipse cx="328" cy="253" rx="267" ry="130" fill="#e8cfac"/>
+<g stroke="#50362a" stroke-width="5">
+ <ellipse cx="320" cy="232" rx="267" ry="134" fill="#c3bcb0"/>
+ <ellipse cx="320" cy="219" rx="269" ry="132" fill="#fffcf1"/>
+ <ellipse cx="320" cy="219" rx="226" ry="106" fill="#e3dcd0" stroke="#b9a68c" stroke-width="3"/>
+</g>
+<ellipse cx="320" cy="228" rx="216" ry="95" fill="#faf0d9"/>
+  <use href="#rib" transform="translate(206 230) rotate(-26) scale(0.94)"/>
+  <use href="#rib" transform="translate(316 248) rotate(1) scale(1)"/>
+  <use href="#rib" transform="translate(430 228) rotate(24) scale(0.98)"/>
+</svg>
