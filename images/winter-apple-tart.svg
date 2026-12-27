@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+  <title id="title">冬日苹果派</title>
+  <desc id="desc">金棕色饼干派皮内，肉桂焦糖苹果薄片环形叠放。基础版本，不含可选圣诞装饰。</desc>
+  <!--
+  2026-12-27 12:26 JST 输入：recipes/20261227-冬日苹果派.md 初版、用户实拍。
+  目标：5号熟饼干派皮、环形叠放的焦糖色苹果薄片；按默认基础版本省略可选装饰。
+  调查：查看三张照片：
+  https://mapatisserie.fr/recette/tartes/recette-tarte-pommes/ （浅斜视角、薄片叠放与波纹饼干皮）
+  https://www.berliner-kurier.de/rezepte/franzoesischer-apfelkuchen-das-geniale-rezept-fuer-ihre-kaffeetafel-leicht-gemacht-schmeckt-koestlich-sieht-super-aus-li.312063 （同心旋纹、深色烤边）
+  https://www.meilleurduchef.com/it/ricetta/torta-di-mele.html （苹果弧形边缘与层次）
+  游戏参考：项目 hungry_hearts_diner.png 中的橙片盘及盘装料理，只参考暖色块、清楚的轮廓与浅俯视；本图为原创食品图形。
+  初稿：以波纹圆形饼干底、浅色盘、三圈复用苹果片构成，不复刻游戏图标。
+  2026-12-27 12:27 JST 验证：Inkscape 独立导出 320px 宽 PNG，人工检查饼干皮、苹果片和浅色盘轮廓清楚，同心叠片与实拍及三张参考照片相符。与项目素材比较采用相近暖色轮廓和层次，但保持原创形体。未在真实站点手机页面测试。
+  -->
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2=".25" y2="1">
+      <stop stop-color="#d99a46"/><stop offset=".65" stop-color="#b9732d"/><stop offset="1" stop-color="#8b491d"/>
+    </linearGradient>
+    <linearGradient id="apple" x1="0" y1="0" x2=".16" y2="1">
+      <stop stop-color="#ffe1a0"/><stop offset=".52" stop-color="#eab35d"/><stop offset="1" stop-color="#ca7a32"/>
+    </linearGradient>
+    <g id="slice">
+      <path d="M-52 12 Q-62 3 -51 -10 Q-12 -45 44 -18 Q62 -8 55 7 Q38 27 -15 25 Q-40 23 -52 12Z" fill="#92501f" stroke="#86471d" stroke-width="1.3"/>
+      <path d="M-50 7 Q-57 -1 -45 -11 Q-9 -40 41 -17 Q58 -8 51 4 Q33 22 -15 20 Q-39 19 -50 7Z" fill="url(#apple)" stroke="#c38339" stroke-width="1.3"/>
+      <path d="M-39 -9 Q-11 -30 29 -18" fill="none" stroke="#fff0bf" opacity=".67" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-34 12 Q-8 22 26 14" fill="none" stroke="#b56a32" opacity=".55" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="-10" cy="4" r="1.25" fill="#a7682f" opacity=".65"/><circle cx="19" cy="-4" r="1" fill="#9c5a27" opacity=".6"/>
+    </g>
+    <polygon id="shell" points="171.8,0.0 171.0,4.5 168.9,8.9 166.3,13.1 164.0,17.2 162.8,21.4 162.9,25.8 164.0,30.4 165.5,35.2 166.3,39.9 165.9,44.5 164.0,48.6 160.9,52.3 157.3,55.7 154.0,59.1 151.7,62.8 150.7,67.1 150.6,71.8 150.7,76.8 150.3,81.6 148.8,85.9 145.9,89.4 141.9,92.1 137.5,94.5 133.4,96.9 130.3,100.0 128.2,103.8 126.9,108.3 125.7,113.2 124.1,117.8 121.5,121.5 117.8,124.1 113.2,125.7 108.3,126.9 103.8,128.2 100.0,130.3 96.9,133.4 94.5,137.5 92.1,141.9 89.4,145.9 85.9,148.8 81.6,150.3 76.8,150.7 71.8,150.6 67.1,150.7 62.8,151.7 59.1,154.0 55.7,157.3 52.3,160.9 48.6,164.0 44.5,165.9 39.9,166.3 35.2,165.5 30.4,164.0 25.8,162.9 21.4,162.8 17.2,164.0 13.1,166.3 8.9,168.9 4.5,171.0 0.0,171.8 -4.5,171.0 -8.9,168.9 -13.1,166.3 -17.2,164.0 -21.4,162.8 -25.8,162.9 -30.4,164.0 -35.2,165.5 -39.9,166.3 -44.5,165.9 -48.6,164.0 -52.3,160.9 -55.7,157.3 -59.1,154.0 -62.8,151.7 -67.1,150.7 -71.8,150.6 -76.8,150.7 -81.6,150.3 -85.9,148.8 -89.4,145.9 -92.1,141.9 -94.5,137.5 -96.9,133.4 -100.0,130.3 -103.8,128.2 -108.3,126.9 -113.2,125.7 -117.8,124.1 -121.5,121.5 -124.1,117.8 -125.7,113.2 -126.9,108.3 -128.2,103.8 -130.3,100.0 -133.4,96.9 -137.5,94.5 -141.9,92.1 -145.9,89.4 -148.8,85.9 -150.3,81.6 -150.7,76.8 -150.6,71.8 -150.7,67.1 -151.7,62.8 -154.0,59.1 -157.3,55.7 -160.9,52.3 -164.0,48.6 -165.9,44.5 -166.3,39.9 -165.5,35.2 -164.0,30.4 -162.9,25.8 -162.8,21.4 -164.0,17.2 -166.3,13.1 -168.9,8.9 -171.0,4.5 -171.8,0.0 -171.0,-4.5 -168.9,-8.9 -166.3,-13.1 -164.0,-17.2 -162.8,-21.4 -162.9,-25.8 -164.0,-30.4 -165.5,-35.2 -166.3,-39.9 -165.9,-44.5 -164.0,-48.6 -160.9,-52.3 -157.3,-55.7 -154.0,-59.1 -151.7,-62.8 -150.7,-67.1 -150.6,-71.8 -150.7,-76.8 -150.3,-81.6 -148.8,-85.9 -145.9,-89.4 -141.9,-92.1 -137.5,-94.5 -133.4,-96.9 -130.3,-100.0 -128.2,-103.8 -126.9,-108.3 -125.7,-113.2 -124.1,-117.8 -121.5,-121.5 -117.8,-124.1 -113.2,-125.7 -108.3,-126.9 -103.8,-128.2 -100.0,-130.3 -96.9,-133.4 -94.5,-137.5 -92.1,-141.9 -89.4,-145.9 -85.9,-148.8 -81.6,-150.3 -76.8,-150.7 -71.8,-150.6 -67.1,-150.7 -62.8,-151.7 -59.1,-154.0 -55.7,-157.3 -52.3,-160.9 -48.6,-164.0 -44.5,-165.9 -39.9,-166.3 -35.2,-165.5 -30.4,-164.0 -25.8,-162.9 -21.4,-162.8 -17.2,-164.0 -13.1,-166.3 -8.9,-168.9 -4.5,-171.0 -0.0,-171.8 4.5,-171.0 8.9,-168.9 13.1,-166.3 17.2,-164.0 21.4,-162.8 25.8,-162.9 30.4,-164.0 35.2,-165.5 39.9,-166.3 44.5,-165.9 48.6,-164.0 52.3,-160.9 55.7,-157.3 59.1,-154.0 62.8,-151.7 67.1,-150.7 71.8,-150.6 76.8,-150.7 81.6,-150.3 85.9,-148.8 89.4,-145.9 92.1,-141.9 94.5,-137.5 96.9,-133.4 100.0,-130.3 103.8,-128.2 108.3,-126.9 113.2,-125.7 117.8,-124.1 121.5,-121.5 124.1,-117.8 125.7,-113.2 126.9,-108.3 128.2,-103.8 130.3,-100.0 133.4,-96.9 137.5,-94.5 141.9,-92.1 145.9,-89.4 148.8,-85.9 150.3,-81.6 150.7,-76.8 150.6,-71.8 150.7,-67.1 151.7,-62.8 154.0,-59.1 157.3,-55.7 160.9,-52.3 164.0,-48.6 165.9,-44.5 166.3,-39.9 165.5,-35.2 164.0,-30.4 162.9,-25.8 162.8,-21.4 164.0,-17.2 166.3,-13.1 168.9,-8.9 171.0,-4.5"/>
+    <clipPath id="fillClip"><circle r="151"/></clipPath>
+  </defs>
+  <rect width="640" height="424" fill="#fbf5e9"/>
+  <ellipse cx="320" cy="340" rx="220" ry="32" fill="#705139" opacity=".095"/>
+  <ellipse cx="320" cy="222" rx="222" ry="153" fill="#d9d0bf" stroke="#c9bba5" stroke-width="2"/>
+  <ellipse cx="320" cy="212" rx="222" ry="146" fill="#fffdf6" stroke="#ded4c3" stroke-width="2"/>
+  <ellipse cx="320" cy="211" rx="199" ry="127" fill="#f2eee6" stroke="#e9dfd0" stroke-width="2"/>
+  <g transform="translate(320 216) scale(1 .76)">
+    <use href="#shell" xlink:href="#shell" transform="translate(0 18)" fill="#8c4d24" stroke="#75401d" stroke-width="2"/>
+    <use href="#shell" xlink:href="#shell" transform="translate(0 9)" fill="#b87535" stroke="#a3602a" stroke-width="2"/>
+    <use href="#shell" xlink:href="#shell" fill="url(#crust)" stroke="#885221" stroke-width="2.3"/>
+    <circle r="155" fill="#9c582b" stroke="#f2bd72" stroke-width="3"/>
+    <circle r="151" fill="#b36e32"/>
+    <g clip-path="url(#fillClip)">
+    <use href="#slice" xlink:href="#slice" transform="rotate(0.00) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(18.95) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(37.89) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(56.84) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(75.79) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(94.74) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(113.68) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(132.63) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(151.58) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(170.53) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(189.47) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(208.42) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(227.37) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(246.32) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(265.26) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(284.21) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(303.16) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(322.11) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(341.05) translate(0 -116) rotate(-19) scale(1)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(13.00) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(40.69) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(68.38) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(96.08) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(123.77) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(151.46) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(179.15) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(206.85) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(234.54) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(262.23) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(289.92) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(317.62) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(345.31) translate(0 -65) rotate(-19) scale(0.78)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(24.00) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(75.43) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(126.86) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(178.29) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(229.71) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(281.14) translate(0 -20) rotate(-19) scale(0.53)"/>
+    <use href="#slice" xlink:href="#slice" transform="rotate(332.57) translate(0 -20) rotate(-19) scale(0.53)"/>
+    </g>
+    <path d="M-144,-76 A163,163 0 0 1 74,-146" fill="none" stroke="#f2c77e" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  </g>
+</svg>
