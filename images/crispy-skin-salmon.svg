@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424" role="img" aria-labelledby="title desc">
+  <title id="title">单面脆皮煎三文鱼</title>
+  <desc id="desc">白瓷餐盘上，一块橙粉色三文鱼鱼皮朝上，深金褐色酥皮下方是乳白色白兰地酱汁。</desc>
+  <!--
+  2026-12-30 19:04 JST 输入与构思：recipes/20261230-单面脆皮煎三文鱼.md 初版。
+  以默认白兰地白酱、一人份带皮三文鱼为主体，不添加未确认的配菜。
+  调查：实际查看三张照片：
+  https://oven.anovaculinary.com/recipe/fL6mUyeCwmH9ILjVaV8N —— 鱼皮朝上，白汁在下、厚鱼肉可见。
+  https://www.aol.com/why-salmon-always-sticks-pan-120000601.html —— 长条形鱼皮焦褐纹理。
+  https://www.dynacjapan.com/brands/suikyoutei/shops/ginza/ —— 斜视角鱼块、盘内酱汁。
+  对照项目素材 hungry_hearts_diner.png：观察总体小尺寸色块、器皿立体感与柔和明暗；使用独立构图，不复制任何游戏图标。
+  初稿：去掉参考照片的香草与配菜，采用圆瓷盘、独立白汁与完整鱼皮；鱼皮使用不规则小鳞纹而非均匀网格。
+  验证：XML 解析通过；使用 sharp 渲染 320×212，并复查 160×106 缩略图，确认酥皮、橙粉鱼肉和白汁辨识清楚。与三张照片对照，未加入装饰。未进行线上页面渲染验证。
+  -->
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffefa"/><stop offset="1" stop-color="#d9d9cc"/>
+    </linearGradient>
+    <linearGradient id="flesh" x1="0" y1="0" x2=".1" y2="1">
+      <stop stop-color="#f5ab6c"/><stop offset=".52" stop-color="#f4a079"/><stop offset="1" stop-color="#cc704d"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#a78955"/><stop offset=".45" stop-color="#665440"/><stop offset=".8" stop-color="#4e4234"/><stop offset="1" stop-color="#8f6338"/>
+    </linearGradient>
+    <linearGradient id="sauce" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff6dc"/><stop offset="1" stop-color="#e7d8b6"/>
+    </linearGradient>
+    <pattern id="scales" width="30" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-17)">
+      <path d="M-3 4 Q6 15 15 4 M12 14 Q21 25 30 14" fill="none" stroke="#d3bb86" stroke-width="2" opacity=".55"/>
+      <path d="M-3 7 Q6 18 15 7 M12 17 Q21 28 30 17" fill="none" stroke="#382d26" stroke-width="1.5" opacity=".7"/>
+      <path d="M3 6l4 2 M21 16l5 1" stroke="#f0d9a3" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
+    </pattern>
+    <clipPath id="fish-top"><path d="M167 159 Q185 143 221 130 L366 91 Q387 86 402 99 L495 158 Q508 167 494 184 L349 248 Q329 255 312 246 L177 188 Q157 179 167 159Z"/></clipPath>
+  </defs>
+  <rect width="640" height="424" rx="18" fill="#f7efe0"/>
+  <ellipse cx="321" cy="341" rx="246" ry="39" fill="#b7a58d" opacity=".19"/>
+  <ellipse cx="320" cy="228" rx="264" ry="147" fill="#b5b4a7"/>
+  <ellipse cx="320" cy="220" rx="264" ry="143" fill="url(#plate)" stroke="#b7b6a6" stroke-width="2"/>
+  <ellipse cx="320" cy="218" rx="235" ry="119" fill="#f9f8ee" stroke="#dddcd0" stroke-width="2"/>
+  <ellipse cx="320" cy="219" rx="218" ry="107" fill="#eeece2"/>
+  <path d="M147 244 C129 213 163 180 223 165 C291 144 397 150 459 185 C500 207 515 240 483 264 C445 294 346 310 267 301 C202 294 164 275 147 244Z" fill="#c7b48d" opacity=".38" transform="translate(0 5)"/>
+  <path d="M147 244 C129 213 163 180 223 165 C291 144 397 150 459 185 C500 207 515 240 483 264 C445 294 346 310 267 301 C202 294 164 275 147 244Z" fill="url(#sauce)" stroke="#deceae" stroke-width="2"/>
+  <path d="M157 242 Q162 270 213 282 M379 291 Q443 280 465 263" fill="none" stroke="#fff8e7" stroke-linecap="round" stroke-width="4"/>
+  <path d="M163 187 L314 254 Q333 262 350 253 L496 188 L495 220 Q491 234 474 242 L353 296 Q332 305 311 292 L181 241 Q164 233 162 215Z" fill="#ab6c45" opacity=".25" transform="translate(4 8)"/>
+  <path d="M164 173 L312 243 Q332 253 351 245 L498 173 L494 218 Q491 231 473 239 L350 287 Q333 295 314 284 L184 231 Q167 223 164 211Z" fill="url(#flesh)" stroke="#a9593c" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#ffd0a1" stroke-width="4" opacity=".9" stroke-linecap="round">
+    <path d="M179 200 Q192 213 207 218 L273 244 Q295 254 315 272"/>
+    <path d="M205 204 Q215 218 233 225 L291 249"/>
+    <path d="M356 267 Q365 253 392 247 L473 212"/>
+    <path d="M383 267 Q392 254 411 248 L490 215"/>
+  </g>
+  <path d="M167 159 Q185 143 221 130 L366 91 Q387 86 402 99 L495 158 Q508 167 494 184 L349 248 Q329 255 312 246 L177 188 Q157 179 167 159Z" fill="url(#skin)" stroke="#58412d" stroke-width="3.5" stroke-linejoin="round"/>
+  <g clip-path="url(#fish-top)">
+    <path d="M148 84H522V265H148Z" fill="url(#scales)"/>
+    <path d="M169 166 Q205 142 253 131 L366 99 Q382 94 396 102" fill="none" stroke="#c8a66c" stroke-width="5" opacity=".75"/>
+    <path d="M179 182 Q246 205 314 236 Q331 244 350 237 L493 175" fill="none" stroke="#d59b4c" stroke-width="4" opacity=".75"/>
+    <path d="M366 102 L472 163" stroke="#ede0a5" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+  </g>
+  <path d="M175 189 L312 247 Q330 256 349 248 L492 184" fill="none" stroke="#9c5d31" stroke-width="4" stroke-linecap="round"/>
+  <path d="M166 192 Q160 219 181 230 M494 189 L491 213" fill="none" stroke="#cc8050" stroke-width="3" stroke-linecap="round"/>
+</svg>
