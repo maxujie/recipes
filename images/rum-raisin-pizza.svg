@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 424">
+<!-- 2027-01-02 JST
+20:17 构思：recipes/20270102-朗姆酒渍葡萄干坚果披萨.md 初版，斜俯视整张披萨，强调奶酪、葡萄干和碎坚果。
+20:17 调查：项目 hungry_hearts_diner.png 左列中下部焗烤料理，参考深轮廓、浅色盘和亮部。
+https://www.walkerplus.com/article/167410/image978669.html 鼓起的饼边与深色果干
+https://wolt.com/de/deu/munich/restaurant/pizzeria-mixto 配料疏密和留边
+https://www.kewpie.com.my/recipe/thousand-island-fruity-pizza 奶酪焦斑与坚果的色差
+20:18 初稿：按上述照片取舍，只画实做的三种配料，浅盘衬托金黄饼边。
+20:18 验证：librsvg 独立渲染，320 和 165 px 下深色果干与浅色碎坚果均可区分，饼边与参考照片一致，沿用项目图标的色块与描边。已核对食谱相对路径，未实测线上页面。
+-->
+<title>朗姆酒渍葡萄干坚果披萨</title>
+<desc>金黄的饼边围着融化的马苏里拉、深紫褐色的葡萄干和浅棕色坚果碎。</desc>
+<defs>
+ <g id="fruit">
+  <path fill="#512636" stroke="#351b19" stroke-width="3" d="M-15 0Q-13-13 1-10Q17-11 14 2Q12 12-2 10Q-16 10-15 0Z"/>
+  <path fill="#9e5360" d="M-11 2Q-11-9 6-6L-3-2L1 2L-6 0Z"/>
+ </g>
+ <g id="nut" stroke="#78381b" stroke-width="2.8" stroke-linejoin="round">
+  <path fill="#cd7531" d="M-14 0L-8-9L0-7L4-12L14-4L9 6L0 5L-6 10Z"/>
+  <path fill="#ffe29a" d="M-14 0L-8-9L0-7L4-12L14-4L5 0L-1-3L-6 5Z"/>
+  <path fill="#ffdb83" d="M14 8L22 5L21 14L14 15Z"/>
+ </g>
+ <g id="toast"><ellipse rx="16" ry="8" fill="#e79436"/><ellipse cx="3" cy="-2" rx="9" ry="4" fill="#b85b23"/></g>
+</defs>
+<rect width="640" height="424" fill="#fff6e6"/>
+<ellipse cx="329" cy="248" rx="274" ry="147" fill="#e8d4b6"/>
+<g stroke="#48291a" stroke-width="5">
+ <ellipse cx="320" cy="230" rx="279" ry="151" fill="#c3b7ac"/>
+ <ellipse cx="320" cy="218" rx="281" ry="150" fill="#fffefa"/>
+ <path fill="#b85b23" d="M70 195C77 26 548 9 569 191L566 232C540 388 104 389 73 239Z"/>
+ <path fill="#eca04a" d="M70 193Q70 151 109 122Q135 91 199 80Q250 55 317 63Q376 53 434 77Q509 90 534 125Q583 161 565 215Q557 258 496 281Q424 330 331 318Q227 328 164 294Q66 265 70 193Z"/>
+</g>
+<path fill="none" stroke="#ffd886" stroke-width="13" stroke-linecap="round" d="M89 179Q99 139 156 116M194 101Q237 79 288 81M344 79Q405 79 445 100M496 120Q542 142 548 182M103 231Q132 267 175 274M232 295Q314 317 374 298M465 278L504 254"/>
+<path fill="#ffdf80" stroke="#a85420" stroke-width="4" d="M112 194Q108 147 178 125Q229 94 314 102Q387 91 455 124Q525 144 526 196Q515 244 448 261Q387 287 309 278Q246 290 184 259Q107 241 112 194Z"/>
+<path fill="#fff4be" d="M125 189Q147 134 231 132Q266 100 345 115Q412 106 452 142Q510 151 504 200L467 193Q468 238 401 244Q383 272 313 255Q271 279 227 248Q145 246 147 204Z"/>
+  <use href="#toast" transform="translate(123 134) rotate(-75) scale(0.8)"/>
+  <use href="#toast" transform="translate(201 92) rotate(8) scale(0.9)"/>
+  <use href="#toast" transform="translate(282 72) rotate(-69) scale(1)"/>
+  <use href="#toast" transform="translate(396 78) rotate(14) scale(1.1)"/>
+  <use href="#toast" transform="translate(523 139) rotate(-63) scale(0.8)"/>
+  <use href="#toast" transform="translate(549 212) rotate(20) scale(0.9)"/>
+  <use href="#toast" transform="translate(483 275) rotate(-57) scale(1)"/>
+  <use href="#toast" transform="translate(390 298) rotate(26) scale(1.1)"/>
+  <use href="#toast" transform="translate(273 304) rotate(-51) scale(0.8)"/>
+  <use href="#toast" transform="translate(153 270) rotate(32) scale(0.9)"/>
+  <use href="#toast" transform="translate(89 197) rotate(-45) scale(1)"/>
+  <use href="#toast" transform="translate(200 167) rotate(38) scale(1.1)"/>
+  <use href="#toast" transform="translate(360 141) rotate(-39) scale(0.8)"/>
+  <use href="#toast" transform="translate(298 231) rotate(44) scale(0.9)"/>
+  <use href="#toast" transform="translate(448 182) rotate(-33) scale(1)"/>
+  <use href="#toast" transform="translate(236 239) rotate(50) scale(1.1)"/>
+  <use href="#toast" transform="translate(402 221) rotate(-27) scale(0.8)"/>
+  <use href="#toast" transform="translate(301 121) rotate(56) scale(0.9)"/>
+  <use href="#toast" transform="translate(165 214) rotate(-21) scale(1)"/>
+  <use href="#fruit" transform="translate(155 178) rotate(-75) scale(0.8)"/>
+  <use href="#fruit" transform="translate(198 147) rotate(8) scale(0.9)"/>
+  <use href="#fruit" transform="translate(247 132) rotate(-69) scale(1)"/>
+  <use href="#fruit" transform="translate(313 149) rotate(14) scale(1.1)"/>
+  <use href="#fruit" transform="translate(362 119) rotate(-63) scale(0.8)"/>
+  <use href="#fruit" transform="translate(418 140) rotate(20) scale(0.9)"/>
+  <use href="#fruit" transform="translate(484 166) rotate(-57) scale(1)"/>
+  <use href="#fruit" transform="translate(471 218) rotate(26) scale(1.1)"/>
+  <use href="#fruit" transform="translate(423 235) rotate(-51) scale(0.8)"/>
+  <use href="#fruit" transform="translate(354 253) rotate(32) scale(0.9)"/>
+  <use href="#fruit" transform="translate(264 256) rotate(-45) scale(1)"/>
+  <use href="#fruit" transform="translate(211 222) rotate(38) scale(1.1)"/>
+  <use href="#fruit" transform="translate(181 201) rotate(-39) scale(0.8)"/>
+  <use href="#fruit" transform="translate(249 182) rotate(44) scale(0.9)"/>
+  <use href="#fruit" transform="translate(337 197) rotate(-33) scale(1)"/>
+  <use href="#fruit" transform="translate(389 173) rotate(50) scale(1.1)"/>
+  <use href="#fruit" transform="translate(295 208) rotate(-27) scale(0.8)"/>
+  <use href="#fruit" transform="translate(378 221) rotate(56) scale(0.9)"/>
+  <use href="#fruit" transform="translate(318 244) rotate(-21) scale(1)"/>
+  <use href="#nut" transform="translate(175 165) rotate(-75) scale(0.8)"/>
+  <use href="#nut" transform="translate(221 187) rotate(8) scale(0.9)"/>
+  <use href="#nut" transform="translate(274 151) rotate(-69) scale(1)"/>
+  <use href="#nut" transform="translate(320 118) rotate(14) scale(1.1)"/>
+  <use href="#nut" transform="translate(352 165) rotate(-63) scale(0.8)"/>
+  <use href="#nut" transform="translate(403 195) rotate(20) scale(0.9)"/>
+  <use href="#nut" transform="translate(451 151) rotate(-57) scale(1)"/>
+  <use href="#nut" transform="translate(449 225) rotate(26) scale(1.1)"/>
+  <use href="#nut" transform="translate(391 247) rotate(-51) scale(0.8)"/>
+  <use href="#nut" transform="translate(332 222) rotate(32) scale(0.9)"/>
+  <use href="#nut" transform="translate(284 177) rotate(-45) scale(1)"/>
+  <use href="#nut" transform="translate(244 213) rotate(38) scale(1.1)"/>
+  <use href="#nut" transform="translate(189 237) rotate(-39) scale(0.8)"/>
+  <use href="#nut" transform="translate(476 189) rotate(44) scale(0.9)"/>
+  <use href="#nut" transform="translate(272 234) rotate(-33) scale(1)"/>
+  <use href="#nut" transform="translate(393 128) rotate(50) scale(1.1)"/>
+  <use href="#nut" transform="translate(304 188) rotate(-27) scale(0.8)"/>
+</svg>
